@@ -1,0 +1,42 @@
+{
+  "name": "peth-metro-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PETH (Place Explainer for Transit & Heritage) - Pune Metro live & offline heritage companion",
+  "scripts": {
+    "dev": "tsx watch server/index.ts",
+    "build": "tsc --noEmit && vite build && esbuild server/index.ts --bundle --platform=node --packages=external --format=esm --outfile=dist-server/index.mjs",
+    "start": "NODE_ENV=production node dist-server/index.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/anek-devanagari": "^5.3.0",
+    "@fontsource/anek-latin": "^5.3.0",
+    "@fontsource/source-serif-4": "^5.3.1",
+    "@fontsource/tiro-devanagari-hindi": "^5.3.0",
+    "@fontsource/tiro-devanagari-marathi": "^5.3.0",
+    "@fontsource/yatra-one": "^5.3.0",
+    "@google/genai": "^3.7.0",
+    "express": "^4.21.2",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.15.18",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.3",
+    "@vitejs/plugin-react": "^4.4.1",
+    "esbuild": "^0.25.4",
+    "tailwindcss": "^4.1.4",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

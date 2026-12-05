@@ -1,0 +1,459 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-app: #fff8f1;
+    --bg-surface: #ffffff;
+    --bg-soft: #fff0e3;
+    --bg-desktop: #f3e7da;
+    --border-warm: #ead7c5;
+    --ink: #1f1712;
+    --ink-muted: #5f5248;
+    --morpankhi: #123a3d;
+    --morpankhi-khol: #1b4a4e;
+    --kaatal: #211a16;
+    --chuna: #fff7ea;
+    --kajal: #1f1712;
+    --zari: #d6a23a;
+    --kesari: #e8731a;
+    --kesari-deep: #c84e00;
+    --dhukat: #6e5f55;
+  }
+
+  html {
+    background-color: var(--bg-app);
+    color: var(--ink);
+    font-family: "Anek Latin", "Anek Devanagari", system-ui, sans-serif;
+    font-feature-settings: "locl";
+  }
+
+  body {
+    background-color: var(--bg-app);
+    color: var(--ink);
+  }
+
+  button,
+  a,
+  select,
+  input[type="range"] {
+    touch-action: manipulation;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--kesari-deep);
+    outline-offset: 2px;
+  }
+}
+
+.font-wordmark {
+  font-family: "Yatra One", "Anek Devanagari", serif;
+  font-feature-settings: "locl";
+}
+
+.font-then {
+  font-family: "Source Serif 4", "Tiro Devanagari Marathi", "Tiro Devanagari Hindi", serif;
+  font-feature-settings: "locl";
+}
+
+html[lang="mr"] .font-then {
+  font-family: "Tiro Devanagari Marathi", "Source Serif 4", serif;
+}
+
+html[lang="hi"] .font-then {
+  font-family: "Tiro Devanagari Hindi", "Source Serif 4", serif;
+}
+
+/* Devanagari legibility: >=450 weight, 1.65 line-height, zero letter-spacing or italics */
+.devanagari-text,
+html[lang="mr"] body,
+html[lang="hi"] body {
+  line-height: 1.65;
+  font-weight: 500;
+  letter-spacing: 0;
+  font-style: normal;
+  font-feature-settings: "locl";
+}
+
+.devanagari-text *,
+html[lang="mr"] *,
+html[lang="hi"] * {
+  letter-spacing: 0 !important;
+  font-style: normal !important;
+}
+
+/* Audio-First oversized touch targets (48px / 56px) */
+.audio-first button,
+.audio-first select,
+.audio-first a {
+  min-height: 48px;
+}
+
+/* Notched ticket stub clip-path for source chips and Receipts cards ONLY */
+.ticket-stub {
+  clip-path: polygon(
+    8px 0%,
+    calc(100% - 8px) 0%,
+    100% 8px,
+    100% calc(100% - 8px),
+    calc(100% - 8px) 100%,
+    8px 100%,
+    0% calc(100% - 8px),
+    0% 8px
+  );
+}
+
+.ticket-chip {
+  clip-path: polygon(
+    6px 0%,
+    calc(100% - 6px) 0%,
+    100% 50%,
+    calc(100% - 6px) 100%,
+    6px 100%,
+    0% 50%
+  );
+}
+
+/* Continuous skyline drift proportional to speed */
+@keyframes skylineDrift {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.skyline-drift {
+  animation: skylineDrift var(--drift-duration, 24s) linear infinite;
+}
+
+.skyline-paused {
+  animation-play-state: paused;
+}
+
+/* 3s Jaripatka bhagwa pennant flutter */
+@keyframes pennantFlutter {
+  0%,
+  100% {
+    transform: skewY(0deg) scaleX(1);
+  }
+  50% {
+    transform: skewY(-5deg) scaleX(0.94);
+  }
+}
+
+.pennant-flutter {
+  transform-origin: left center;
+  animation: pennantFlutter 3s ease-in-out infinite;
+}
+
+/* Multi-stage realistic 4.2s intro choreography:
+   1. Train arrives & brakes at platform (0 -> 22%)
+   2. Sliding doors open (22% -> 42%)
+   3. Entering coach / camera moves into window seat (38% -> 62%)
+   4. Famous Pune landmarks glide across the window + app start (50% -> 100%) */
+@keyframes introTrainArrive {
+  0% {
+    transform: translateX(65%);
+  }
+  24%,
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+@keyframes introDoorOpenLeft {
+  0%,
+  22% {
+    transform: translateX(0%);
+  }
+  44%,
+  100% {
+    transform: translateX(-105%);
+  }
+}
+
+@keyframes introDoorOpenRight {
+  0%,
+  22% {
+    transform: translateX(0%);
+  }
+  44%,
+  100% {
+    transform: translateX(105%);
+  }
+}
+
+@keyframes introEnterCoach {
+  0%,
+  28% {
+    transform: scale(1) translateY(0px);
+  }
+  58%,
+  100% {
+    transform: scale(1.24) translateY(6px);
+  }
+}
+
+@keyframes introLandmarksSweep {
+  0%,
+  30% {
+    transform: translateX(260px);
+    opacity: 0.25;
+  }
+  48% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-340px);
+    opacity: 1;
+  }
+}
+
+@keyframes introDialogOut {
+  0%,
+  88% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.intro-train-arrive {
+  animation: introTrainArrive 4.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.intro-door-left {
+  animation: introDoorOpenLeft 4.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.intro-door-right {
+  animation: introDoorOpenRight 4.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.intro-enter-coach {
+  transform-origin: center 54%;
+  animation: introEnterCoach 4.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.intro-landmarks-sweep {
+  animation: introLandmarksSweep 4.2s linear forwards;
+}
+
+.intro-dialog-out {
+  animation: introDialogOut 4.2s ease-out forwards;
+}
+
+/* ============================================================================
+   3D OPENING INTRO KEYFRAMES & TACTILE HELPERS
+   ============================================================================ */
+
+.paithani-top-border {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #FF6B00 0px,
+    #FF6B00 18px,
+    #F59E0B 18px,
+    #F59E0B 24px,
+    #E91E63 24px,
+    #E91E63 32px,
+    #FFF4EB 32px,
+    #FFF4EB 36px
+  );
+}
+
+.btn-3d-cream {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF7EE 100%);
+  border: 1px solid #E7D4C0;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 3px 0 #DFC6AD,
+    0 5px 12px -4px rgba(154, 52, 18, 0.12);
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-3d-cream:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 4px 0 #DFC6AD,
+    0 8px 16px -4px rgba(154, 52, 18, 0.16);
+}
+
+.btn-3d-cream:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 1px 0 #DFC6AD;
+}
+
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+@keyframes train3DArrive {
+  0% {
+    transform: translate3d(-118%, 0, -60px) rotateY(8deg);
+  }
+  76% {
+    transform: translate3d(1.6%, 0, 0px) rotateY(-1deg);
+  }
+  90% {
+    transform: translate3d(-0.4%, 0, 0px) rotateY(0.4deg);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0px) rotateY(0deg);
+  }
+}
+
+@keyframes doorOpenLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes doorOpenRight {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes skylinePanFar {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-18%, 0, 0);
+  }
+}
+
+@keyframes skylinePanMid {
+  0% {
+    transform: translate3d(2%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-34%, 0, 0);
+  }
+}
+
+@keyframes skylinePanFore {
+  0% {
+    transform: translate3d(4%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-48%, 0, 0);
+  }
+}
+
+@keyframes strapSway {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes moteFloat {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-12px) scale(1.2);
+    opacity: 0.92;
+  }
+}
+
+@keyframes finalLogoReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.86) translateY(14px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.03) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-train-3d-arrive {
+  animation: train3DArrive 1.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-door-left {
+  animation: doorOpenLeft 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-door-right {
+  animation: doorOpenRight 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-skyline-far {
+  animation: skylinePanFar 4.8s linear forwards;
+}
+
+.animate-skyline-mid {
+  animation: skylinePanMid 4.8s linear forwards;
+}
+
+.animate-skyline-fore {
+  animation: skylinePanFore 4.8s linear forwards;
+}
+
+.animate-strap-sway {
+  transform-origin: top center;
+  animation: strapSway 2.4s ease-in-out infinite;
+}
+
+.animate-mote {
+  animation: moteFloat 3.4s ease-in-out infinite;
+}
+
+.animate-final-logo-reveal {
+  animation: finalLogoReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skyline-drift,
+  .pennant-flutter,
+  .intro-train-arrive,
+  .intro-door-left,
+  .intro-door-right,
+  .intro-enter-coach,
+  .intro-landmarks-sweep,
+  .intro-dialog-out,
+  .animate-train-3d-arrive,
+  .animate-door-left,
+  .animate-door-right,
+  .animate-skyline-far,
+  .animate-skyline-mid,
+  .animate-skyline-fore,
+  .animate-strap-sway,
+  .animate-mote,
+  .animate-final-logo-reveal {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,2301 @@
+[
+  {
+    "segmentId": "pink-hop-01",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-01-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Leaving Maan (Megapolis Circle) at the Sahyadri foothills, Line 3 begins on elevated viaducts above Pune's westernmost IT township.",
+          "hi": "सह्याद्रि की तलहटी में स्थित माण (मेगापोलिस सर्कल) से निकलते हुए, लाइन 3 पुणे की सबसे पश्चिमी आईटी टाउनशिप के ऊपर एलिवेटेड वायाडक्ट से शुरू होती है।",
+          "mr": "सह्याद्रीच्या पायथ्याशी असलेल्या माण (मेगापोलिस सर्कल) येथून सुटताना, मार्गिका ३ पुण्याच्या पश्चिमेकडील आयटी उपनगरावरून उन्नत मार्गाने धावते."
+        },
+        "thenText": {
+          "en": "Until the 2000s, Maan was a quiet Mulshi taluka agrarian plateau of rain-fed paddy fields and Sahyadri hill streams.",
+          "hi": "2000 के दशक तक माण मुलशी तहसील का एक शांत कृषि पठार था, जहाँ वर्षा-आधारित धान के खेत और पहाड़ी धाराएँ थीं।",
+          "mr": "२००० च्या दशकापर्यंत माण हे मुळशी तालुक्यातील शांत शेतीप्रधान पठार होते, जिथे पावसावर आधारित भातशेती आणि ओढे होते."
+        },
+        "nowText": {
+          "en": "Today Megapolis and Hinjawadi Phase III form a high-density tech township plugged directly into the 23.2 km Pink Line.",
+          "hi": "आज मेगापोलिस और हिंजवडी फेज़ III एक घनी टेक टाउनशिप हैं, जो सीधे 23.2 किमी लंबी पिंक लाइन से जुड़ते हैं।",
+          "mr": "आज मेगापोलिस आणि हिंजवडी फेज ३ ही मोठी टेक वसाहत थेट २३.२ किमी लांबीच्या पिंक मार्गिकेशी जोडली गेली आहे."
+        },
+        "sourceTitle": "Pune Metro Line 3 (PMRDA) Overview",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Line_3_(Pune_Metro)",
+        "placeId": "ChIJMaanMegapolisPune",
+        "verified": true
+      },
+      {
+        "id": "pink-01-f2",
+        "eraTag": "now",
+        "text": {
+          "en": "Line 3 was built under a public-private partnership led by PMRDA and Tata-Siemens to cut western corridor commute times by more than half.",
+          "hi": "लाइन 3 का निर्माण पीएमआरडीए और टाटा-सीमेंस की सार्वजनिक-निजी भागीदारी में पश्चिमी कॉरिडोर के सफर का समय आधा करने के लिए किया गया है।",
+          "mr": "पश्चिम पट्ट्यातील प्रवासाचा वेळ निम्म्याहून कमी करण्यासाठी पीएमआरडीए आणि टाटा-सीमेन्स भागीदारीतून मार्गिका ३ उभारली गेली आहे."
+        },
+        "thenText": {
+          "en": "Commuters relied on narrow Mulshi village roads and congested single-highway bus shuttles to reach Hinjawadi Phase III.",
+          "hi": "यात्री हिंजवडी फेज़ III पहुँचने के लिए संकरी मुलशी सड़कों और भीड़भाड़ वाली शटल बसों पर निर्भर थे।",
+          "mr": "हिंजवडी फेज ३ गाठण्यासाठी प्रवासी अरुंद ग्रामीण रस्त्यांवर आणि गर्दीच्या शटल बसेसवर अवलंबून होते."
+        },
+        "nowText": {
+          "en": "Elevated stations along Phase III link directly to skywalks near major software campuses and residential towers.",
+          "hi": "फेज़ III के एलिवेटेड स्टेशन प्रमुख सॉफ्टवेयर परिसरों और आवासीय टावरों के स्काईवॉक से सीधे जुड़ते हैं।",
+          "mr": "फेज ३ मधील उन्नत स्थानके प्रमुख आयटी संकुले आणि गृहप्रकल्पांच्या स्कायवॉकशी थेट जोडली आहेत."
+        },
+        "sourceTitle": "PMRDA — Puneri Metro Line 3",
+        "sourceUrl": "https://www.pmrda.gov.in/",
+        "placeId": "ChIJMaanMIDCP2Pune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Maan MIDC Circle Phase II. Gate A leads to Maan MIDC Road and the Phase III tech spine.",
+      "hi": "अगला स्टेशन: माण एमआईडीसी सर्कल फेज़ II। गेट A माण एमआईडीसी रोड और फेज़ III टेक कॉरिडोर की ओर जाता है।",
+      "mr": "पुढील स्थानक: माण एमआयडीसी सर्कल फेज २. गेट A माण एमआयडीसी रोड आणि फेज ३ आयटी मार्गाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Approaching terminal: Maan (Megapolis Circle). Gate A opens toward Megapolis Township; Gate B serves Phase III IT Corridor.",
+      "hi": "अंतिम स्टेशन आ रहा है: माण (मेगापोलिस सर्कल)। गेट A मेगापोलिस टाउनशिप और गेट B फेज़ III आईटी कॉरिडोर की ओर खुलता है।",
+      "mr": "अंतिम स्थानक येत आहे: माण (मेगापोलिस सर्कल). गेट A मेगापोलिस टाउनशिपकडे तर गेट B फेज ३ आयटी संकुलाकडे जाते."
+    }
+  },
+  {
+    "segmentId": "pink-hop-02",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-02-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Approaching Maan Bus Depot, the tracks run beside Line 3's primary maintenance car shed and PMPML feeder bus terminal.",
+          "hi": "माण बस डिपो के पास, मेट्रो ट्रैक लाइन 3 के मुख्य रखरखाव कार शेड और पीएमपीएमएल फीडर बस टर्मिनल के बगल से गुजरते हैं।",
+          "mr": "माण बस आगाराजवळ मेट्रो मार्ग मार्गिका ३ च्या मुख्य देखभाल कारशेड आणि पीएमपीएमएल फीडर बस स्थानकाशेजारून जातो."
+        },
+        "thenText": {
+          "en": "The MIDC land parcel in Maan was carved out during Hinjawadi's third-phase industrial expansion in the late 2000s.",
+          "hi": "माण में एमआईडीसी का यह भूखंड 2000 के दशक के अंत में हिंजवडी के तीसरे चरण के विस्तार में विकसित किया गया था।",
+          "mr": "२००० च्या दशकाच्या उत्तरार्धात हिंजवडीच्या तिसऱ्या टप्प्यातील विस्तारात माणमधील एमआयडीसी जमीन विकसित करण्यात आली."
+        },
+        "nowText": {
+          "en": "Today this multi-modal node pairs Line 3 stabling yards with zero-emission feeder buses across Mulshi.",
+          "hi": "आज यह मल्टी-मॉडल केंद्र लाइन 3 के स्टेबलिंग यार्ड को मुलशी क्षेत्र की फीडर बसों से जोड़ता है।",
+          "mr": "आज हे वाहतूक केंद्र मार्गिका ३ च्या कारशेडला मुळशी परिसरातील फीडर बस सेवेशी जोडते."
+        },
+        "sourceTitle": "Pune Metro Line 3 (Wikipedia)",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Line_3_(Pune_Metro)",
+        "placeId": "ChIJMaanBusDepotPune",
+        "verified": true
+      },
+      {
+        "id": "pink-02-f2",
+        "eraTag": "then",
+        "text": {
+          "en": "The nearby Mula river valley once linked rural Mulshi hamlets with Pune's historic western trade trails toward Paud.",
+          "hi": "पास की मुला नदी घाटी कभी ग्रामीण मुलशी बस्तियों को पौड की ओर जाने वाले पुणे के ऐतिहासिक व्यापार मार्गों से जोड़ती थी।",
+          "mr": "जवळचे मुळा नदीचे खोरे पूर्वी मुळशीतील खेड्यांना पौडच्या दिशेने जाणाऱ्या पुण्याच्या जुन्या व्यापार मार्गांशी जोडत असे."
+        },
+        "thenText": {
+          "en": "Mula river's upper catchment fed village wells and monsoon rice terraces across Maan and Marunji.",
+          "hi": "मुला नदी का ऊपरी जलग्रहण क्षेत्र माण और मारुंजी के कुओं तथा मानसूनी धान की खेती को सींचता था।",
+          "mr": "मुळा नदीचे वरचे पाणलोट क्षेत्र माण व मारुंजीमधील विहिरी आणि पावसाळी भातशेतीला पाणी पुरवत असे."
+        },
+        "nowText": {
+          "en": "Smart water and stormwater basins now flank the urbanised Maan–Hinjawadi transit spine.",
+          "hi": "अब शहरीकृत माण–हिंजवडी ट्रांज़िट मार्ग के किनारे आधुनिक जल निकासी और स्टॉर्मवॉटर बेसिन बने हैं।",
+          "mr": "आता विकसित झालेल्या माण–हिंजवडी मेट्रो मार्गाशेजारी आधुनिक पाणी व्यवस्थापन प्रणाली उभारण्यात आल्या आहेत."
+        },
+        "sourceTitle": "Maharashtra Industrial Development Corporation (MIDC)",
+        "sourceUrl": "https://www.midcindia.org/",
+        "placeId": "ChIJMulaValleyMaan",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Maan Bus Depot. Use Gate A for the Metro Depot & PMPML feeder bus bays.",
+      "hi": "अगला स्टेशन: माण बस डिपो। मेट्रो डिपो और पीएमपीएमएल फीडर बस बे के लिए गेट A का उपयोग करें।",
+      "mr": "पुढील स्थानक: माण बस आगार. मेट्रो आगार आणि पीएमपीएमएल फीडर बस थांब्यासाठी गेट A वापरा."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Maan MIDC Circle Phase II. Gate B connects to the Phase III corporate campuses.",
+      "hi": "अगला स्टेशन: माण एमआईडीसी सर्कल फेज़ II। गेट B फेज़ III कॉर्पोरेट परिसरों से जुड़ता है।",
+      "mr": "पुढील स्थानक: माण एमआयडीसी सर्कल फेज २. गेट B फेज ३ मधील आयटी संकुलांशी जोडते."
+    }
+  },
+  {
+    "segmentId": "pink-hop-03",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-03-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Entering Hinjawadi Phase II, the viaduct glides past Quadron and large SEZ software campuses built in the mid-2000s.",
+          "hi": "हिंजवडी फेज़ II में प्रवेश करते हुए, वायाडक्ट 2000 के दशक के मध्य में बने क्वाड्रॉन और बड़े एसईज़ेड सॉफ्टवेयर परिसरों के पास से गुजरता है।",
+          "mr": "हिंजवडी फेज २ मध्ये प्रवेश करताना मार्ग २००० च्या मध्यात उभारलेल्या क्वाड्रॉन आणि मोठ्या एसईझेड आयटी संकुलांजवळून जातो."
+        },
+        "thenText": {
+          "en": "Following Phase I's rapid saturation, MIDC expanded the Rajiv Gandhi Infotech Park westward into Phase II across 500+ acres.",
+          "hi": "फेज़ I के तेज़ी से भरने के बाद, एमआईडीसी ने राजीव गांधी इन्फोटेक पार्क को पश्चिम में 500+ एकड़ के फेज़ II में विस्तारित किया।",
+          "mr": "फेज १ लवकर भरल्यानंतर एमआयडीसीने राजीव गांधी इन्फोटेक पार्कचा विस्तार पश्चिमेकडे ५००+ एकरांच्या फेज २ मध्ये केला."
+        },
+        "nowText": {
+          "en": "Tens of thousands of engineers commute daily to Phase II Circle II, making it one of Line 3's busiest morning nodes.",
+          "hi": "हज़ारों इंजीनियर रोज़ाना फेज़ II सर्कल II आते हैं, जिससे यह लाइन 3 के सबसे व्यस्त सुबह के स्टेशनों में से एक बन गया है।",
+          "mr": "हजारो अभियंते दररोज फेज २ सर्कल २ येथे येतात, त्यामुळे हे मार्गिका ३ वरील सकाळच्या गर्दीचे प्रमुख स्थानक आहे."
+        },
+        "sourceTitle": "Rajiv Gandhi Infotech Park — Hinjawadi",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hinjawadi",
+        "placeId": "ChIJHinjawadiPhase2C2",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Hinjawadi Phase II Circle II. Gate A opens directly toward Quadron Business Park.",
+      "hi": "अगला स्टेशन: हिंजवडी फेज़ II सर्कल II। गेट A सीधे क्वाड्रॉन बिज़नेस पार्क की ओर खुलता है।",
+      "mr": "पुढील स्थानक: हिंजवडी फेज २ सर्कल २. गेट A थेट क्वाड्रॉन बिझनेस पार्ककडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Maan Bus Depot. Gate B connects to Maan Village Link Road and feeder buses.",
+      "hi": "अगला स्टेशन: माण बस डिपो। गेट B माण विलेज लिंक रोड और फीडर बसों से जुड़ता है।",
+      "mr": "पुढील स्थानक: माण बस आगार. गेट B माण गाव जोड रस्ता आणि फीडर बसेसकडे जाते."
+    }
+  },
+  {
+    "segmentId": "pink-hop-04",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-04-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "This stretch bridges Circle II and Circle I in Hinjawadi Phase II—home to landmark Infosys and Wipro campuses.",
+          "hi": "यह खंड हिंजवडी फेज़ II के सर्कल II और सर्कल I को जोड़ता है—जहाँ इन्फोसिस और विप्रो के प्रसिद्ध परिसर स्थित हैं।",
+          "mr": "हा टप्पा हिंजवडी फेज २ मधील सर्कल २ आणि सर्कल १ ला जोडतो—जिथे इन्फोसिस व विप्रोची प्रसिद्ध संकुले आहेत."
+        },
+        "thenText": {
+          "en": "When global IT majors broke ground in Phase II around 2004–2007, Hinjawadi helped turn Pune into India's second-largest software export hub.",
+          "hi": "जब 2004–2007 के आसपास प्रमुख आईटी कंपनियों ने फेज़ II में काम शुरू किया, तो हिंजवडी ने पुणे को भारत के बड़े सॉफ्टवेयर निर्यात केंद्रों में शामिल किया।",
+          "mr": "२००४–२००७ दरम्यान मोठ्या आयटी कंपन्यांनी फेज २ मध्ये संकुले उभारल्यावर हिंजवडीमुळे पुणे देशातील प्रमुख सॉफ्टवेअर केंद्र बनले."
+        },
+        "nowText": {
+          "en": "Circle I serves as the central rotary of Phase II with elevated pedestrian bridges easing peak-hour traffic bottlenecks.",
+          "hi": "सर्कल I फेज़ II का केंद्रीय चौराहा है, जहाँ एलिवेटेड पैदल पुल पीक-ऑवर ट्रैफिक की बाधा को कम करते हैं।",
+          "mr": "सर्कल १ हे फेज २ चे मुख्य केंद्र असून उंच पादचारी पुलांमुळे गर्दीच्या वेळी होणारी वाहतूक कोंडी कमी होते."
+        },
+        "sourceTitle": "Hinjawadi — Rajiv Gandhi Infotech Park",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hinjawadi",
+        "placeId": "ChIJHinjawadiPhase2C1",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Hinjawadi Phase II Circle I. Exit Gate A for Infosys and Wipro Circle campuses.",
+      "hi": "अगला स्टेशन: हिंजवडी फेज़ II सर्कल I। इन्फोसिस और विप्रो सर्कल परिसरों के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: हिंजवडी फेज २ सर्कल १. इन्फोसिस व विप्रो सर्कल संकुलांसाठी गेट A मधून बाहेर पडा."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Hinjawadi Phase II Circle II. Gate B serves the Phase II North Loop.",
+      "hi": "अगला स्टेशन: हिंजवडी फेज़ II सर्कल II। गेट B फेज़ II नॉर्थ लूप से जुड़ता है।",
+      "mr": "पुढील स्थानक: हिंजवडी फेज २ सर्कल २. गेट B फेज २ उत्तर मार्गाकडे जाते."
+    }
+  },
+  {
+    "segmentId": "pink-hop-05",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-05-f1",
+        "eraTag": "now",
+        "text": {
+          "en": "Heading east toward Padmabhushan Chowk, the corridor connects Hinjawadi's massive residential townships with Phase I & II.",
+          "hi": "पूर्व में पद्मभूषण चौक की ओर बढ़ते हुए, यह कॉरिडोर हिंजवडी की बड़ी आवासीय टाउनशिप को फेज़ I और II से जोड़ता है।",
+          "mr": "पूर्वेकडे पद्मभूषण चौकाच्या दिशेने जाताना हा मार्ग हिंजवडीतील मोठ्या गृहनिर्माण वसाहतींना फेज १ व २ शी जोडतो."
+        },
+        "thenText": {
+          "en": "Previously a single two-lane link road between Phase I and Phase II, heavy bus and car queues made this a notorious rush-hour choke point.",
+          "hi": "पहले फेज़ I और फेज़ II के बीच दो-लेन सड़क होने से बसों और कारों की लंबी कतारें यहाँ भारी जाम लगाती थीं।",
+          "mr": "पूर्वी फेज १ आणि फेज २ दरम्यान दोन पदरी रस्ता असल्याने गर्दीच्या वेळी येथे मोठी वाहतूक कोंडी होत असे."
+        },
+        "nowText": {
+          "en": "Now the elevated metro span runs straight above the arterial road, offering uninterrupted views of the Mulshi hills to the south.",
+          "hi": "अब एलिवेटेड मेट्रो सीधे इस मुख्य सड़क के ऊपर चलती है, जहाँ से दक्षिण में मुलशी की पहाड़ियों का सुंदर दृश्य दिखता है।",
+          "mr": "आता उन्नत मेट्रो थेट या मुख्य रस्त्यावरून धावते आणि दक्षिणेकडे मुळशीच्या डोंगररांगांचे विहंगम दृश्य दिसते."
+        },
+        "sourceTitle": "PMRDA Line 3 Alignment",
+        "sourceUrl": "https://www.pmrda.gov.in/",
+        "placeId": "ChIJPadmabhushanChowk",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Padmabhushan Chowk. Gate A connects to the Blue Ridge township approach.",
+      "hi": "अगला स्टेशन: पद्मभूषण चौक। गेट A ब्लू रिज टाउनशिप मार्ग से जुड़ता है।",
+      "mr": "पुढील स्थानक: पद्मभूषण चौक. गेट A ब्लू रिज टाउनशिप मार्गाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Hinjawadi Phase II Circle I. Exit Gate A for the Infosys & Wipro Circle hub.",
+      "hi": "अगला स्टेशन: हिंजवडी फेज़ II सर्कल I। इन्फोसिस और विप्रो सर्कल हब के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: हिंजवडी फेज २ सर्कल १. इन्फोसिस व विप्रो सर्कल केंद्रासाठी गेट A वापरा."
+    }
+  },
+  {
+    "segmentId": "pink-hop-06",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-06-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "You are passing over historic Hinjawadi village's old crossroads—Shree Shiv Chhatrapati Shivaji Maharaj Chowk.",
+          "hi": "आप ऐतिहासिक हिंजवडी गांव के पुराने चौराहे—श्री शिव छत्रपति शिवाजी महाराज चौक के ऊपर से गुजर रहे हैं।",
+          "mr": "तुम्ही ऐतिहासिक हिंजवडी गावातील जुन्या चौकावरून—श्री शिव छत्रपती शिवाजी महाराज चौकावरून प्रवास करत आहात."
+        },
+        "thenText": {
+          "en": "Long before glass IT parks arrived, Hinjawadi gaothan was a traditional Maratha agrarian settlement along the Marunji–Wakad road.",
+          "hi": "काँच की आईटी इमारतों से बहुत पहले, हिंजवडी गांवठान मारुंजी–वाकड मार्ग पर एक पारंपरिक कृषि बस्ती थी।",
+          "mr": "काचेच्या आयटी संकुलांपूर्वी हिंजवडी गावठाण हे मारुंजी–वाकड मार्गावरील एक पारंपरिक शेतीप्रधान गाव होते."
+        },
+        "nowText": {
+          "en": "Today Shivaji Chowk blends traditional village markets and wadas with bustling tech-worker cafes and coaching hubs.",
+          "hi": "आज शिवाजी चौक पारंपरिक ग्रामीण बाज़ार और वाड़ों को टेक कर्मियों के कैफ़े और भीड़भाड़ से जोड़ता है।",
+          "mr": "आज शिवाजी चौक पारंपरिक बाजारपेठ व जुन्या वाड्यांना आयटी कर्मचाऱ्यांच्या गजबजलेल्या परिसराशी जोडतो."
+        },
+        "sourceTitle": "Hinjawadi Local History & Census",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hinjawadi",
+        "placeId": "ChIJShivajiChowkHinjawadi",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Shree Shiv Chhatrapati Shivaji Maharaj Chowk (Hinjawadi). Gate A opens to Hinjawadi market & Marunji Rd.",
+      "hi": "अगला स्टेशन: श्री शिव छत्रपति शिवाजी महाराज चौक (हिंजवडी)। गेट A हिंजवडी बाज़ार व मारुंजी रोड की ओर खुलता है।",
+      "mr": "पुढील स्थानक: श्री शिव छत्रपती शिवाजी महाराज चौक (हिंजवडी). गेट A हिंजवडी बाजार व मारुंजी रस्त्याकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Padmabhushan Chowk. Use Gate B for the Phase I–II connector road.",
+      "hi": "अगला स्टेशन: पद्मभूषण चौक। फेज़ I–II कनेक्टर रोड के लिए गेट B का उपयोग करें।",
+      "mr": "पुढील स्थानक: पद्मभूषण चौक. फेज १–२ जोड रस्त्यासाठी गेट B वापरा."
+    }
+  },
+  {
+    "segmentId": "pink-hop-07",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-07-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Approaching Hinjawadi Phase I—where Pune's IT boom began in 1998 with the first Rajiv Gandhi Infotech Park cluster.",
+          "hi": "हिंजवडी फेज़ I आ रहा है—जहाँ 1998 में पहले राजीव गांधी इन्फोटेक पार्क क्लस्टर के साथ पुणे की आईटी क्रांति शुरू हुई थी।",
+          "mr": "हिंजवडी फेज १ येत आहे—जिथे १९९८ मध्ये पहिल्या राजीव गांधी इन्फोटेक पार्कच्या रूपाने पुण्याच्या आयटी पर्वाची सुरुवात झाली."
+        },
+        "thenText": {
+          "en": "MIDC chose Hinjawadi's open rocky pastures in the late 1990s because of its proximity to the Mumbai–Pune Expressway corridor.",
+          "hi": "एमआईडीसी ने 1990 के दशक के अंत में मुंबई–पुणे एक्सप्रेसवे के निकट होने के कारण हिंजवडी के खुले पठार को चुना।",
+          "mr": "मुंबई–पुणे द्रुतगती महामार्गालगत असल्याने एमआयडीसीने १९९० च्या उत्तरार्धात हिंजवडीच्या मोकळ्या पठाराची निवड केली."
+        },
+        "nowText": {
+          "en": "Phase I now houses over 100 technology firms and malls like Xion, anchored by an elevated Line 3 concourse.",
+          "hi": "फेज़ I में अब 100 से अधिक टेक कंपनियाँ और ज़ियॉन मॉल स्थित हैं, जो अब लाइन 3 से सीधे जुड़ चुके हैं।",
+          "mr": "फेज १ मध्ये आज १०० हून अधिक आयटी कंपन्या व झिऑन मॉल असून आता तो मार्गिका ३ च्या स्थानकाशी थेट जोडला आहे."
+        },
+        "sourceTitle": "Hinjawadi Infotech Park — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hinjawadi",
+        "placeId": "ChIJHinjawadiPhase1",
+        "verified": true
+      },
+      {
+        "id": "pink-07-f2",
+        "eraTag": "now",
+        "text": {
+          "en": "Notice the solar-ready station roof architecture designed across Line 3 to offset daytime traction and station lighting loads.",
+          "hi": "लाइन 3 के स्टेशनों की सौर-ऊर्जा अनुकूल छतों पर ध्यान दें, जिन्हें दिन में स्टेशन की बिजली खपत कम करने के लिए बनाया गया है।",
+          "mr": "मार्गिका ३ च्या स्थानकांची सौरऊर्जा-पूरक छते दिवसा स्थानकाचा वीजभार कमी करण्यासाठी खास रचली आहेत."
+        },
+        "thenText": {
+          "en": "Early commuters walked along unpaved shoulders between Phase I gates during monsoon showers.",
+          "hi": "शुरुआती दौर में मानसून के दौरान यात्री फेज़ I के गेट के बीच कच्ची पगडंडियों पर चलते थे।",
+          "mr": "सुरुवातीच्या काळात पावसाळ्यात प्रवासी फेज १ च्या गेटदरम्यान कच्च्या रस्त्यावरून चालत असत."
+        },
+        "nowText": {
+          "en": "Covered escalators and pedestrian skywalks link metro platforms straight to Phase I campus plazas.",
+          "hi": "कवर्ड एस्केलेटर और स्काईवॉक अब मेट्रो प्लेटफॉर्म को सीधे फेज़ I परिसरों से जोड़ते हैं।",
+          "mr": "आता झाकलेले सरकते जिने आणि स्कायवॉक थेट स्थानकाला फेज १ संकुलांशी जोडतात."
+        },
+        "sourceTitle": "Pune Metro Sustainability Initiatives",
+        "sourceUrl": "https://www.punemetrorail.org/",
+        "placeId": "ChIJPhase1MetroSolar",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Hinjawadi Phase I. Gate A connects to Persistent & Phase I Tech Gate; Gate B leads to Xion Mall.",
+      "hi": "अगला स्टेशन: हिंजवडी फेज़ I। गेट A फेज़ I टेक गेट से जुड़ता है और गेट B ज़ियॉन मॉल की ओर जाता है।",
+      "mr": "पुढील स्थानक: हिंजवडी फेज १. गेट A फेज १ मुख्य द्वाराकडे तर गेट B झिऑन मॉलकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Shivaji Maharaj Chowk (Hinjawadi). Gate A opens onto the main Hinjawadi village market.",
+      "hi": "अगला स्टेशन: शिवाजी महाराज चौक (हिंजवडी)। गेट A हिंजवडी मुख्य बाज़ार की ओर खुलता है।",
+      "mr": "पुढील स्थानक: शिवाजी महाराज चौक (हिंजवडी). गेट A हिंजवडी मुख्य बाजारपेठेकडे जाते."
+    }
+  },
+  {
+    "segmentId": "pink-hop-08",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-08-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Crossing the Mumbai–Pune Bypass (NH-48) at Wakad Chowk, the metro vaults over one of Maharashtra's busiest highway intersections.",
+          "hi": "वाकड चौक पर मुंबई–पुणे बाईपास (NH-48) को पार करते हुए, मेट्रो महाराष्ट्र के सबसे व्यस्त राजमार्ग चौराहों में से एक के ऊपर से गुजरती है।",
+          "mr": "वाकड चौकात मुंबई–पुणे महामार्ग (NH-48) ओलांडताना मेट्रो महाराष्ट्रातील एका अत्यंत गजबजलेल्या महामार्ग चौकावरून जाते."
+        },
+        "thenText": {
+          "en": "Wakad remained a farming village along the Mula river until the Katraj–Dehu Road bypass opened in the late 1990s.",
+          "hi": "1990 के दशक के अंत में कात्रज–देहू रोड बाईपास खुलने तक वाकड मुला नदी के किनारे बसा एक शांत कृषि गांव था।",
+          "mr": "१९९० च्या उत्तरार्धात कात्रज–देहू रोड बाह्यवळण रस्ता होईपर्यंत वाकड हे मुळा नदीकाठचे एक लहान खेडे होते."
+        },
+        "nowText": {
+          "en": "Today Wakad Chowk is a crucial western highway transfer point linking intercity coaches, PCMC buses, and Line 3 trains.",
+          "hi": "आज वाकड चौक इंटरसिटी बसों, पीसीएमसी परिवहन और लाइन 3 को जोड़ने वाला एक महत्वपूर्ण पश्चिमी ट्रांसफर पॉइंट है।",
+          "mr": "आज वाकड चौक हे लांब पल्ल्याच्या बसेस, पीएमपीएमएल आणि मार्गिका ३ ला जोडणारे महत्त्वाचे जंक्शन बनले आहे."
+        },
+        "sourceTitle": "Wakad & NH-48 Pune Corridor",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Wakad",
+        "placeId": "ChIJWakadChowkPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Wakad Chowk. Exit Gate A for the NH-48 Wakad Flyover and intercity highway bus stops.",
+      "hi": "अगला स्टेशन: वाकड चौक। NH-48 वाकड फ्लाईओवर और हाईवे बस स्टॉप के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: वाकड चौक. NH-48 उड्डाणपूल आणि महामार्ग बस थांब्यासाठी गेट A मधून बाहेर पडा."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Hinjawadi Phase I. Gate B opens toward Xion Mall and the Phase I IT campus gates.",
+      "hi": "अगला स्टेशन: हिंजवडी फेज़ I। गेट B ज़ियॉन मॉल और फेज़ I आईटी कैंपस की ओर खुलता है।",
+      "mr": "पुढील स्थानक: हिंजवडी फेज १. गेट B झिऑन मॉल आणि फेज १ आयटी संकुलाकडे जाते."
+    }
+  },
+  {
+    "segmentId": "pink-hop-09",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-09-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Gliding south from Wakad across the Mula river belt, the skyline opens up to the massive Balewadi Sports Complex, built in 1994.",
+          "hi": "वाकड से दक्षिण में मुला नदी क्षेत्र पार करते हुए, सामने 1994 में बना विशाल बालेवाडी स्पोर्ट्स कॉम्प्लेक्स दिखाई देता है।",
+          "mr": "वाकडहून दक्षिणेकडे मुळा नदी पट्टा ओलांडताना १९९४ मध्ये उभारलेले भव्य बालेवाडी क्रीडा संकुल दिसू लागते."
+        },
+        "thenText": {
+          "en": "Shree Shiv Chhatrapati Sports Complex opened in 1994 to host the National Games, instantly putting Mahalunge–Balewadi on India's sporting map.",
+          "hi": "श्री शिव छत्रपति स्पोर्ट्स कॉम्प्लेक्स 1994 में राष्ट्रीय खेलों की मेज़बानी के लिए खुला, जिससे महालुंगे–बालेवाडी देश के खेल मानचित्र पर आ गया।",
+          "mr": "१९९४ च्या राष्ट्रीय क्रीडा स्पर्धांसाठी श्री शिव छत्रपती क्रीडा संकुल उभारले गेले आणि बालेवाडी भारताच्या क्रीडा नकाशावर आले."
+        },
+        "nowText": {
+          "en": "Redeveloped in 2008 for the Commonwealth Youth Games, the complex hosts international athletics, aquatics, badminton, and Pro Kabaddi events.",
+          "hi": "2008 के कॉमनवेल्थ यूथ गेम्स के लिए नवीनीकृत यह परिसर आज अंतर्राष्ट्रीय एथलेटिक्स, तैराकी, बैडमिंटन और प्रो कबड्डी की मेज़बानी करता है।",
+          "mr": "२००८ च्या राष्ट्रकुल युवा स्पर्धांसाठी नूतनीकरण झालेले हे संकुल आज आंतरराष्ट्रीय क्रीडा स्पर्धा व प्रो कबड्डीचे प्रमुख ठिकाण आहे."
+        },
+        "sourceTitle": "Shree Shiv Chhatrapati Sports Complex — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Shree_Shiv_Chhatrapati_Sports_Complex",
+        "placeId": "ChIJBalewadiStadiumPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Balewadi Stadium (Sports Complex). Gate A opens directly onto the Main Stadium Plaza.",
+      "hi": "अगला स्टेशन: बालेवाडी स्टेडियम (स्पोर्ट्स कॉम्प्लेक्स)। गेट A सीधे मुख्य स्टेडियम प्लाज़ा की ओर खुलता है।",
+      "mr": "पुढील स्थानक: बालेवाडी क्रीडा संकुल (स्टेडियम). गेट A थेट मुख्य स्टेडियम चौकाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Wakad Chowk. Exit Gate A for NH-48 bypass connections.",
+      "hi": "अगला स्टेशन: वाकड चौक। NH-48 बाईपास कनेक्शन के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: वाकड चौक. NH-48 महामार्ग जोडणीसाठी गेट A मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "pink-hop-10",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-10-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Between Balewadi Stadium and Mitcon, the route follows the Mula river floodplain—an area transformed from orchards to an education & sports zone.",
+          "hi": "बालेवाडी स्टेडियम और मिटकॉन के बीच मार्ग मुला नदी के तटीय क्षेत्र से गुजरता है—जो बागों से बदलकर शिक्षा व खेल केंद्र बन गया है।",
+          "mr": "बालेवाडी स्टेडियम ते मिटकॉन दरम्यानचा मार्ग मुळा नदीकाठच्या पट्ट्यातून जातो—जो बागांमधून आता शिक्षण व क्रीडा केंद्र बनला आहे."
+        },
+        "thenText": {
+          "en": "For generations, Balewadi's fertile riverbank soil grew sugarcane, guavas, and seasonal vegetables for Pune's old markets.",
+          "hi": "पीढ़ियों तक बालेवाडी की उपजाऊ नदी-तटीय मिट्टी पुणे के पुराने बाज़ारों के लिए गन्ना, अमरूद और सब्ज़ियाँ उगाती थी।",
+          "mr": "अनेक पिढ्या बालेवाडीची सुपीक नदीकाठची जमीन पुण्याच्या बाजारपेठांसाठी ऊस, पेरू आणि भाजीपाला पिकवत होती."
+        },
+        "nowText": {
+          "en": "Management institutes like MITCON and residential high-rises now frame the northern edge of Balewadi.",
+          "hi": "आज मिटकॉन जैसे प्रबंधन संस्थान और ऊँची आवासीय इमारतें बालेवाडी के उत्तरी सिरे की पहचान बन चुकी हैं।",
+          "mr": "आज मिटकॉनसारख्या व्यवस्थापन संस्था आणि उंच निवासी संकुलांनी बालेवाडीच्या उत्तर भागाला नवे रूप दिले आहे."
+        },
+        "sourceTitle": "Balewadi Urban Profile — PMC",
+        "sourceUrl": "https://pmc.gov.in/",
+        "placeId": "ChIJMitconBalewadiPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Mitcon Balewadi. Gate A serves MITCON Institute and Balewadi Gaon Road.",
+      "hi": "अगला स्टेशन: मिटकॉन बालेवाडी। गेट A मिटकॉन संस्थान और बालेवाडी गांव रोड से जुड़ता है।",
+      "mr": "पुढील स्थानक: मिटकॉन बालेवाडी. गेट A मिटकॉन संस्था आणि बालेवाडी गाव रस्त्याकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Balewadi Stadium (Sports Complex). Use Gate B for Mahalunge–Balewadi Road.",
+      "hi": "अगला स्टेशन: बालेवाडी स्टेडियम (स्पोर्ट्स कॉम्प्लेक्स)। महालुंगे–बालेवाडी रोड के लिए गेट B का उपयोग करें।",
+      "mr": "पुढील स्थानक: बालेवाडी क्रीडा संकुल. म्हाळुंगे–बालेवाडी रस्त्यासाठी गेट B वापरा."
+    }
+  },
+  {
+    "segmentId": "pink-hop-11",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-11-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Approaching R K Laxman Museum Balewadi—celebrating India's iconic cartoonist and creator of 'The Common Man'.",
+          "hi": "आर. के. लक्ष्मण संग्रहालय बालेवाडी आ रहा है—जो भारत के महान कार्टूनिस्ट और 'द कॉमन मैन' के रचयिता को समर्पित है।",
+          "mr": "आर. के. लक्ष्मण संग्रहालय बालेवाडी येत आहे—भारताचे ज्येष्ठ व्यंगचित्रकार आणि 'द कॉमन मॅन'चे जनक यांना समर्पित वास्तू."
+        },
+        "thenText": {
+          "en": "Rasipuram Krishnaswami Laxman spent his later years in Pune, capturing decades of Indian civic life in his daily 'You Said It' cartoons.",
+          "hi": "आर. के. लक्ष्मण ने अपने अंतिम वर्ष पुणे में बिताए, जहाँ उन्होंने दशकों तक 'यू सेड इट' कार्टून के ज़रिए भारतीय जनजीवन को दर्शाया।",
+          "mr": "आर. के. लक्ष्मण यांनी आपल्या आयुष्याची उत्तरार्धातील वर्षे पुण्यात घालवली व 'यू सेड इट' मधून भारतीय समाजजीवन रेखाटले."
+        },
+        "nowText": {
+          "en": "Inaugurated in March 2022, the Balewadi museum features original caricatures, audio-animatronic exhibits, and Malgudi Days miniatures.",
+          "hi": "मार्च 2022 में उद्घाटित इस संग्रहालय में मूल व्यंग्यचित्र, एनिमेट्रॉनिक प्रदर्शनी और 'मालगुडी डेज़' के लघु मॉडल प्रदर्शित हैं।",
+          "mr": "मार्च २०२२ मध्ये सुरू झालेल्या या संग्रहालयात त्यांची मूळ व्यंगचित्रे, अ‍ॅनिमॅट्रॉनिक दालने आणि 'मालगुडी डेज'च्या प्रतिकृती आहेत."
+        },
+        "sourceTitle": "R. K. Laxman Museum — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/R._K._Laxman",
+        "placeId": "ChIJRKLaxmanMuseumPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: R K Laxman Museum Balewadi. Exit Gate A for the Common Man Gallery and museum gardens.",
+      "hi": "अगला स्टेशन: आर. के. लक्ष्मण संग्रहालय बालेवाडी। कॉमन मैन गैलरी और संग्रहालय उद्यान के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: आर. के. लक्ष्मण संग्रहालय बालेवाडी. कॉमन मॅन दालनासाठी गेट A मधून बाहेर पडा."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Mitcon Balewadi. Exit Gate A for MITCON Campus.",
+      "hi": "अगला स्टेशन: मिटकॉन बालेवाडी। मिटकॉन परिसर के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: मिटकॉन बालेवाडी. मिटकॉन संकुलासाठी गेट A वापरा."
+    }
+  },
+  {
+    "segmentId": "pink-hop-12",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-12-f1",
+        "eraTag": "now",
+        "text": {
+          "en": "Just ahead sits Balewadi High Street—Pune's pedestrian-friendly commercial boulevard of glass offices and open-air dining.",
+          "hi": "आगे बालेवाडी हाई स्ट्रीट है—पुणे का पैदल यात्रियों के अनुकूल आधुनिक व्यावसायिक क्षेत्र, जहाँ काँच के दफ्तर और ओपन-एयर रेस्तरां हैं।",
+          "mr": "पुढे बालेवाडी हाय स्ट्रीट आहे—पुण्यातील आधुनिक व्यावसायिक पट्टा, जिथे आयटी कार्यालये आणि मोकळी उपाहारगृहे आहेत."
+        },
+        "thenText": {
+          "en": "Developed in the 2010s over erstwhile farmland between Baner and Balewadi, this avenue pioneered Pune's walkable mixed-use business district model.",
+          "hi": "2010 के दशक में बाणेर और बालेवाडी के बीच विकसित इस मार्ग ने पुणे के मिक्स्ड-यूज़ व्यावसायिक जिले की शुरुआत की।",
+          "mr": "२०१० च्या दशकात बाणेर आणि बालेवाडी दरम्यान विकसित झालेल्या या भागाने पुण्यात पादचारी-केंद्रित व्यावसायिक संकुलाची नवी संकल्पना आणली."
+        },
+        "nowText": {
+          "en": "Metro access turns Balewadi High Street into a car-free evening hangout and corporate destination from central Pune.",
+          "hi": "मेट्रो से जुड़ने के बाद बालेवाडी हाई स्ट्रीट मध्य पुणे से बिना कार के पहुँचने वाला लोकप्रिय कॉर्पोरेट और शाम का केंद्र बन गया है।",
+          "mr": "मेट्रोमुळे मध्य पुण्यातून कारशिवाय थेट बालेवाडी हाय स्ट्रीटवर येणे आता सोपे झाले आहे."
+        },
+        "sourceTitle": "Balewadi — PMC Urban Corridor",
+        "sourceUrl": "https://pmc.gov.in/",
+        "placeId": "ChIJBalewadiHighStreet",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Balewadi High Street. Gate A opens directly onto the High Street Promenade.",
+      "hi": "अगला स्टेशन: बालेवाडी हाई स्ट्रीट। गेट A सीधे हाई स्ट्रीट प्रोमेनेड की ओर खुलता है।",
+      "mr": "पुढील स्थानक: बालेवाडी हाय स्ट्रीट. गेट A थेट हाय स्ट्रीट मार्गावर उघडते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: R K Laxman Museum Balewadi. Gate A leads straight to the R.K. Laxman Memorial.",
+      "hi": "अगला स्टेशन: आर. के. लक्ष्मण संग्रहालय बालेवाडी। गेट A सीधे आर. के. लक्ष्मण स्मारक की ओर जाता है।",
+      "mr": "पुढील स्थानक: आर. के. लक्ष्मण संग्रहालय बालेवाडी. गेट A थेट लक्ष्मण स्मारकाकडे जाते."
+    }
+  },
+  {
+    "segmentId": "pink-hop-13",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-13-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Approaching Balewadi Phata, Line 3 merges onto the historic Baner Road spine heading southeast toward Aundh and the University.",
+          "hi": "बालेवाडी फाटा के पास लाइन 3 बाणेर रोड के मुख्य मार्ग पर मिलती है और दक्षिण-पूर्व में औंध व विश्वविद्यालय की ओर बढ़ती है।",
+          "mr": "बालेवाडी फाट्याजवळ मार्गिका ३ मुख्य बाणेर रस्त्यावर येते आणि आग्नेयेकडे औंध व विद्यापीठाच्या दिशेने वळते."
+        },
+        "thenText": {
+          "en": "Balewadi Phata was once the quiet fork off the old Pune–Mumbai road where buses turned toward Balewadi village.",
+          "hi": "बालेवाडी फाटा कभी पुराने पुणे–मुंबई मार्ग का वह शांत मोड़ था, जहाँ से बसें बालेवाडी गांव की ओर मुड़ती थीं।",
+          "mr": "बालेवाडी फाटा हे पूर्वी जुन्या पुणे–मुंबई रस्त्यावरून बालेवाडी गावाकडे वळण्याचे एक शांत ठिकाण होते."
+        },
+        "nowText": {
+          "en": "It now anchors one of west Pune's busiest urban junctions connecting Baner, Balewadi, and the Katraj–Dehu bypass.",
+          "hi": "अब यह बाणेर, बालेवाडी और कात्रज–देहू बाईपास को जोड़ने वाले पश्चिम पुणे के सबसे व्यस्त चौराहों में से एक है।",
+          "mr": "आता हे बाणेर, बालेवाडी आणि कात्रज–देहू महामार्गाला जोडणारे पश्चिम पुण्यातील प्रमुख केंद्र बनले आहे."
+        },
+        "sourceTitle": "Baner–Balewadi Transit Corridor",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Baner",
+        "placeId": "ChIJBalewadiPhataPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Balewadi Phata. Gate A connects to the Baner Highway Junction.",
+      "hi": "अगला स्टेशन: बालेवाडी फाटा। गेट A बाणेर हाईवे जंक्शन से जुड़ता है।",
+      "mr": "पुढील स्थानक: बालेवाडी फाटा. गेट A बाणेर महामार्ग चौकाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Balewadi High Street. Gate B connects to Cummins Campus and the High Street promenade.",
+      "hi": "अगला स्टेशन: बालेवाडी हाई स्ट्रीट। गेट B कमिंस कैंपस और हाई स्ट्रीट प्रोमेनेड से जुड़ता है।",
+      "mr": "पुढील स्थानक: बालेवाडी हाय स्ट्रीट. गेट B कमिन्स संकुल आणि हाय स्ट्रीटकडे जाते."
+    }
+  },
+  {
+    "segmentId": "pink-hop-14",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-14-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "This longer express hop passes Baner Gaon and Baner Pashan Link Road—where future stations sit above Baner's heritage gaothan and hill ridge.",
+          "hi": "यह लंबा खंड बाणेर गांव और बाणेर पाषाण लिंक रोड से गुजरता है—जहाँ भावी स्टेशन बाणेर के पुराने गांवठान और पहाड़ी के ऊपर स्थित हैं।",
+          "mr": "हा लांब टप्पा बाणेर गाव आणि बाणेर पाषाण लिंक रोडवरून जातो—जिथे पुढील स्थानके बाणेरच्या जुन्या गावठाणाजवळ आहेत."
+        },
+        "thenText": {
+          "en": "Baner's hilltop Tukai Devi temple and stone vishranti mandaps watch over a village documented since Maratha-era revenue records.",
+          "hi": "बाणेर पहाड़ी पर स्थित तुकाई देवी मंदिर और पत्थर के मंडप मराठा काल के दस्तावेज़ों में दर्ज गांव की विरासत को संजोए हैं।",
+          "mr": "बाणेर टेकडीवरील तुकाई देवी मंदिर आणि दगडी मंडप मराठा काळातील नोंदींमध्ये असलेल्या जुन्या गावाची साक्ष देतात."
+        },
+        "nowText": {
+          "en": "The Baner–Pashan biodiversity hill ridge remains one of Pune's vital green lungs amid thriving residential avenues.",
+          "hi": "बाणेर–पाषाण जैवविविधता पहाड़ी आज भी घने आवासीय इलाकों के बीच पुणे के प्रमुख हरित फेफड़ों में से एक है।",
+          "mr": "बाणेर–पाषाण जैवविविधता टेकडी आजही वेगाने वाढणाऱ्या वस्तीमध्ये पुण्याचे महत्त्वाचे हरित फुफ्फुस आहे."
+        },
+        "sourceTitle": "Baner — Heritage & Urbanization",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Baner",
+        "placeId": "ChIJBanerGaonPune",
+        "verified": true
+      },
+      {
+        "id": "pink-14-f2",
+        "eraTag": "both",
+        "text": {
+          "en": "Approaching Aundh, look toward ITI Road and Parihar Chowk—long celebrated as Pune's first planned suburban avenue outside the old peths.",
+          "hi": "औंध के करीब, आईटीआई रोड और परिहार चौक की ओर देखें—जिसे पुराने पेठों के बाहर पुणे के पहले नियोजित उपनगरों में गिना जाता है।",
+          "mr": "औंधजवळ पोहोचताना आयटीआय रोड आणि परिहार चौकाकडे पहा—जुना पेठ परिसर सोडून पुण्यातील हे पहिले सुनियोजित उपनगर मानले जाते."
+        },
+        "thenText": {
+          "en": "Industrial Training Institute (ITI) Aundh and surrounding bungalows shaped Aundh into an educated, tree-lined enclave by the 1960s.",
+          "hi": "औंध के आईटीआई संस्थान और हरे-भरे बंगलों ने 1960 के दशक तक इसे एक शांत, शिक्षित उपनगर का रूप दिया।",
+          "mr": "१९६० च्या दशकापर्यंत आयटीआय औंध आणि हिरव्यागार बंगल्यांनी या भागाला एक सुशिक्षित व शांत उपनगराचे रूप दिले."
+        },
+        "nowText": {
+          "en": "Aundh station links Parihar Chowk, Bremen Chowk, and Sangvi commuters straight into the Hinjawadi–Shivajinagar spine.",
+          "hi": "औंध स्टेशन परिहार चौक, ब्रेमेन चौक और सांगवी के यात्रियों को सीधे हिंजवडी–शिवाजीनगर लाइन से जोड़ता है।",
+          "mr": "औंध स्थानक परिहार चौक, ब्रेमेन चौक आणि सांगवीतील प्रवाशांना थेट हिंजवडी–शिवाजीनगर मार्गाशी जोडते."
+        },
+        "sourceTitle": "Aundh, Pune — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Aundh,_Pune",
+        "placeId": "ChIJAundhPariharChowk",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Passing Baner Gaon & Baner Pashan Link Road. Next stop: Aundh — exit Gate A for Parihar Chowk and ITI Road.",
+      "hi": "बाणेर गांव और बाणेर पाषाण लिंक रोड से गुजरते हुए। अगला स्टेशन: औंध — परिहार चौक व आईटीआई रोड के लिए गेट A से निकलें।",
+      "mr": "बाणेर गाव व बाणेर पाषाण लिंक रोड ओलांडत आहोत. पुढील स्थानक: औंध — परिहार चौक व आयटीआय रोडसाठी गेट A वापरा."
+    },
+    "outboundClosingLine": {
+      "en": "Passing Baner Pashan Link Road & Baner Gaon. Next stop: Balewadi Phata — exit Gate A for Baner Highway Junction.",
+      "hi": "बाणेर पाषाण लिंक रोड व बाणेर गांव से गुजरते हुए। अगला स्टेशन: बालेवाडी फाटा — बाणेर हाईवे जंक्शन के लिए गेट A से निकलें।",
+      "mr": "बाणेर पाषाण लिंक रोड व बाणेर गाव ओलांडत आहोत. पुढील स्थानक: बालेवाडी फाटा — बाणेर महामार्ग चौकासाठी गेट A वापरा."
+    }
+  },
+  {
+    "segmentId": "pink-hop-15",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-15-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Between Aundh and Sakal Nagar, the viaduct sweeps along Ganeshkhind Road's northern tree canopy near the NCL scientific belt.",
+          "hi": "औंध और सकल नगर के बीच, वायाडक्ट गणेशखिंड रोड के हरे-भरे वृक्षों और एनसीएल वैज्ञानिक क्षेत्र के पास से गुजरता है।",
+          "mr": "औंध ते सकाळ नगर दरम्यान हा मार्ग गणेशखिंड रस्त्यावरील हिरव्यागार वृक्षराजीतून आणि एनसीएल संशोधन पट्ट्याजवळून जातो."
+        },
+        "thenText": {
+          "en": "Sakal Nagar grew alongside Pune's mid-century Marathi print journalism community and the neighboring National Chemical Laboratory (est. 1950) on Pashan Road.",
+          "hi": "सकल नगर का विकास पुणे की मध्य-शताब्दी की मराठी पत्रकारिता कॉलोनी और पाषाण रोड पर राष्ट्रीय रासायनिक प्रयोगशाला (स्था. 1950) के साथ हुआ।",
+          "mr": "सकाळ नगरचा विकास पुण्यातील पत्रकार वसाहतीसोबत आणि पाषाण रस्त्यावरील राष्ट्रीय रासायनिक प्रयोगशाळेच्या (स्था. १९५०) शेजारी झाला."
+        },
+        "nowText": {
+          "en": "Today Sakal Nagar station serves both research institutes along Dr. Homi Bhabha Road and Ganeshkhind's busy residential lanes.",
+          "hi": "आज सकल नगर स्टेशन डॉ. होमी भाभा रोड के शोध संस्थानों और गणेशखिंड की आवासीय गलियों दोनों की सेवा करता है।",
+          "mr": "आज सकाळ नगर स्थानक डॉ. होमी भाभा मार्गावरील संशोधन संस्था आणि गणेशखिंड परिसरातील रहिवाशांना सेवा देते."
+        },
+        "sourceTitle": "National Chemical Laboratory — Pune",
+        "sourceUrl": "https://en.wikipedia.org/wiki/National_Chemical_Laboratory",
+        "placeId": "ChIJSakalNagarPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Sakal Nagar. Gate A opens onto Sakal Nagar Avenue; Gate B connects toward NCL & Pashan Road.",
+      "hi": "अगला स्टेशन: सकल नगर। गेट A सकल नगर एवेन्यू पर खुलता है; गेट B एनसीएल व पाषाण रोड की ओर जुड़ता है।",
+      "mr": "पुढील स्थानक: सकाळ नगर. गेट A सकाळ नगर रस्त्याकडे तर गेट B एनसीएल व पाषाण रस्त्याकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Aundh. Exit Gate A for Parihar Chowk and ITI Road.",
+      "hi": "अगला स्टेशन: औंध। परिहार चौक और आईटीआई रोड के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: औंध. परिहार चौक आणि आयटीआय रोडसाठी गेट A मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "pink-hop-16",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-16-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Approaching Savitribai Phule Pune University (SPPU)—where an 1864 Governor's summer palace became the 'Oxford of the East'.",
+          "hi": "सावित्रीबाई फुले पुणे विश्वविद्यालय (SPPU) आ रहा है—जहाँ 1864 का गवर्नर का ग्रीष्मकालीन महल 'पूरब का ऑक्सफ़ोर्ड' बना।",
+          "mr": "सावित्रीबाई फुले पुणे विद्यापीठ (SPPU) येत आहे—जिथे १८६४ मधील गव्हर्नरचा मान्सून राजवाडा 'पूर्वेचे ऑक्सफर्ड' बनला."
+        },
+        "thenText": {
+          "en": "Commissioned in 1864 by Sir Bartle Frere and designed in basalt Gothic style by James Trubshaw with an 80-foot clock tower, it served Bombay Governors until the University of Poona opened on 10 February 1949.",
+          "hi": "1864 में सर बार्टल फ्रेरे द्वारा शुरू और जेम्स ट्रबशॉ द्वारा बेसाल्ट गोथिक शैली में निर्मित यह भवन बॉम्बे के गवर्नरों का आवास था, जिसे 10 फरवरी 1949 को पुणे विश्वविद्यालय को सौंपा गया।",
+          "mr": "१८६४ मध्ये सर बार्टल फ्रेअर यांनी सुरू केलेली व जेम्स ट्रबशॉ यांनी बेसॉल्ट गॉथिक शैलीत बांधलेली ही वास्तू १० फेब्रुवारी १९४९ रोजी पुणे विद्यापीठाचे मुख्य भवन बनली."
+        },
+        "nowText": {
+          "en": "Renamed in honor of pioneer educator Savitribai Phule, the 411-acre heritage campus sits adjacent to Chaturshringi Hill and a double-decker flyover below Line 3.",
+          "hi": "प्रथम महिला शिक्षिका सावित्रीबाई फुले के नाम पर स्थित यह 411 एकड़ का धरोहर परिसर चतुःशृंगी पहाड़ी और लाइन 3 के नीचे डबल-डेकर फ्लाईओवर से सटा है।",
+          "mr": "क्रांतिज्योती सावित्रीबाई फुले यांचे नाव लाभलेला हा ४११ एकरांचा परिसर चतुःशृंगी टेकडी व मार्गिका ३ खालील द्विस्तरीय उड्डाणपुलाशेजारी आहे."
+        },
+        "sourceTitle": "Savitribai Phule Pune University — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Savitribai_Phule_Pune_University",
+        "placeId": "ChIJSPPUMainBuilding",
+        "verified": true
+      },
+      {
+        "id": "pink-16-f2",
+        "eraTag": "both",
+        "text": {
+          "en": "Across Ganeshkhind sits Chaturshringi Temple, whose 90-foot hillside steps draw lakhs of Pune devotees each Navratri.",
+          "hi": "गणेशखिंड के पार चतुःशृंगी मंदिर स्थित है, जिसकी पहाड़ी सीढ़ियों पर हर नवरात्रि में लाखों पुनेवासी दर्शन के लिए आते हैं।",
+          "mr": "गणेशखिंडीच्या पलीकडे चतुःशृंगी मंदिर आहे, जिथे दर नवरात्रीत लाखो पुणेकर दर्शनासाठी येतात."
+        },
+        "thenText": {
+          "en": "Built during the Maratha Empire era on the slopes of Senapati Bapat Road ridge, the temple honors Pune's guardian goddess Ambareshwari.",
+          "hi": "मराठा साम्राज्य काल में सेनापति बापट रोड की ढलान पर निर्मित यह मंदिर पुणे की आराध्य देवी अंबरेश्वरी को समर्पित है।",
+          "mr": "मराठा काळात सेनापती बापट रस्त्यालगतच्या टेकडीवर बांधलेले हे मंदिर पुण्याच्या ग्रामदेवतेचे श्रद्धास्थान आहे."
+        },
+        "nowText": {
+          "en": "SPPU Metro station directly eases traffic around the historic University Circle junction.",
+          "hi": "SPPU मेट्रो स्टेशन ऐतिहासिक यूनिवर्सिटी सर्कल चौराहे के भारी ट्रैफिक को सीधे कम करता है।",
+          "mr": "SPPU मेट्रो स्थानकामुळे ऐतिहासिक विद्यापीठ चौकातील वाहतूक कोंडीतून मोठा दिलासा मिळतो."
+        },
+        "sourceTitle": "Chaturshringi Temple — Pune",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chaturshringi_Temple",
+        "placeId": "ChIJChaturshringiTemple",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Savitribai Phule Pune University (SPPU). Gate A leads to SPPU Main Gate; Gate B connects to Chaturshringi.",
+      "hi": "अगला स्टेशन: सावित्रीबाई फुले पुणे विश्वविद्यालय (SPPU)। गेट A मुख्य द्वार और गेट B चतुःशृंगी की ओर जाता है।",
+      "mr": "पुढील स्थानक: सावित्रीबाई फुले पुणे विद्यापीठ (SPPU). गेट A मुख्य प्रवेशद्वाराकडे तर गेट B चतुःशृंगीकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Sakal Nagar. Gate A opens toward Sakal Nagar Avenue.",
+      "hi": "अगला स्टेशन: सकल नगर। गेट A सकल नगर एवेन्यू की ओर खुलता है।",
+      "mr": "पुढील स्थानक: सकाळ नगर. गेट A सकाळ नगर रस्त्याकडे जाते."
+    }
+  },
+  {
+    "segmentId": "pink-hop-17",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-17-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Passing Bhosalenagar - RBI, the train approaches Agriculture College—home to one of Asia's oldest agricultural campuses (est. 1907).",
+          "hi": "भोसलेनगर - आरबीआई से गुजरते हुए ट्रेन कृषि महाविद्यालय की ओर बढ़ रही है—जो एशिया के सबसे पुराने कृषि संस्थानों (स्था. 1907) में से एक है।",
+          "mr": "भोसलेनगर - आरबीआय स्थानक ओलांडून मेट्रो कृषी महाविद्यालयाकडे येत आहे—आशियातील सर्वात जुन्या कृषी संकुलांपैकी एक (स्था. १९०७)."
+        },
+        "thenText": {
+          "en": "Born from Mahatma Jyotirao Phule's tireless advocacy for scientific farming education, agricultural classes began in 1879 and became an independent college in 1907–1908; its grand domed heritage stone building opened in 1911.",
+          "hi": "महात्मा ज्योतिराव फुले के कृषि शिक्षा के प्रयासों से प्रेरित यह संस्थान 1879 में प्रारंभ होकर 1907–1908 में स्वतंत्र महाविद्यालय बना; इसका भव्य गुंबद वाला पत्थर का भवन 1911 में पूरा हुआ।",
+          "mr": "महात्मा जोतीराव फुले यांच्या कृषी शिक्षणाच्या पाठपुराव्यामुळे १८७९ मध्ये सुरू झालेले वर्ग १९०७–१९०८ मध्ये स्वतंत्र महाविद्यालय बनले; याचे भव्य घुमटाचे दगडी भवन १९११ मध्ये बांधले गेले."
+        },
+        "nowText": {
+          "en": "Its historic central dome and experimental crop fields remain a landmark along Range Hills & Ganeshkhind Road, while RBI's Pune office sits nearby in Bhosalenagar.",
+          "hi": "इसका ऐतिहासिक गुंबद और प्रायोगिक खेत आज भी गणेशखिंड रोड की पहचान हैं, जबकि पास ही भोसलेनगर में आरबीआई का पुणे कार्यालय स्थित है।",
+          "mr": "त्याचा ऐतिहासिक घुमट आणि कृषी प्रक्षेत्र आजही गणेशखिंड रस्त्याची शान आहेत, तर शेजारीच भोसलेनगरमध्ये आरबीआयचे पुणे कार्यालय आहे."
+        },
+        "sourceTitle": "College of Agriculture, Pune — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/College_of_Agriculture,_Pune",
+        "placeId": "ChIJAgriCollegePune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Passing Bhosalenagar - RBI. Next stop: Agriculture College — exit Gate A for the 1907 heritage campus.",
+      "hi": "भोसलेनगर - आरबीआई से गुजरते हुए। अगला स्टेशन: कृषि महाविद्यालय — 1907 के ऐतिहासिक परिसर के लिए गेट A से निकलें।",
+      "mr": "भोसलेनगर - आरबीआय ओलांडत आहोत. पुढील स्थानक: कृषी महाविद्यालय — १९०७ च्या ऐतिहासिक संकुलासाठी गेट A वापरा."
+    },
+    "outboundClosingLine": {
+      "en": "Passing Bhosalenagar - RBI. Next stop: SPPU — exit Gate A for Savitribai Phule Pune University Main Gate.",
+      "hi": "भोसलेनगर - आरबीआई से गुजरते हुए। अगला स्टेशन: SPPU — सावित्रीबाई फुले पुणे विश्वविद्यालय के मुख्य द्वार के लिए गेट A से निकलें।",
+      "mr": "भोसलेनगर - आरबीआय ओलांडत आहोत. पुढील स्थानक: SPPU — पुणे विद्यापीठ मुख्य प्रवेशद्वारासाठी गेट A वापरा."
+    }
+  },
+  {
+    "segmentId": "pink-hop-18",
+    "tier": 1,
+    "verified": true,
+    "facts": [
+      {
+        "id": "pink-18-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Passing over Shivajinagar toward District Court, you reach Pune's 1925 stone judicial landmark—now the city's 3-line metro hub.",
+          "hi": "शिवाजीनगर को पार कर डिस्ट्रिक्ट कोर्ट की ओर बढ़ते हुए, आप पुणे के 1925 के ऐतिहासिक न्यायालय भवन और तीन-लाइन मेट्रो संगम पर पहुँचते हैं।",
+          "mr": "शिवाजीनगर ओलांडून जिल्हा न्यायालयाकडे येताना तुम्ही पुण्याच्या १९२५ मधील ऐतिहासिक न्यायसंकुलात व तीन मार्गिकांच्या संगमावर पोहोचता."
+        },
+        "thenText": {
+          "en": "Sanctioned in the mid-1920s (1923–1925) and opened in 1928 on the Mutha riverbank in Bhamburda (Shivajinagar), the colonial stone District & Sessions Court replaced cramped central-city courtrooms.",
+          "hi": "1923–1925 में स्वीकृत और 1928 में मुठा नदी के किनारे भांबुर्डा (शिवाजीनगर) में खुला यह भव्य पत्थर का जिला न्यायालय भवन शहर की प्रमुख न्यायिक धरोहर है।",
+          "mr": "१९२३–१९२५ दरम्यान मंजूर होऊन १९२८ मध्ये मुठा नदीकाठी भांबुर्ड्यात (शिवाजीनगर) सुरू झालेली ही भव्य दगडी इमारत पुण्याचा ऐतिहासिक न्यायिक वारसा आहे."
+        },
+        "nowText": {
+          "en": "District Court is Pune Metro's monumental 3-line interchange—linking elevated Pink and Aqua tracks with the deep 33-metre underground Purple Line below.",
+          "hi": "डिस्ट्रिक्ट कोर्ट पुणे मेट्रो का सबसे बड़ा 3-लाइन इंटरचेंज है—जो एलिवेटेड पिंक व एक्वा लाइनों को नीचे 33 मीटर गहरी भूमिगत पर्पल लाइन से जोड़ता है।",
+          "mr": "जिल्हा न्यायालय हे पुणे मेट्रोचे मुख्य त्रिवेणी इंटरचेंज आहे—जिथे उन्नत पिंक व अ‍ॅक्वा मार्गिका खाली ३३ मीटर खोल भुयारी पर्पल मार्गिकेशी जोडल्या आहेत."
+        },
+        "sourceTitle": "District Court Pune — Judicial Heritage",
+        "sourceUrl": "https://pune.dcourts.gov.in/",
+        "placeId": "ChIJDistrictCourtPune",
+        "verified": true
+      },
+      {
+        "id": "pink-18-f2",
+        "eraTag": "now",
+        "text": {
+          "en": "Changing at District Court lets Pink Line riders transfer directly to Purple (PCMC–Swargate) or Aqua (Vanaz–Ramwadi) in one concourse.",
+          "hi": "डिस्ट्रिक्ट कोर्ट पर पिंक लाइन के यात्री एक ही कॉनकोर्स से सीधे पर्पल (पीसीएमसी–स्वारगेट) या एक्वा (वनाज़–रामवाडी) लाइन बदल सकते हैं।",
+          "mr": "जिल्हा न्यायालय स्थानकावरून पिंक मार्गिकेचे प्रवासी एकाच कॉनकोर्समधून पर्पल (पीसीएमसी–स्वारगेट) किंवा अ‍ॅक्वा (वनाझ–रामवाडी) मार्गिकेवर बदलू शकतात."
+        },
+        "thenText": {
+          "en": "Crossing from Hinjawadi to Swargate or Pune Railway Station once required multiple auto-rickshaw and bus transfers across peak-hour bridges.",
+          "hi": "हिंजवडी से स्वारगेट या पुणे रेलवे स्टेशन जाने के लिए पहले भीड़भाड़ वाले पुलों पर कई बसें और ऑटो बदलने पड़ते थे।",
+          "mr": "हिंजवडीहून स्वारगेट किंवा पुणे रेल्वे स्थानकावर जाण्यासाठी पूर्वी अनेक बसेस आणि रिक्षा बदलाव्या लागत असत."
+        },
+        "nowText": {
+          "en": "Now a single smart transit ticket connects Hinjawadi IT Park across the entire Pune Metropolitan Region via District Court.",
+          "hi": "अब एक ही स्मार्ट टिकट डिस्ट्रिक्ट कोर्ट के माध्यम से हिंजवडी आईटी पार्क को पूरे पुणे महानगर से जोड़ता है।",
+          "mr": "आता एकाच स्मार्ट तिकिटावर जिल्हा न्यायालय स्थानकामार्गे हिंजवडी आयटी पार्क संपूर्ण पुणे शहराशी जोडले गेले आहे."
+        },
+        "sourceTitle": "Pune Metro — Civil Court (District Court) Interchange",
+        "sourceUrl": "https://en.wikipedia.org/wiki/District_Court_metro_station",
+        "placeId": "ChIJDistrictCourtInterchange",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Passing Shivaji Nagar viaduct. Terminal ahead: District Court — 3-line interchange for Pink, Purple & Aqua Lines!",
+      "hi": "शिवाजीनगर वायाडक्ट से गुजरते हुए। अंतिम स्टेशन: डिस्ट्रिक्ट कोर्ट — पिंक, पर्पल और एक्वा लाइनों का 3-लाइन इंटरचेंज!",
+      "mr": "शिवाजीनगर मार्ग ओलांडत आहोत. अंतिम स्थानक: जिल्हा न्यायालय — पिंक, पर्पल आणि अ‍ॅक्वा मार्गिकांचे त्रिवेणी इंटरचेंज!"
+    },
+    "outboundClosingLine": {
+      "en": "Passing Shivaji Nagar viaduct. Next stop: Agriculture College — Gate A serves the College of Agriculture campus.",
+      "hi": "शिवाजीनगर वायाडक्ट से गुजरते हुए। अगला स्टेशन: कृषि महाविद्यालय — गेट A कृषि महाविद्यालय परिसर की ओर जाता है।",
+      "mr": "शिवाजीनगर मार्ग ओलांडत आहोत. पुढील स्थानक: कृषी महाविद्यालय — गेट A कृषी महाविद्यालय संकुलाकडे जाते."
+    }
+  },
+  {
+    "segmentId": "purple-hop-01",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-01-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Departing PCMC Bhavan along the Old Mumbai–Pune Highway, Purple Line connects Pimpri-Chinchwad’s industrial belt straight to Pune’s historic core.",
+          "hi": "पुराने मुंबई–पुणे राजमार्ग के साथ पीसीएमसी भवन से निकलते हुए, पर्पल लाइन पिंपरी-चिंचवड के औद्योगिक क्षेत्र को पुणे के ऐतिहासिक केंद्र से जोड़ती है।",
+          "mr": "जुन्या मुंबई–पुणे महामार्गावरून पीसीएमसी भवन येथून सुटणारी पर्पल मार्गिका पिंपरी-चिंचवडच्या उद्योग पट्ट्याला पुण्याच्या ऐतिहासिक मध्यवर्ती भागाशी जोडते."
+        },
+        "thenText": {
+          "en": "Pimpri-Chinchwad grew rapidly after 1954 with Hindustan Antibiotics and TELCO (Tata Motors), earning its nickname as India’s Detroit.",
+          "hi": "1954 के बाद हिंदुस्तान एंटीबायोटिक्स और टेल्को (टाटा मोटर्स) के साथ पिंपरी-चिंचवड भारत के प्रमुख ऑटोमोबाइल केंद्र के रूप में उभरा।",
+          "mr": "१९५४ नंतर हिंदुस्तान अँटिबायोटिक्स आणि टेल्को (टाटा मोटर्स) मुळे पिंपरी-चिंचवड देशातील प्रमुख वाहन उद्योग नगरी म्हणून विकसित झाले."
+        },
+        "nowText": {
+          "en": "Elevated Purple Line trains glide above Grade Separators along PCMC’s civic headquarters and Sant Tukaram Nagar.",
+          "hi": "एलिवेटेड पर्पल लाइन ट्रेनें पीसीएमसी मुख्यालय और संत तुकाराम नगर के ऊपर सुगम सफर प्रदान करती हैं।",
+          "mr": "उन्नत पर्पल मेट्रो गाड्या पीसीएमसी मुख्यालय आणि संत तुकाराम नगरवरून वेगवान प्रवास देतात."
+        },
+        "sourceTitle": "Pune Metro Purple Line — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Purple_Line_(Pune_Metro)",
+        "placeId": "ChIJPCMCMetroPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Sant Tukaram Nagar. Gate A opens toward YCM Hospital Rd; Gate B connects to Vallabhnagar ST Stand.",
+      "hi": "अगला स्टेशन: संत तुकाराम नगर। गेट A वाईसीएम अस्पताल रोड और गेट B वल्लभनगर बस स्टैंड से जुड़ता है।",
+      "mr": "पुढील स्थानक: संत तुकाराम नगर. गेट A वायसीएम रुग्णालय रस्त्याकडे तर गेट B वल्लभनगर बस स्थानकाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Approaching terminal: PCMC Bhavan. Exit Gate A for Pimpri-Chinchwad Municipal HQ.",
+      "hi": "अंतिम स्टेशन आ रहा है: पीसीएमसी भवन। पीसीएमसी मुख्यालय के लिए गेट A से निकलें।",
+      "mr": "अंतिम स्थानक येत आहे: पीसीएमसी भवन. महापालिका मुख्यालयासाठी गेट A मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "purple-hop-02",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-02-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Passing Vallabhnagar toward Bhosari (Nashik Phata), look east toward one of Pune’s largest multi-tier highway flyovers.",
+          "hi": "वल्लभनगर से भोसरी (नाशिक फाटा) की ओर बढ़ते हुए, पूर्व में पुणे के सबसे बड़े बहु-स्तरीय फ्लाईओवर को देखें।",
+          "mr": "वल्लभनगरहून भोसरी (नाशिक फाटा) कडे जाताना पूर्वेकडे पुण्यातील एक प्रमुख द्विस्तरीय उड्डाणपूल दिसतो."
+        },
+        "thenText": {
+          "en": "Bhosari—historically Bhojapur—dates back over two millennia, with archaeological finds linking it to Satavahana-era settlements.",
+          "hi": "भोसरी (प्राचीन भोजपुर) का इतिहास दो हज़ार वर्ष पुराना है, जहाँ सातवाहन कालीन बस्तियों के पुरातात्विक प्रमाण मिले हैं।",
+          "mr": "भोसरी (प्राचीन भोजपूर) चा इतिहास दोन हजार वर्षांपेक्षा जुना असून येथे सातवाहनकालीन वस्तीचे पुरावे आढळले आहेत."
+        },
+        "nowText": {
+          "en": "Today Bhosari MIDC and Nashik Phata link the Pune–Nashik highway corridor directly into the metro grid.",
+          "hi": "आज भोसरी एमआईडीसी और नाशिक फाटा पुणे–नाशिक राजमार्ग को सीधे मेट्रो नेटवर्क से जोड़ते हैं।",
+          "mr": "आज भोसरी एमआयडीसी आणि नाशिक फाटा पुणे–नाशिक महामार्गाला थेट मेट्रो नेटवर्कशी जोडतात."
+        },
+        "sourceTitle": "Bhosari — History & MIDC",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bhosari",
+        "placeId": "ChIJBhosariNashikPhata",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Bhosari (Nashik Phata). Gate A serves Nashik Phata Flyover and Nashik Highway buses.",
+      "hi": "अगला स्टेशन: भोसरी (नाशिक फाटा)। गेट A नाशिक फाटा फ्लाईओवर और नाशिक रोड बसों से जुड़ता है।",
+      "mr": "पुढील स्थानक: भोसरी (नाशिक फाटा). गेट A नाशिक फाटा उड्डाणपूल व नाशिक रोड बससेवेशी जोडते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Sant Tukaram Nagar. Gate B connects to Vallabhnagar bus hub.",
+      "hi": "अगला स्टेशन: संत तुकाराम नगर। गेट B वल्लभनगर बस हब से जुड़ता है।",
+      "mr": "पुढील स्थानक: संत तुकाराम नगर. गेट B वल्लभनगर बस स्थानकाकडे जाते."
+    }
+  },
+  {
+    "segmentId": "purple-hop-03",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-03-f1",
+        "eraTag": "now",
+        "text": {
+          "en": "Approaching Kasarwadi, the elevated metro runs parallel to the historic Pune–Lonavala suburban railway tracks.",
+          "hi": "कासरवाडी के पास एलिवेटेड मेट्रो ऐतिहासिक पुणे–लोनावला उपनगरीय रेलवे लाइन के समानांतर चलती है।",
+          "mr": "कासरवाडीजवळ उन्नत मेट्रो ऐतिहासिक पुणे–लोणावळा लोकल रेल्वे मार्गाच्या समांतर धावते."
+        },
+        "thenText": {
+          "en": "The Great Indian Peninsula Railway first connected Pune and Kirkee along this alignment in the late 1850s.",
+          "hi": "1850 के दशक के अंत में ग्रेट इंडियन पेनिनसुला रेलवे ने इसी मार्ग से पुणे और खड़की को जोड़ा था।",
+          "mr": "१८५० च्या उत्तरार्धात ग्रेट इंडियन पेनिन्सुला रेल्वेने याच मार्गावरून पुणे आणि खडकीला जोडले."
+        },
+        "nowText": {
+          "en": "Kasarwadi offers quick pedestrian transfer between Pune suburban local trains and Purple Line metro coaches.",
+          "hi": "कासरवाडी पुणे लोकल ट्रेन और पर्पल लाइन मेट्रो के बीच त्वरित पैदल इंटरचेंज सुविधा देता है।",
+          "mr": "कासरवाडी स्थानक पुणे लोकल रेल्वे आणि पर्पल मेट्रो दरम्यान जलद अदलाबदलीची सोय देते."
+        },
+        "sourceTitle": "Pune Suburban Railway & Metro",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pune_Suburban_Railway",
+        "placeId": "ChIJKasarwadiPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Kasarwadi. Gate A leads to Kasarwadi Suburban Railway Halt.",
+      "hi": "अगला स्टेशन: कासरवाडी। गेट A कासरवाडी लोकल रेलवे हॉल्ट की ओर जाता है।",
+      "mr": "पुढील स्थानक: कासरवाडी. गेट A कासरवाडी लोकल रेल्वे स्थानकाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Bhosari (Nashik Phata). Gate B leads to Bhosari MIDC Road.",
+      "hi": "अगला स्टेशन: भोसरी (नाशिक फाटा)। गेट B भोसरी एमआईडीसी रोड की ओर जाता है।",
+      "mr": "पुढील स्थानक: भोसरी (नाशिक फाटा). गेट B भोसरी एमआयडीसी रस्त्याकडे जाते."
+    }
+  },
+  {
+    "segmentId": "purple-hop-04",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-04-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Passing through Phugewadi along the edge of Dapodi and Pimpri’s eastern manufacturing belt.",
+          "hi": "दापोडी और पिंपरी के पूर्वी विनिर्माण क्षेत्र के किनारे फुगेवाडी से गुजरते हुए।",
+          "mr": "दापोडी आणि पिंपरीच्या पूर्व औद्योगिक पट्ट्यालगत फुगेवाडीतून प्रवास करत आहोत."
+        },
+        "thenText": {
+          "en": "Phugewadi stood just north of the historic Pavana–Mula confluence separating British-era Kirkee from Pimpri.",
+          "hi": "फुगेवाडी ऐतिहासिक पवना–मुला संगम के ठीक उत्तर में स्थित था, जो खड़की और पिंपरी को अलग करता था।",
+          "mr": "फुगेवाडी हे ऐतिहासिक पवना–मुळा संगमाच्या उत्तरेस वसलेले होते."
+        },
+        "nowText": {
+          "en": "The elevated station was among the earliest operational stops opened on Pune Metro’s PCMC–Phugewadi inaugural stretch in March 2022.",
+          "hi": "यह एलिवेटेड स्टेशन मार्च 2022 में खुले पुणे मेट्रो के पहले पीसीएमसी–फुगेवाडी खंड के शुरुआती स्टेशनों में से एक था।",
+          "mr": "मार्च २०२२ मध्ये सुरू झालेल्या पुणे मेट्रोच्या पीसीएमसी–फुगेवाडी पहिल्या टप्प्यातील हे एक प्रमुख स्थानक आहे."
+        },
+        "sourceTitle": "Pune Metro Inaugural Phase (2022)",
+        "sourceUrl": "https://www.punemetrorail.org/",
+        "placeId": "ChIJPhugewadiPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Phugewadi. Gate A connects to Sandvik Asia Chowk and industrial corridors.",
+      "hi": "अगला स्टेशन: फुगेवाडी। गेट A सैंडविक एशिया चौक और औद्योगिक कॉरिडोर से जुड़ता है।",
+      "mr": "पुढील स्थानक: फुगेवाडी. गेट A सँडविक एशिया चौक आणि औद्योगिक मार्गाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Kasarwadi. Gate A connects to Kasarwadi Railway Station.",
+      "hi": "अगला स्टेशन: कासरवाडी। गेट A कासरवाडी रेलवे स्टेशन से जुड़ता है।",
+      "mr": "पुढील स्थानक: कासरवाडी. गेट A कासरवाडी रेल्वे स्थानकाकडे जाते."
+    }
+  },
+  {
+    "segmentId": "purple-hop-05",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-05-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Approaching Dapodi—home to the historic College of Military Engineering (CME) on the Pavana–Mula river peninsula.",
+          "hi": "दापोडी आ रहा है—जो पवना–मुला नदी के संगम प्रायद्वीप पर स्थित ऐतिहासिक कॉलेज ऑफ मिलिट्री इंजीनियरिंग (CME) का घर है।",
+          "mr": "दापोडी येत आहे—पवना–मुळा संगमाजवळ असलेल्या ऐतिहासिक कॉलेज ऑफ मिलिटरी इंजिनिअरिंग (CME) चे ठिकाण."
+        },
+        "thenText": {
+          "en": "Established in 1943 in Roorkee and shifted to Dapodi, Pune in 1948, CME trained generations of Indian Army Corps of Engineers officers.",
+          "hi": "1943 में रुड़की में स्थापित और 1948 में पुणे के दापोडी स्थानांतरित, सीएमई ने भारतीय सेना के इंजीनियर अधिकारियों की कई पीढ़ियों को प्रशिक्षित किया।",
+          "mr": "१९४३ मध्ये रुरकी येथे स्थापन होऊन १९४८ मध्ये दापोडीत आलेल्या सीएमईने भारतीय लष्कराच्या अभियंत्यांच्या अनेक पिढ्या घडवल्या."
+        },
+        "nowText": {
+          "en": "Dapodi marks the gateway where Purple Line crosses from Pimpri-Chinchwad Municipal limits into Pune city limits.",
+          "hi": "दापोडी वह प्रवेशद्वार है जहाँ पर्पल लाइन पीसीएमसी सीमा से पुणे शहर सीमा में प्रवेश करती है।",
+          "mr": "दापोडी हे प्रवेशद्वार आहे जिथून पर्पल मार्गिका पिंपरी-चिंचवडमधून पुणे महापालिका हद्दीत प्रवेश करते."
+        },
+        "sourceTitle": "College of Military Engineering, Pune",
+        "sourceUrl": "https://en.wikipedia.org/wiki/College_of_Military_Engineering,_Pune",
+        "placeId": "ChIJDapodiCMEPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Dapodi. Gate A leads toward Harris Bridge North and CME approaches.",
+      "hi": "अगला स्टेशन: दापोडी। गेट A हैरिस ब्रिज नॉर्थ और सीएमई मार्ग की ओर जाता है।",
+      "mr": "पुढील स्थानक: दापोडी. गेट A हॅरिस पूल उत्तर व सीएमई मार्गाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Phugewadi. Exit Gate B for Phugewadi Gaothan.",
+      "hi": "अगला स्टेशन: फुगेवाडी। फुगेवाडी गांवठान के लिए गेट B से निकलें।",
+      "mr": "पुढील स्थानक: फुगेवाडी. फुगेवाडी गावठाणासाठी गेट B वापरा."
+    }
+  },
+  {
+    "segmentId": "purple-hop-06",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-06-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Crossing the Mula River beside historic Harris Bridge toward Bopodi—built in 1859 as a key stone masonry span.",
+          "hi": "बोपोडी की ओर बढ़ते हुए ऐतिहासिक हैरिस ब्रिज के बगल में मुला नदी पार कर रहे हैं—जिसे 1859 में पत्थर से बनाया गया था।",
+          "mr": "बोपोडीकडे जाताना १८५९ मध्ये बांधलेल्या ऐतिहासिक हॅरिस पुलाशेजारून आपण मुळा नदी ओलांडत आहोत."
+        },
+        "thenText": {
+          "en": "Named after 19th-century Bombay Governor Lord Harris, the bridge carried horse carriages and early trams linking Poona to Kirkee.",
+          "hi": "19वीं सदी के बॉम्बे गवर्नर लॉर्ड हैरिस के नाम पर बना यह पुल पुणे और खड़की के बीच तांगों और प्रारंभिक वाहनों को जोड़ता था।",
+          "mr": "१९ व्या शतकातील बॉम्बे गव्हर्नर लॉर्ड हॅरिस यांच्या नावाचा हा पूल पुणे व खडकीला जोडणारा मुख्य दुवा होता."
+        },
+        "nowText": {
+          "en": "A dedicated metro viaduct crosses beside Harris Bridge, carrying Purple Line riders toward Khadki and Aundh Road.",
+          "hi": "हैरिस ब्रिज के बगल में बना समर्पित मेट्रो वायाडक्ट यात्रियों को खड़की और औंध रोड की ओर ले जाता है।",
+          "mr": "हॅरिस पुलाशेजारील समर्पित मेट्रो पुलावरून प्रवासी खडकी आणि औंध रोडच्या दिशेने जातात."
+        },
+        "sourceTitle": "Bopodi & Mula River Crossing",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bopodi",
+        "placeId": "ChIJBopodiHarrisBridge",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Bopodi. Gate A connects to Harris Bridge South and Aundh–Bopodi Link Road.",
+      "hi": "अगला स्टेशन: बोपोडी। गेट A हैरिस ब्रिज साउथ और औंध–बोपोडी लिंक रोड से जुड़ता है।",
+      "mr": "पुढील स्थानक: बोपोडी. गेट A हॅरिस पूल दक्षिण व औंध–बोपोडी जोड रस्त्याकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Dapodi. Exit Gate B for Dapodi Railway Station.",
+      "hi": "अगला स्टेशन: दापोडी। दापोडी रेलवे स्टेशन के लिए गेट B से निकलें।",
+      "mr": "पुढील स्थानक: दापोडी. दापोडी रेल्वे स्थानकासाठी गेट B मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "purple-hop-07",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-07-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Entering Khadki—site of the 1817 Battle of Khadki and one of Maharashtra’s oldest cantonment townships.",
+          "hi": "खड़की में प्रवेश—1817 के खड़की युद्ध की भूमि और महाराष्ट्र की सबसे पुरानी छावनियों में से एक।",
+          "mr": "खडकीत प्रवेश—१८१७ मधील खडकीच्या लढाईचे ठिकाण आणि महाराष्ट्रातील सर्वात जुन्या लष्करी छावण्यांपैकी एक."
+        },
+        "thenText": {
+          "en": "Following the November 1817 battle during the Third Anglo-Maratha War, Kirkee Cantonment became a major military & ordnance hub with the Ammunition Factory (1869).",
+          "hi": "1817 के तीसरे आंग्ल-मराठा युद्ध के बाद, खड़की छावनी 1869 में स्थापित आयुध निर्माणी के साथ एक बड़ा सैन्य केंद्र बन गई।",
+          "mr": "१८१७ मधील तिसऱ्या अँग्लो-मराठा युद्धानंतर १८६९ मध्ये दारूगोळा कारखान्यासह खडकी लष्करी छावणी म्हणून विकसित झाली."
+        },
+        "nowText": {
+          "en": "Tree-lined colonial barracks and Khadki War Cemetery still flank the Old Mumbai–Pune Highway beside the metro station.",
+          "hi": "हरे-भरे औपनिवेशिक बैरक और खड़की वॉर सेमेट्री आज भी मेट्रो स्टेशन के पास पुराने राजमार्ग के किनारे स्थित हैं।",
+          "mr": "झाडांनी नटलेल्या जुन्या बराकी आणि खडकी युद्ध स्मारक आजही मेट्रो स्थानकाजवळ पाहायला मिळतात."
+        },
+        "sourceTitle": "Khadki — Cantonment & History",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Khadki",
+        "placeId": "ChIJKhadkiCantonment",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Khadki. Exit Gate A for Khadki Cantonment and Old Kirkee Market.",
+      "hi": "अगला स्टेशन: खड़की। खड़की छावनी और पुराने बाज़ार के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: खडकी. खडकी छावणी व जुन्या बाजारपेठेसाठी गेट A मधून बाहेर पडा."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Bopodi. Gate B connects to Aundh–Bopodi Link Road.",
+      "hi": "अगला स्टेशन: बोपोडी। गेट B औंध–बोपोडी लिंक रोड से जुड़ता है।",
+      "mr": "पुढील स्थानक: बोपोडी. गेट B औंध–बोपोडी जोड रस्त्याकडे जाते."
+    }
+  },
+  {
+    "segmentId": "purple-hop-08",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-08-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Gliding from Khadki to Range Hill—the final elevated stop before Purple Line dives deep underground beneath Shivajinagar.",
+          "hi": "खड़की से रेंज हिल की ओर—शिवाजीनगर के नीचे गहरी भूमिगत सुरंग में उतरने से पहले यह अंतिम एलिवेटेड स्टेशन है।",
+          "mr": "खडकीहून रेंज हिलकडे—शिवाजीनगरखालील खोल भुयारी मार्गात उतरण्यापूर्वीचे हे शेवटचे उन्नत स्थानक आहे."
+        },
+        "thenText": {
+          "en": "Range Hills took its name from historic artillery practice ranges laid along the northern edge of Ganeshkhind and Bhamburda.",
+          "hi": "रेंज हिल्स का नाम गणेशखिंड और भांबुर्डा के उत्तरी किनारे पर स्थित ऐतिहासिक तोपखाना अभ्यास मैदानों से पड़ा।",
+          "mr": "गणेशखिंड आणि भांबुर्ड्याच्या उत्तरेकडील ऐतिहासिक तोफखाना सराव मैदानांवरून या परिसराला रेंज हिल्स हे नाव पडले."
+        },
+        "nowText": {
+          "en": "Just south of Range Hill platform, twin TBM-bored tunnels plunge under the Mutha river basin and heritage peths.",
+          "hi": "रेंज हिल प्लेटफॉर्म के ठीक दक्षिण में दोहरी टीबीएम सुरंगें मुठा नदी बेसिन और पुराने पेठों के नीचे उतरती हैं।",
+          "mr": "रेंज हिल स्थानकाच्या लगेच दक्षिणेस जुळे भुयारी बोगदे मुळा-मुठा खोरे आणि जुन्या पेठांखाली उतरतात."
+        },
+        "sourceTitle": "Range Hill — Pune Metro Portal",
+        "sourceUrl": "https://www.punemetrorail.org/",
+        "placeId": "ChIJRangeHillPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Range Hill. Gate A opens toward Range Hills Portal and Ganeshkhind edge.",
+      "hi": "अगला स्टेशन: रेंज हिल। गेट A रेंज हिल्स पोर्टल और गणेशखिंड रोड की ओर खुलता है।",
+      "mr": "पुढील स्थानक: रेंज हिल. गेट A रेंज हिल प्रवेशद्वार व गणेशखिंड रस्त्याकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Khadki. Exit Gate A for Khadki Cantonment.",
+      "hi": "अगला स्टेशन: खड़की। खड़की छावनी के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: खडकी. खडकी छावणीसाठी गेट A मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "purple-hop-09",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-09-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Descending into the underground portal toward Shivaji Nagar—connecting Pune’s historic 1925 railway terminal and MSRTC bus hub.",
+          "hi": "शिवाजीनगर की ओर भूमिगत सुरंग में उतरते हुए—जो पुणे के 1925 के रेलवे टर्मिनल और एसटी बस हब को जोड़ता है।",
+          "mr": "शिवाजीनगरकडे भुयारी मार्गात प्रवेश—पुण्याच्या १९२५ मधील रेल्वे स्थानक व एस.टी. बस स्थानकाला जोडणारे केंद्र."
+        },
+        "thenText": {
+          "en": "Originally called Bhamburda until renamed in honor of Chhatrapati Shivaji Maharaj, Shivajinagar grew into Pune’s modern western civic center in the 1920s.",
+          "hi": "मूल रूप से भांबुर्डा कहलाने वाला शिवाजीनगर 1920 के दशक में आधुनिक पुणे के प्रमुख नागरिक व परिवहन केंद्र के रूप में विकसित हुआ।",
+          "mr": "पूर्वी भांबुर्डा म्हणून ओळखला जाणारा हा भाग छत्रपती शिवाजी महाराजांच्या नावाने ओळखला जाऊ लागला व १९२० च्या दशकात आधुनिक केंद्र बनला."
+        },
+        "nowText": {
+          "en": "Underground Shivaji Nagar station provides escalators straight to Shivajinagar Railway Station and MSRTC Wakdewadi/Shivajinagar stands.",
+          "hi": "भूमिगत शिवाजीनगर स्टेशन एस्केलेटर के माध्यम से रेलवे स्टेशन और एमएसआरटीसी बस स्टैंड से सीधे जुड़ता है।",
+          "mr": "भुयारी शिवाजीनगर स्थानक सरकत्या जिन्यांद्वारे थेट रेल्वे स्थानक आणि एस.टी. स्थानकाशी जोडलेले आहे."
+        },
+        "sourceTitle": "Shivajinagar, Pune — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Shivajinagar,_Pune",
+        "placeId": "ChIJShivajinagarMetro",
+        "verified": true
+      },
+      {
+        "id": "purple-09-f2",
+        "eraTag": "now",
+        "text": {
+          "en": "Shivaji Nagar is also adjacent to Line 3’s elevated viaduct—with full multi-line transfers routed seamlessly one stop south at District Court.",
+          "hi": "शिवाजीनगर लाइन 3 के एलिवेटेड वायाडक्ट से भी सटा है—जहाँ सभी लाइनों का मुख्य इंटरचेंज अगले स्टेशन डिस्ट्रिक्ट कोर्ट पर है।",
+          "mr": "शिवाजीनगर हे मार्गिका ३ च्या उन्नत मार्गाजवळ असून मुख्य अदलाबदल एका स्थानकापुढे जिल्हा न्यायालय येथे होते."
+        },
+        "thenText": {
+          "en": "Early Pune–Mumbai trains stopped at Bhamburda as a quiet suburban halt serving Fergusson College and Deccan Gymkhana.",
+          "hi": "शुरुआती पुणे–मुंबई ट्रेनें फर्ग्यूसन कॉलेज और डेक्कन जिमखाना के यात्रियों के लिए भांबुर्डा के छोटे हॉल्ट पर रुकती थीं।",
+          "mr": "सुरुवातीच्या पुणे–मुंबई गाड्या फर्ग्युसन कॉलेज व डेक्कनच्या प्रवाशांसाठी भांबुर्डा स्थानकावर थांबत असत."
+        },
+        "nowText": {
+          "en": "Today it forms part of Pune’s busiest multi-modal transit triangle alongside District Court and Pune Junction.",
+          "hi": "आज यह डिस्ट्रिक्ट कोर्ट और पुणे जंक्शन के साथ शहर के सबसे व्यस्त मल्टी-मॉडल ट्रांज़िट त्रिकोण का हिस्सा है।",
+          "mr": "आज हे स्थानक जिल्हा न्यायालय व पुणे जंक्शनसोबत शहराच्या प्रमुख वाहतूक केंद्राचा भाग आहे."
+        },
+        "sourceTitle": "Shivajinagar Metro Station — Pune Metro",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Shivaji_Nagar_metro_station_(Pune)",
+        "placeId": "ChIJShivajinagarTransitHub",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Entering Tunnel Mode! Next stop: Shivaji Nagar (Underground). Gate A leads to Shivajinagar Railway Terminal.",
+      "hi": "टनल मोड शुरू! अगला स्टेशन: शिवाजी नगर (भूमिगत)। गेट A रेलवे टर्मिनल की ओर जाता है।",
+      "mr": "भुयारी मोड सुरू! पुढील स्थानक: शिवाजीनगर (भुयारी). गेट A रेल्वे स्थानकाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Emerging above ground! Next stop: Range Hill. Gate A serves Range Hills & Ganeshkhind.",
+      "hi": "सुरंग से बाहर निकल रहे हैं! अगला स्टेशन: रेंज हिल। गेट A रेंज हिल्स और गणेशखिंड की ओर जाता है।",
+      "mr": "भुयारातून बाहेर येत आहोत! पुढील स्थानक: रेंज हिल. गेट A रेंज हिल्स व गणेशखिंडकडे जाते."
+    }
+  },
+  {
+    "segmentId": "purple-hop-10",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-10-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Underground Tunnel Mode: Diving 33 metres deep toward District Court—India’s deepest metro interchange station, beneath the Mutha riverbed.",
+          "hi": "भूमिगत टनल मोड: मुठा नदी तल के नीचे भारत के सबसे गहरे मेट्रो इंटरचेंज स्टेशनों में से एक—डिस्ट्रिक्ट कोर्ट की ओर 33 मीटर गहराई में।",
+          "mr": "भुयारी मोड: मुठा नदीपात्राखाली ३३ मीटर खोलीवर असलेल्या जिल्हा न्यायालय या देशातील सर्वात खोल मेट्रो इंटरचेंजकडे प्रवास."
+        },
+        "thenText": {
+          "en": "Sanctioned in 1923–1925 and opened in 1928, the historic Pune District Court building stands directly above this multi-level engineering marvel.",
+          "hi": "1923–1925 में स्वीकृत और 1928 में खुला ऐतिहासिक पुणे जिला न्यायालय भवन ठीक इस बहु-स्तरीय स्टेशन के ऊपर स्थित है।",
+          "mr": "१९२३–१९२५ दरम्यान मंजूर होऊन १९२८ मध्ये सुरू झालेली ऐतिहासिक जिल्हा न्यायालय इमारत या स्थानकाच्या थेट वर आहे."
+        },
+        "nowText": {
+          "en": "District Court’s soaring skylight atrium channels natural daylight down 33 metres into the Purple Line underground concourse.",
+          "hi": "डिस्ट्रिक्ट कोर्ट का विशाल स्काईलाइट एट्रियम प्राकृतिक दिन की रोशनी को 33 मीटर नीचे भूमिगत कॉनकोर्स तक पहुँचाता है।",
+          "mr": "जिल्हा न्यायालय स्थानकाच्या भव्य स्कायलाईटमधून नैसर्गिक सूर्यप्रकाश ३३ मीटर खोल भुयारी कॉनकोर्सपर्यंत पोहोचतो."
+        },
+        "sourceTitle": "Civil Court (District Court) Metro Station",
+        "sourceUrl": "https://en.wikipedia.org/wiki/District_Court_metro_station",
+        "placeId": "ChIJDistrictCourtDeepHub",
+        "verified": true
+      },
+      {
+        "id": "purple-10-f2",
+        "eraTag": "now",
+        "text": {
+          "en": "At District Court, riders can ascend via high-speed escalators to catch elevated Pink Line (Hinjawadi) or Aqua Line (Vanaz–Ramwadi) trains.",
+          "hi": "डिस्ट्रिक्ट कोर्ट पर यात्री हाई-स्पीड एस्केलेटर से ऊपर जाकर पिंक लाइन (हिंजवडी) या एक्वा लाइन (वनाज़–रामवाडी) पकड़ सकते हैं।",
+          "mr": "जिल्हा न्यायालय स्थानकावरून प्रवासी सरकत्या जिन्यांनी वर जाऊन पिंक (हिंजवडी) किंवा अ‍ॅक्वा (वनाझ–रामवाडी) मेट्रो पकडू शकतात."
+        },
+        "thenText": {
+          "en": "Before the metro, crossing the Mutha bridges between Shivajinagar and Kasba Peth took 25 minutes during peak traffic.",
+          "hi": "मेट्रो से पहले, पीक ट्रैफिक में शिवाजीनगर और कसबा पेठ के बीच मुठा पुल पार करने में 25 मिनट लग जाते थे।",
+          "mr": "मेट्रोपूर्वी गर्दीच्या वेळी शिवाजीनगर ते कसबा पेठ दरम्यान मुठा पूल ओलांडायला २५ मिनिटे लागत असत."
+        },
+        "nowText": {
+          "en": "Twin bored tunnels beneath the riverbed cover the same distance smoothly in under two minutes.",
+          "hi": "नदी तल के नीचे बनी दोहरी सुरंगें यही दूरी दो मिनट से भी कम समय में तय करती हैं।",
+          "mr": "नदीपात्राखालील जुळ्या भुयारी बोगद्यांमुळे हेच अंतर दोन मिनिटांहून कमी वेळात पार होते."
+        },
+        "sourceTitle": "Pune Metro Engineering Highlights",
+        "sourceUrl": "https://www.punemetrorail.org/",
+        "placeId": "ChIJMuthaRiverTunnel",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: District Court (Underground). Interchange for Pink Line (Line 3) & Aqua Line (Line 2)!",
+      "hi": "अगला स्टेशन: डिस्ट्रिक्ट कोर्ट (भूमिगत)। पिंक लाइन (लाइन 3) और एक्वा लाइन (लाइन 2) का इंटरचेंज!",
+      "mr": "पुढील स्थानक: जिल्हा न्यायालय (भुयारी). पिंक (मार्गिका ३) व अ‍ॅक्वा (मार्गिका २) साठी इंटरचेंज!"
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Shivaji Nagar (Underground). Exit Gate A for Shivajinagar Railway Station.",
+      "hi": "अगला स्टेशन: शिवाजी नगर (भूमिगत)। शिवाजीनगर रेलवे स्टेशन के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: शिवाजीनगर (भुयारी). रेल्वे स्थानकासाठी गेट A मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "purple-hop-11",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-11-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Tunneling beneath Pune’s oldest heritage core—Kasba Peth—where Shaniwar Wada (1732), Lal Mahal, and Kasba Ganpati stand.",
+          "hi": "पुणे के सबसे पुराने ऐतिहासिक केंद्र—कसबा पेठ—के नीचे सुरंग सफर, जहाँ शनिवार वाड़ा (1732), लाल महल और कसबा गणपति स्थित हैं।",
+          "mr": "पुण्याच्या सर्वात जुन्या वारसा भागाखाली—कसबा पेठेखाली भुयारी प्रवास, जिथे शनिवारवाडा (१७३२), लाल महाल व कसबा गणपती आहेत."
+        },
+        "thenText": {
+          "en": "Kasba Peth is Pune’s original settlement; Chhatrapati Shivaji Maharaj spent his childhood at Lal Mahal here before Peshwa Bajirao I built Shaniwar Wada in 1732.",
+          "hi": "कसबा पेठ पुणे की मूल बस्ती है; छत्रपति शिवाजी महाराज ने अपना बचपन यहाँ लाल महल में बिताया और 1732 में पेशवा बाजीराव ने शनिवार वाड़ा बनवाया।",
+          "mr": "कसबा पेठ ही पुण्याची मूळ वस्ती; छत्रपती शिवाजी महाराजांचे बालपण येथील लाल महालात गेले, तर १७३२ मध्ये शनिवारवाडा बांधला गेला."
+        },
+        "nowText": {
+          "en": "Deep underground metro construction preserved the narrow heritage peth streets and historic wadas intact overhead.",
+          "hi": "गहरे भूमिगत मेट्रो निर्माण ने ऊपर स्थित संकरी ऐतिहासिक पेठ गलियों और पुराने वाड़ों को पूरी तरह सुरक्षित रखा।",
+          "mr": "खोल भुयारी मेट्रो मार्गामुळे वरील अरुंद ऐतिहासिक पेठेतील रस्ते व जुने वाडे पूर्णपणे सुरक्षित राहिले आहेत."
+        },
+        "sourceTitle": "Kasba Peth & Shaniwar Wada — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Shaniwar_Wada",
+        "placeId": "ChIJKasbaPethPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Kasba Peth - Budhwar Peth. Exit Gate A for Kasba Ganpati, Shaniwar Wada & Lal Mahal.",
+      "hi": "अगला स्टेशन: कसबा पेठ - बुधवार पेठ। कसबा गणपति, शनिवार वाड़ा और लाल महल के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: कसबा पेठ - बुधवार पेठ. कसबा गणपती, शनिवारवाडा व लाल महालासाठी गेट A वापरा."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: District Court. 3-line interchange hub for Pink, Purple & Aqua Lines.",
+      "hi": "अगला स्टेशन: डिस्ट्रिक्ट कोर्ट। पिंक, पर्पल और एक्वा लाइनों का 3-लाइन इंटरचेंज।",
+      "mr": "पुढील स्थानक: जिल्हा न्यायालय. पिंक, पर्पल व अ‍ॅक्वा मार्गिकांचे त्रिवेणी इंटरचेंज."
+    }
+  },
+  {
+    "segmentId": "purple-hop-12",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-12-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Approaching Mahatma Phule Mandai—passing beneath Pune’s iconic 1886 octagonal Victorian Gothic market hall and Tulshibaug.",
+          "hi": "महात्मा फुले मंडई आ रहा है—1886 के अष्टकोणीय विक्टोरियन बाज़ार और तुलशीबाग के नीचे से गुजरते हुए।",
+          "mr": "महात्मा फुले मंडई येत आहे—१८८६ मधील अष्टकोनी व्हिक्टोरियन मंडई वास्तू व तुळशीबागेखालून प्रवास."
+        },
+        "thenText": {
+          "en": "Opened in 1886 as Reay Market and later renamed after social reformer Mahatma Jyotirao Phule, Mandai’s eight wings and central tower are a Grade-I heritage monument.",
+          "hi": "1886 में रे मार्केट के रूप में खुले और बाद में महात्मा ज्योतिराव फुले के नाम पर प्रसिद्ध मंडई के आठ विंग और केंद्रीय मीनार ग्रेड-I धरोहर हैं।",
+          "mr": "१८८६ मध्ये बांधलेल्या आणि पुढे महात्मा जोतीराव फुले यांचे नाव दिलेल्या मंडईच्या आठ पाकळ्या आणि मनोरा हा ग्रेड-१ वारसा आहे."
+        },
+        "nowText": {
+          "en": "Mandai station opens right beside Dagdusheth Halwai Ganpati, Laxmi Road, and Pune’s vibrant wholesale bazaar.",
+          "hi": "मंडई स्टेशन दगडूशेठ हलवाई गणपति, लक्ष्मी रोड और पुणे के जीवंत थोक बाज़ार के ठीक पास खुलता है।",
+          "mr": "मंडई स्थानक दगडूशेठ हलवाई गणपती, लक्ष्मी रोड आणि पुण्याच्या गजबजलेल्या बाजारपेठेशेजारी उघडते."
+        },
+        "sourceTitle": "Mahatma Phule Mandai — Heritage Market",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mahatma_Phule_Mandai",
+        "placeId": "ChIJMandaiMarketPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Mahatma Phule Mandai. Gate A leads to Mandai Market; Gate B opens toward Dagdusheth & Laxmi Rd.",
+      "hi": "अगला स्टेशन: महात्मा फुले मंडई। गेट A मंडई बाज़ार और गेट B दगडूशेठ मंदिर व लक्ष्मी रोड की ओर जाता है।",
+      "mr": "पुढील स्थानक: महात्मा फुले मंडई. गेट A मंडई बाजाराकडे तर गेट B दगडूशेठ मंदिर व लक्ष्मी रोडकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Kasba Peth - Budhwar Peth. Exit Gate B for Shaniwar Wada & Lal Mahal.",
+      "hi": "अगला स्टेशन: कसबा पेठ - बुधवार पेठ। शनिवार वाड़ा और लाल महल के लिए गेट B से निकलें।",
+      "mr": "पुढील स्थानक: कसबा पेठ - बुधवार पेठ. शनिवारवाडा व लाल महालासाठी गेट B मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "purple-hop-13",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "purple-13-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Final stretch to Swargate—historically the southern guard gate (Sawar Gate) of Peshwa-era Pune near Sarasbaug and Parvati Hill.",
+          "hi": "स्वारगेट की अंतिम दौड़—सारसबाग और पर्वती हिल के पास पेशवा काल के पुणे का ऐतिहासिक दक्षिणी द्वार (सवार गेट)।",
+          "mr": "स्वारगेटकडे अंतिम टप्पा—सारसबाग आणि पर्वती टेकडीजवळ असलेले पेशवेकालीन पुण्याचे ऐतिहासिक दक्षिणेकडील द्वार (स्वार गेट)."
+        },
+        "thenText": {
+          "en": "Swargate served as a cavalry outpost guarding the southern approach from Parvati Hill (1749) and the Sarasbaug lake garden built by Nanasaheb Peshwa.",
+          "hi": "स्वारगेट पर्वती पहाड़ी (1749) और नानासाहेब पेशवा द्वारा निर्मित सारसबाग उद्यान की ओर से आने वाले दक्षिणी मार्ग की घुड़सवार चौकी थी।",
+          "mr": "स्वारगेट ही पर्वती टेकडी (१७४९) व नानासाहेब पेशव्यांनी उभारलेल्या सारसबाग उद्यानाकडे येणाऱ्या मार्गावरील घोडदळ चौकी होती."
+        },
+        "nowText": {
+          "en": "Swargate Underground station anchors Pune’s southern multimodal hub—connecting MSRTC state buses, PMPML depots, and future Line 4.",
+          "hi": "स्वारगेट भूमिगत स्टेशन पुणे के दक्षिणी मल्टी-मॉडल हब का केंद्र है—जो एमएसआरटीसी, पीएमपीएमएल और भावी लाइन 4 को जोड़ता है।",
+          "mr": "स्वारगेट भुयारी स्थानक पुण्याचे दक्षिणेकडील मुख्य वाहतूक केंद्र असून एस.टी., पीएमपीएमएल व प्रस्तावित मार्गिका ४ ला जोडते."
+        },
+        "sourceTitle": "Swargate & Parvati Hill — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Swargate",
+        "placeId": "ChIJSwargateHubPune",
+        "verified": true
+      },
+      {
+        "id": "purple-13-f2",
+        "eraTag": "now",
+        "text": {
+          "en": "Built beneath Jedhe Chowk, Swargate station handles intercity travelers heading toward Satara, Kolhapur, and Solapur highways.",
+          "hi": "जेधे चौक के नीचे बना स्वारगेट स्टेशन सतारा, कोल्हापुर और सोलापुर राजमार्गों की ओर जाने वाले अंतर-शहर यात्रियों की सेवा करता है।",
+          "mr": "जेधे चौकाखाली बांधलेले स्वारगेट स्थानक सातारा, कोल्हापूर आणि सोलापूर महामार्गांकडे जाणाऱ्या प्रवाशांसाठी अत्यंत उपयुक्त आहे."
+        },
+        "thenText": {
+          "en": "Jedhe Chowk at Swargate became Pune’s busiest 20th-century intercity bus terminus.",
+          "hi": "20वीं सदी में स्वारगेट का जेधे चौक पुणे का सबसे व्यस्त अंतर-शहर बस टर्मिनस बन गया था।",
+          "mr": "२० व्या शतकात स्वारगेटमधील जेधे चौक पुण्याचे सर्वात मोठे बस स्थानक बनले."
+        },
+        "nowText": {
+          "en": "Direct underground passages connect metro turnstiles with the redesigned Swargate multi-modal transport concourse.",
+          "hi": "सीधे भूमिगत मार्ग मेट्रो गेट को नए स्वारगेट मल्टी-मॉडल ट्रांसपोर्ट कॉनकोर्स से जोड़ते हैं।",
+          "mr": "थेट भुयारी मार्गांमुळे मेट्रो स्थानक नवीन स्वारगेट बहुउद्देशीय वाहतूक संकुलाशी जोडले गेले आहे."
+        },
+        "sourceTitle": "Swargate Metro Station — Pune Metro",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Swargate_metro_station",
+        "placeId": "ChIJSwargateJedheChowk",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Terminal ahead: Swargate (Underground). Exit Gate A for MSRTC Bus Hub; Gate B for Sarasbaug & Parvati Hill.",
+      "hi": "अंतिम स्टेशन आ रहा है: स्वारगेट (भूमिगत)। बस हब के लिए गेट A और सारसबाग व पर्वती के लिए गेट B से निकलें।",
+      "mr": "अंतिम स्थानक येत आहे: स्वारगेट (भुयारी). एस.टी. स्थानकासाठी गेट A आणि सारसबाग व पर्वतीसाठी गेट B वापरा."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Mahatma Phule Mandai (Underground). Exit Gate A for Mandai Market.",
+      "hi": "अगला स्टेशन: महात्मा फुले मंडई (भूमिगत)। मंडई बाज़ार के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: महात्मा फुले मंडई (भुयारी). मंडई बाजारासाठी गेट A मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-01",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-01-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Departing Vanaz on Paud Road—Aqua Line’s western terminus nestled beside Kothrud’s ARAI and Vetal Tekdi hills.",
+          "hi": "पौड रोड पर वनाज़ से प्रस्थान—कोथरूड की एआरएआई और वेताल टेकडी पहाड़ियों के पास एक्वा लाइन का पश्चिमी छोर।",
+          "mr": "पौड रोडवरील वनाझहून प्रस्थान—कोथरूडमधील एआरएआय व वेताळ टेकडीजवळ असलेले अ‍ॅक्वा मार्गिकेचे पश्चिम टोक."
+        },
+        "thenText": {
+          "en": "Kothrud remained a quiet garden village near the Mutha canal until Pune’s western IT and engineering boom of the 1980s–90s.",
+          "hi": "1980–90 के दशक के पश्चिमी विस्तार तक कोथरूड मुठा नहर के पास बसा एक शांत बगीचा गांव था।",
+          "mr": "१९८०–९० च्या दशकापर्यंत कोथरूड हे मुठा कालव्याशेजारचे एक शांत बागायती गाव होते."
+        },
+        "nowText": {
+          "en": "Vanaz anchors Kothrud’s elevated transit spine with direct feeder links to Chandni Chowk and Bavdhan.",
+          "hi": "वनाज़ चांदनी चौक और बावधन के फीडर लिंक के साथ कोथरूड के एलिवेटेड ट्रांज़िट मार्ग की शुरुआत करता है।",
+          "mr": "वनाझ स्थानक चांदणी चौक आणि बावधनला जोडणाऱ्या कोथरूडच्या उन्नत मेट्रो मार्गाचे प्रवेशद्वार आहे."
+        },
+        "sourceTitle": "Aqua Line (Pune Metro) — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Aqua_Line_(Pune_Metro)",
+        "placeId": "ChIJVanazMetroPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Anand Nagar. Gate A opens onto Paud Road North and MIT Road.",
+      "hi": "अगला स्टेशन: आनंद नगर। गेट A पौड रोड नॉर्थ और एमआईटी रोड की ओर खुलता है।",
+      "mr": "पुढील स्थानक: आनंद नगर. गेट A पौड रोड उत्तर व एमआयटी रस्त्याकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Approaching terminal: Vanaz. Gate A opens to Paud Road Depot and Chandni Chowk feeders.",
+      "hi": "अंतिम स्टेशन आ रहा है: वनाज़। गेट A पौड रोड डिपो और चांदनी चौक फीडर की ओर खुलता है।",
+      "mr": "अंतिम स्थानक येत आहे: वनाझ. गेट A पौड रोड आगार व चांदणी चौक बससेवेकडे जाते."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-02",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-02-f1",
+        "eraTag": "now",
+        "text": {
+          "en": "Gliding east above Paud Road between Anand Nagar and Ideal Colony—the cultural heartland of modern Kothrud.",
+          "hi": "आनंद नगर और आइडियल कॉलोनी के बीच पौड रोड के ऊपर पूर्व की ओर—आधुनिक कोथरूड का सांस्कृतिक केंद्र।",
+          "mr": "आनंद नगर आणि आयडियल कॉलनी दरम्यान पौड रोडवरून पूर्वेकडे—आधुनिक कोथरूडचे सांस्कृतिक केंद्र."
+        },
+        "thenText": {
+          "en": "Once known for brick kilns and guava orchards along Paud Road, Kothrud transformed into Pune’s fastest-growing residential suburb in the 1990s.",
+          "hi": "कभी ईंट भट्ठों और अमरूद के बागों के लिए प्रसिद्ध कोथरूड 1990 के दशक में पुणे का सबसे तेज़ी से बढ़ने वाला उपनगर बना।",
+          "mr": "पूर्वी वीटभट्ट्या व पेरूच्या बागांसाठी ओळखले जाणारे कोथरूड १९९० च्या दशकात वेगाने विस्तारलेले उपनगर ठरले."
+        },
+        "nowText": {
+          "en": "The metro viaduct runs smoothly above bustling bookstores, theaters like Yashwantrao Chavan Natyagruha, and college lanes.",
+          "hi": "मेट्रो वायाडक्ट किताबों की दुकानों, यशवंतराव चव्हाण नाट्यगृह और कॉलेज मार्गों के ऊपर सुगम सफर देता है।",
+          "mr": "मेट्रो मार्ग पुस्तकांची दुकाने, यशवंतराव चव्हाण नाट्यगृह आणि महाविद्यालयीन परिसरावरून धावतो."
+        },
+        "sourceTitle": "Kothrud — Pune Suburb Profile",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kothrud",
+        "placeId": "ChIJAnandNagarIdeal",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Ideal Colony. Gate A opens to Ideal Colony Ground and Paud Road.",
+      "hi": "अगला स्टेशन: आइडियल कॉलोनी। गेट A आइडियल कॉलोनी ग्राउंड और पौड रोड की ओर खुलता है।",
+      "mr": "पुढील स्थानक: आयडियल कॉलनी. गेट A आयडियल कॉलनी मैदानाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Anand Nagar. Exit Gate B for MIT Road.",
+      "hi": "अगला स्टेशन: आनंद नगर। एमआईटी रोड के लिए गेट B से निकलें।",
+      "mr": "पुढील स्थानक: आनंद नगर. एमआयटी रोडसाठी गेट B मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-03",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-03-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Approaching Nal Stop—named after the 19th-century British-era Khadakwasla drinking-water standpipe (Nal) on Karve Road.",
+          "hi": "नल स्टॉप आ रहा है—जिसका नाम कर्वे रोड पर 19वीं सदी के खड़कवासला पेयजल नल (स्टैंडपाइप) से पड़ा।",
+          "mr": "नल स्टॉप येत आहे—कर्वे रोडवरील १९ व्या शतकातील खडकवासला पाणीपुरवठ्याच्या नळावरून हे नाव पडले."
+        },
+        "thenText": {
+          "en": "After Khadakwasla Dam opened in 1879, Erandwane’s first public water tap stood at this junction—becoming a beloved Pune landmark.",
+          "hi": "1879 में खड़कवासला बांध खुलने के बाद एरंडवणे का पहला सार्वजनिक नल इसी चौराहे पर लगा था, जो प्रसिद्ध पहचान बन गया।",
+          "mr": "१८७९ मध्ये खडकवासला धरण बांधल्यानंतर एरंडवण्यातील पहिला सार्वजनिक पाण्याचा नळ याच चौकात बसवला गेला."
+        },
+        "nowText": {
+          "en": "Nal Stop Metro sits over a double-decker flyover linking Karve Road, Law College Road, and Film Institute approaches.",
+          "hi": "नल स्टॉप मेट्रो कर्वे रोड, लॉ कॉलेज रोड और फिल्म संस्थान मार्गों को जोड़ने वाले डबल-डेकर फ्लाईओवर के ऊपर स्थित है।",
+          "mr": "नल स्टॉप मेट्रो स्थानक कर्वे रोड आणि लॉ कॉलेज रोडला जोडणाऱ्या द्विस्तरीय उड्डाणपुलावर आहे."
+        },
+        "sourceTitle": "Erandwane & Nal Stop Heritage",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Erandwane",
+        "placeId": "ChIJNalStopPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Nal Stop. Gate A leads to Karve Road & Erandwane; Gate B connects to Law College Road.",
+      "hi": "अगला स्टेशन: नल स्टॉप। गेट A कर्वे रोड व एरंडवणे और गेट B लॉ कॉलेज रोड से जुड़ता है।",
+      "mr": "पुढील स्थानक: नल स्टॉप. गेट A कर्वे रोड व एरंडवणेकडे तर गेट B लॉ कॉलेज रोडकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Ideal Colony. Gate B opens onto Paud Road South.",
+      "hi": "अगला स्टेशन: आइडियल कॉलोनी। गेट B पौड रोड साउथ की ओर खुलता है।",
+      "mr": "पुढील स्थानक: आयडियल कॉलनी. गेट B पौड रोड दक्षिणकडे जाते."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-04",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-04-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Passing Law College Road toward Garware College—adjacent to Prabhat Studio’s historic 1933 campus, now the FTII.",
+          "hi": "लॉ कॉलेज रोड से गरवारे कॉलेज की ओर बढ़ते हुए—पास ही प्रभात स्टूडियो का 1933 का ऐतिहासिक परिसर (अब FTII) स्थित है।",
+          "mr": "लॉ कॉलेज रोडवरून गरवारे कॉलेजकडे जाताना—जवळच प्रभात स्टुडिओचा १९३३ मधील ऐतिहासिक परिसर (सध्याचे FTII) आहे."
+        },
+        "thenText": {
+          "en": "V. Shantaram’s Prabhat Film Company created classics like Sant Tukaram (1936) just blocks north, before the Film & Television Institute of India opened there in 1960.",
+          "hi": "वी. शांताराम की प्रभात फिल्म कंपनी ने यहीं संत तुकाराम (1936) जैसी क्लासिक फिल्में बनाईं; 1960 में यहाँ FTII की स्थापना हुई।",
+          "mr": "व्ही. शांताराम यांच्या प्रभात फिल्म कंपनीने येथेच संत तुकाराम (१९३६) सारखे चित्रपट घडवले; पुढे १९६० मध्ये येथे FTII सुरू झाले."
+        },
+        "nowText": {
+          "en": "Garware College station serves Maharashtra Education Society’s 1945 college campus and Bhandarkar Institute scholars nearby.",
+          "hi": "गरवारे कॉलेज स्टेशन एमईएस के 1945 के कॉलेज परिसर और पास के भांडारकर प्राच्य विद्या शोध संस्थान के छात्रों की सेवा करता है।",
+          "mr": "गरवारे कॉलेज स्थानक १९४५ मधील महाविद्यालय आणि शेजारील भांडारकर प्राच्यविद्या संस्थेच्या प्रवाशांसाठी सोयीचे आहे."
+        },
+        "sourceTitle": "FTII & Prabhat Film Company — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Film_and_Television_Institute_of_India",
+        "placeId": "ChIJGarwareFTIIPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Garware College. Gate A opens to Abasaheb Garware College and Karve Road.",
+      "hi": "अगला स्टेशन: गरवारे कॉलेज। गेट A आबासाहेब गरवारे कॉलेज और कर्वे रोड की ओर खुलता है।",
+      "mr": "पुढील स्थानक: गरवारे कॉलेज. गेट A आबासाहेब गरवारे महाविद्यालय व कर्वे रोडकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Nal Stop. Gate B serves Law College Road.",
+      "hi": "अगला स्टेशन: नल स्टॉप। गेट B लॉ कॉलेज रोड से जुड़ता है।",
+      "mr": "पुढील स्थानक: नल स्टॉप. गेट B लॉ कॉलेज रोडकडे जाते."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-05",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-05-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Crossing the Mutha River above Lakdi Bridge toward Deccan Gymkhana—Pune’s famed literary, collegiate, and café promenade.",
+          "hi": "लकड़ी पुल के ऊपर से मुठा नदी पार कर डेक्कन जिमखाना की ओर—पुणे का प्रसिद्ध साहित्यिक, कॉलेज और कैफ़े केंद्र।",
+          "mr": "लाकडी पुलाजवळून मुठा नदी ओलांडून डेक्कन जिमखान्याकडे—पुण्याचे प्रसिद्ध सांस्कृतिक, शैक्षणिक आणि उपहारगृहांचे केंद्र."
+        },
+        "thenText": {
+          "en": "Founded in 1906 along the western bank of the Mutha river, Deccan Gymkhana pioneered Indian sports clubs and nurtured the nearby Fergusson College (est. 1885) precinct.",
+          "hi": "1906 में मुठा नदी के पश्चिमी तट पर स्थापित डेक्कन जिमखाना ने भारतीय खेल क्लबों की नींव रखी और पास के फर्ग्यूसन कॉलेज (स्था. 1885) क्षेत्र को पोषित किया।",
+          "mr": "१९०६ मध्ये मुठा नदीकाठी स्थापन झालेल्या डेक्कन जिमखान्याने क्रीडा संस्कृती रुजवली आणि जवळच्या फर्ग्युसन कॉलेज (स्था. १८८५) परिसराला बळ दिले."
+        },
+        "nowText": {
+          "en": "Its station roof echoes the iconic traditional Puneri Pagadi (turban) silhouette, linking FC Road and JM Road directly to the metro.",
+          "hi": "इस स्टेशन की छत पारंपरिक पुणेरी पगड़ी के आकार से प्रेरित है, जो एफसी रोड और जेएम रोड को सीधे मेट्रो से जोड़ती है।",
+          "mr": "या स्थानकाच्या छताची रचना पारंपरिक पुणेरी पगडीच्या आकारापासून प्रेरित असून ती एफसी रोड व जेएम रोडला मेट्रोशी जोडते."
+        },
+        "sourceTitle": "Deccan Gymkhana — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Deccan_Gymkhana",
+        "placeId": "ChIJDeccanGymkhanaPune",
+        "verified": true
+      },
+      {
+        "id": "aqua-05-f2",
+        "eraTag": "then",
+        "text": {
+          "en": "Nearby Bhandarkar Road and Goodluck Chowk have hosted generations of poets, freedom fighters, and cinema pioneers since the 1930s.",
+          "hi": "पास के भांडारकर रोड और गुडलक चौक ने 1930 के दशक से कवियों, स्वतंत्रता सेनानियों और सिनेमा के दिग्गजों की मेज़बानी की है।",
+          "mr": "जवळचा भांडारकर रोड आणि गुडलक चौक १९३० च्या दशकापासून साहित्यिक, स्वातंत्र्यसैनिक आणि कलावंतांचे आवडते ठिकाण राहिले आहेत."
+        },
+        "thenText": {
+          "en": "Irani cafes like Cafe Goodluck (est. 1935) and bookshops along FC Road became intellectual salons for Pune students.",
+          "hi": "कैफ़े गुडलक (स्था. 1935) जैसे ईरानी कैफ़े और एफसी रोड की किताबों की दुकानें पुणे के छात्रों के बौद्धिक अड्डे बन गए।",
+          "mr": "कॅफे गुडलक (स्था. १९३५) सारखी इराणी उपाहारगृहे आणि एफसी रोडवरील पुस्तकांची दुकाने विद्यार्थ्यांची स्फूर्तीस्थाने ठरली."
+        },
+        "nowText": {
+          "en": "Today Deccan Gymkhana station steps right into Pune’s liveliest pedestrian shopping and book-lover district.",
+          "hi": "आज डेक्कन जिमखाना स्टेशन सीधे पुणे के सबसे जीवंत शॉपिंग और पुस्तक-प्रेमी क्षेत्र में खुलता है।",
+          "mr": "आज डेक्कन जिमखाना स्थानक थेट पुण्याच्या गजबजलेल्या खरेदी आणि पुस्तकप्रेमींच्या परिसरात उघडते."
+        },
+        "sourceTitle": "Fergusson College & Deccan Precinct",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fergusson_College",
+        "placeId": "ChIJGoodluckFCRoad",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Deccan Gymkhana. Gate A leads to Fergusson College Rd; Gate B connects to JM Road & Goodluck Chowk.",
+      "hi": "अगला स्टेशन: डेक्कन जिमखाना। गेट A फर्ग्यूसन कॉलेज रोड और गेट B जेएम रोड व गुडलक चौक की ओर जाता है।",
+      "mr": "पुढील स्थानक: डेक्कन जिमखाना. गेट A फर्ग्युसन कॉलेज रोडकडे तर गेट B जेएम रोड व गुडलक चौकाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Garware College. Exit Gate A for Karve Road.",
+      "hi": "अगला स्टेशन: गरवारे कॉलेज। कर्वे रोड के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: गरवारे कॉलेज. कर्वे रोडसाठी गेट A मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-06",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-06-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Gliding along the Mutha riverbank toward Chhatrapati Sambhaji Udyan—beside Balgandharva Rangmandir theatre.",
+          "hi": "मुठा नदी तट के साथ छत्रपति संभाजी उद्यान की ओर—बालगंधर्व रंगमंदिर नाट्यगृह के ठीक बगल से गुजरते हुए।",
+          "mr": "मुठा नदीकाठावरून छत्रपती संभाजी उद्यानाकडे—प्रसिद्ध बालगंधर्व रंगमंदिराशेजारून प्रवास."
+        },
+        "thenText": {
+          "en": "Opened in 1968 and inspired by writer P. L. Deshpande, Balgandharva Rangmandir became the crown jewel of Marathi theatre in Pune.",
+          "hi": "पु. ल. देशपांडे की प्रेरणा से 1968 में खुला बालगंधर्व रंगमंदिर पुणे में मराठी रंगमंच का मुकुट बन गया।",
+          "mr": "पु. ल. देशपांडे यांच्या प्रेरणेतून १९६८ मध्ये उभारलेले बालगंधर्व रंगमंदिर मराठी नाट्यसृष्टीचे वैभव मानले जाते."
+        },
+        "nowText": {
+          "en": "A graceful pedestrian skywalk spans the river here, connecting JM Road commuters to Narayan Peth across the Mutha.",
+          "hi": "यहाँ नदी के ऊपर बना सुंदर पैदल स्काईवॉक जेएम रोड को मुठा के पार नारायण पेठ से जोड़ता है।",
+          "mr": "येथे नदीवरील सुंदर पादचारी पूल जेएम रोडला नदीपलीकडील नारायण पेठेशी जोडतो."
+        },
+        "sourceTitle": "Balgandharva Rangmandir — Pune",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bal_Gandharva_Ranga_Mandir",
+        "placeId": "ChIJSambhajiUdyanPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Chhatrapati Sambhaji Udyan. Gate A opens to Sambhaji Park; Gate B to Balgandharva Rangmandir.",
+      "hi": "अगला स्टेशन: छत्रपति संभाजी उद्यान। गेट A संभाजी पार्क और गेट B बालगंधर्व रंगमंदिर की ओर खुलता है।",
+      "mr": "पुढील स्थानक: छत्रपती संभाजी उद्यान. गेट A संभाजी उद्यानाकडे तर गेट B बालगंधर्व रंगमंदिराकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Deccan Gymkhana. Exit Gate A for Fergusson College Road.",
+      "hi": "अगला स्टेशन: डेक्कन जिमखाना। फर्ग्यूसन कॉलेज रोड के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: डेक्कन जिमखाना. फर्ग्युसन कॉलेज रोडसाठी गेट A वापरा."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-07",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-07-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Approaching PMC Bhavan—standing opposite historic Shaniwar Wada across the Mutha River.",
+          "hi": "पीएमसी भवन आ रहा है—मुठा नदी के पार ऐतिहासिक शनिवार वाड़ा के ठीक सामने स्थित।",
+          "mr": "मनपा भवन (PMC) येत आहे—मुठा नदीपलीकडील ऐतिहासिक शनिवारवाड्याच्या अगदी समोर."
+        },
+        "thenText": {
+          "en": "Established in 1950 as Pune Municipal Corporation (replacing the 1858 Poona City Municipality), PMC’s iconic stone headquarters overlooks the 1732 Shaniwar Wada ramparts.",
+          "hi": "1858 की पूना म्युनिसिपैलिटी से 1950 में बनी पुणे महानगरपालिका का पत्थर का मुख्यालय 1732 के शनिवार वाड़ा की प्राचीर के सामने खड़ा है।",
+          "mr": "१८५८ मधील नगरपालिकेतून १९५० मध्ये स्थापन झालेल्या पुणे महानगरपालिकेचे दगडी मुख्यालय १७३२ च्या शनिवारवाड्यासमोर उभे आहे."
+        },
+        "nowText": {
+          "en": "PMC Bhavan station links civic headquarters, Dengle Bridge, and Pune’s heritage peth walk directly into the Aqua Line.",
+          "hi": "पीएमसी भवन स्टेशन नागरिक मुख्यालय, डेंगले ब्रिज और पुणे के ऐतिहासिक पेठ क्षेत्र को सीधे एक्वा लाइन से जोड़ता है।",
+          "mr": "मनपा भवन स्थानक महापालिका मुख्यालय, डेंगळे पूल आणि ऐतिहासिक पेठ परिसराला थेट अ‍ॅक्वा मार्गिकेशी जोडते."
+        },
+        "sourceTitle": "Pune Municipal Corporation — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pune_Municipal_Corporation",
+        "placeId": "ChIJPMCBhavanPune",
+        "verified": true
+      },
+      {
+        "id": "aqua-07-f2",
+        "eraTag": "both",
+        "text": {
+          "en": "Looking south across the river from the elevated platform reveals the grand Delhi Darwaza gateway of Shaniwar Wada.",
+          "hi": "एलिवेटेड प्लेटफॉर्म से नदी के पार दक्षिण में देखने पर शनिवार वाड़ा का भव्य दिल्ली दरवाज़ा दिखाई देता है।",
+          "mr": "उन्नत स्थानकावरून नदीपलीकडे दक्षिणेस पाहिल्यास शनिवारवाड्याचा भव्य दिल्ली दरवाजा दिसतो."
+        },
+        "thenText": {
+          "en": "Constructed by Peshwa Bajirao I in 1732, Shaniwar Wada served as the political seat of the Maratha Empire until 1818.",
+          "hi": "पेशवा बाजीराव प्रथम द्वारा 1732 में निर्मित शनिवार वाड़ा 1818 तक मराठा साम्राज्य की राजनीतिक राजधानी रहा।",
+          "mr": "१७३२ मध्ये थोरले बाजीराव पेशवे यांनी बांधलेला शनिवारवाडा १८१८ पर्यंत मराठा साम्राज्याचे सत्ताकेंद्र होता."
+        },
+        "nowText": {
+          "en": "An elevated riverfront walkway connects PMC station exits smoothly toward Shaniwar Wada and Kasba Peth.",
+          "hi": "नदी किनारे का पैदल मार्ग पीएमसी स्टेशन से शनिवार वाड़ा और कसबा पेठ तक सुगम रास्ता देता है।",
+          "mr": "नदीकाठचा पादचारी मार्ग मनपा स्थानकातून शनिवारवाडा आणि कसबा पेठेकडे सोयीस्करपणे नेतो."
+        },
+        "sourceTitle": "Shaniwar Wada — Heritage Monument",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Shaniwar_Wada",
+        "placeId": "ChIJShaniwarWadaView",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: PMC Bhavan. Gate A serves PMC HQ; Gate B opens toward Dengle Bridge & Shaniwar Wada.",
+      "hi": "अगला स्टेशन: पीएमसी भवन। गेट A पीएमसी मुख्यालय और गेट B डेंगले ब्रिज व शनिवार वाड़ा की ओर खुलता है।",
+      "mr": "पुढील स्थानक: मनपा भवन (PMC). गेट A महापालिका मुख्यालयाकडे तर गेट B डेंगळे पूल व शनिवारवाड्याकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Chhatrapati Sambhaji Udyan. Exit Gate B for Balgandharva Rangmandir.",
+      "hi": "अगला स्टेशन: छत्रपति संभाजी उद्यान। बालगंधर्व रंगमंदिर के लिए गेट B से निकलें।",
+      "mr": "पुढील स्थानक: छत्रपती संभाजी उद्यान. बालगंधर्व रंगमंदिरासाठी गेट B वापरा."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-08",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-08-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Entering District Court—Pune Metro’s grand 3-line interchange connecting Aqua, Pink, and the underground Purple Line.",
+          "hi": "डिस्ट्रिक्ट कोर्ट में प्रवेश—एक्वा, पिंक और भूमिगत पर्पल लाइन को जोड़ने वाला पुणे मेट्रो का भव्य 3-लाइन इंटरचेंज।",
+          "mr": "जिल्हा न्यायालयात प्रवेश—अ‍ॅक्वा, पिंक आणि भुयारी पर्पल मार्गिकांना जोडणारे पुणे मेट्रोचे भव्य त्रिवेणी इंटरचेंज."
+        },
+        "thenText": {
+          "en": "Completed in 1928 beside the Mutha river, the colonial basalt District & Sessions Court remains the heart of Pune’s legal district.",
+          "hi": "मुठा नदी के पास 1928 में पूर्ण हुआ यह बेसाल्ट पत्थर का जिला न्यायालय आज भी पुणे के न्यायिक क्षेत्र का केंद्र है।",
+          "mr": "मुठा नदीकाठी १९२८ मध्ये पूर्ण झालेली दगडी जिल्हा न्यायालय इमारत आजही पुण्याच्या न्यायसंकुलाचे केंद्र आहे."
+        },
+        "nowText": {
+          "en": "From this single hub you can transfer seamlessly between Vanaz–Ramwadi, Hinjawadi, and PCMC–Swargate corridors.",
+          "hi": "इस एक केंद्र से आप वनाज़–रामवाडी, हिंजवडी और पीसीएमसी–स्वारगेट मार्गों के बीच आसानी से बदल सकते हैं।",
+          "mr": "याच स्थानकावरून वनाझ–रामवाडी, हिंजवडी आणि पीसीएमसी–स्वारगेट या तिन्ही मार्गांवर सहज बदलता येते."
+        },
+        "sourceTitle": "District Court Metro Station — Pune",
+        "sourceUrl": "https://en.wikipedia.org/wiki/District_Court_metro_station",
+        "placeId": "ChIJDistrictCourtAqua",
+        "verified": true
+      },
+      {
+        "id": "aqua-08-f2",
+        "eraTag": "now",
+        "text": {
+          "en": "Aqua Line glides across the Mutha right above the elevated concourse while Purple Line runs 33 metres directly below.",
+          "hi": "एक्वा लाइन एलिवेटेड कॉनकोर्स के ऊपर मुठा नदी पार करती है, जबकि पर्पल लाइन ठीक 33 मीटर नीचे चलती है।",
+          "mr": "अ‍ॅक्वा मार्गिका उन्नत स्तरावरून मुठा नदी ओलांडते, तर पर्पल मार्गिका थेट ३३ मीटर खाली भुयारातून जाते."
+        },
+        "thenText": {
+          "en": "Historically this riverbed crossing linked Shivajinagar (Bhamburda) with Mangalwar Peth near the Mula–Mutha confluence.",
+          "hi": "ऐतिहासिक रूप से यह नदी मार्ग शिवाजीनगर को मुला–मुठा संगम के पास मंगलवार पेठ से जोड़ता था।",
+          "mr": "ऐतिहासिकदृष्ट्या हा नदीचा भाग शिवाजीनगरला मुळा–मुठा संगमाजवळच्या मंगळवार पेठेशी जोडत होता."
+        },
+        "nowText": {
+          "en": "Color-coded concourse signage and escalators guide thousands of daily commuters between all three lines.",
+          "hi": "रंग-कोडित संकेतक और एस्केलेटर रोज़ाना हज़ारों यात्रियों को तीनों लाइनों के बीच मार्गदर्शन करते हैं।",
+          "mr": "रंगीत दिशादर्शक फलक आणि सरकते जिने दररोज हजारो प्रवाशांना तिन्ही मार्गिकांवर मार्गदर्शन करतात."
+        },
+        "sourceTitle": "Pune District Court Official Portal",
+        "sourceUrl": "https://pune.dcourts.gov.in/",
+        "placeId": "ChIJDistrictCourtConcourse",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: District Court. 3-line interchange hub for Pink (Line 3), Purple (Line 1) & Aqua Lines!",
+      "hi": "अगला स्टेशन: डिस्ट्रिक्ट कोर्ट। पिंक (लाइन 3), पर्पल (लाइन 1) और एक्वा लाइनों का 3-लाइन इंटरचेंज!",
+      "mr": "पुढील स्थानक: जिल्हा न्यायालय. पिंक (मार्गिका ३), पर्पल (मार्गिका १) आणि अ‍ॅक्वा मार्गिकेसाठी इंटरचेंज!"
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: PMC Bhavan. Gate A serves Pune Municipal HQ; Gate B connects toward Shaniwar Wada.",
+      "hi": "अगला स्टेशन: पीएमसी भवन। गेट A मनपा मुख्यालय और गेट B शनिवार वाड़ा की ओर जाता है।",
+      "mr": "पुढील स्थानक: मनपा भवन. गेट A महापालिका मुख्यालयाकडे तर गेट B शनिवारवाड्याकडे जाते."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-09",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-09-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Crossing near the Mula–Mutha Sangam toward Mangalwar Peth—one of Pune’s historic weekday-named peths.",
+          "hi": "मुला–मुठा संगम के पास से मंगलवार पेठ की ओर—पुणे के सप्ताह के दिनों पर आधारित ऐतिहासिक पेठों में से एक।",
+          "mr": "मुळा–मुठा संगमाजवळून मंगळवार पेठेकडे—पुण्यातील वारांवर आधारित ऐतिहासिक पेठांपैकी एक."
+        },
+        "thenText": {
+          "en": "Established in the 17th–18th centuries as Shaista Pura and later named Mangalwar Peth for its Tuesday market, it sits close to Kamala Nehru Hospital and Sangamwadi.",
+          "hi": "17वीं–18वीं सदी में स्थापित और मंगलवार हाट के नाम पर बनी मंगलवार पेठ कमला नेहरू अस्पताल व संगमवाड़ी के करीब स्थित है।",
+          "mr": "१७–१८ व्या शतकात स्थापन झालेल्या आणि मंगळवारच्या बाजारावरून नाव पडलेल्या मंगळवार पेठेजवळ कमला नेहरू रुग्णालय व संगमवाडी आहे."
+        },
+        "nowText": {
+          "en": "Mangalwar Peth station serves Pune RTO, Sangam Bridge, and commuters heading toward Pune Junction.",
+          "hi": "मंगलवार पेठ स्टेशन पुणे आरटीओ, संगम ब्रिज और पुणे जंक्शन की ओर जाने वाले यात्रियों की सेवा करता है।",
+          "mr": "मंगळवार पेठ स्थानक पुणे आरटीओ, संगम पूल आणि पुणे जंक्शनकडे जाणाऱ्या प्रवाशांसाठी सोयीचे आहे."
+        },
+        "sourceTitle": "Peths of Pune — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Peths_in_Pune",
+        "placeId": "ChIJMangalwarPethPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Mangalwar Peth. Gate A connects to Kamala Nehru Hospital Rd; Gate B to RTO & Sangamwadi.",
+      "hi": "अगला स्टेशन: मंगलवार पेठ। गेट A कमला नेहरू अस्पताल रोड और गेट B आरटीओ व संगमवाड़ी से जुड़ता है।",
+      "mr": "पुढील स्थानक: मंगळवार पेठ. गेट A कमला नेहरू रुग्णालयाकडे तर गेट B आरटीओ व संगमवाडीकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: District Court. 3-line interchange for Pink, Purple & Aqua Lines.",
+      "hi": "अगला स्टेशन: डिस्ट्रिक्ट कोर्ट। पिंक, पर्पल और एक्वा लाइनों का 3-लाइन इंटरचेंज।",
+      "mr": "पुढील स्थानक: जिल्हा न्यायालय. पिंक, पर्पल आणि अ‍ॅक्वा मार्गिकांचे इंटरचेंज."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-10",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-10-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Approaching Pune Railway Station (Pune Junction)—linking 165+ years of Indian Railways heritage straight to Pune Metro.",
+          "hi": "पुणे रेलवे स्टेशन (पुणे जंक्शन) आ रहा है—165+ वर्षों के भारतीय रेलवे इतिहास को सीधे पुणे मेट्रो से जोड़ते हुए।",
+          "mr": "पुणे रेल्वे स्थानक (पुणे जंक्शन) येत आहे—१६५+ वर्षांचा रेल्वे वारसा थेट पुणे मेट्रोशी जोडणारे केंद्र."
+        },
+        "thenText": {
+          "en": "Rail reached Pune in 1858 via the Mumbai–Pune line through the Bhor Ghat; the iconic stone-and-brick Pune Junction building opened in 1925.",
+          "hi": "भोर घाट से मुंबई–पुणे लाइन के ज़रिए 1858 में रेल पुणे पहुँची; आज की भव्य ईंट-पत्थर की पुणे जंक्शन इमारत 1925 में बनी।",
+          "mr": "भोर घाटातून मुंबई–पुणे मार्गे १८५८ मध्ये पुण्यात रेल्वे पोहोचली; सध्याची भव्य पुणे जंक्शन इमारत १९२५ मध्ये उभारली गेली."
+        },
+        "nowText": {
+          "en": "A covered skywalk connects Aqua Line platforms directly into the railway foot overbridge and Sassoon Hospital approach.",
+          "hi": "कवर्ड स्काईवॉक एक्वा लाइन प्लेटफॉर्म को सीधे रेलवे फुट ओवरब्रिज और ससून अस्पताल मार्ग से जोड़ता है।",
+          "mr": "झाकलेला स्कायवॉक अ‍ॅक्वा मार्गिकेच्या प्लॅटफॉर्मला थेट रेल्वे पादचारी पुलाशी व ससून रुग्णालयाशी जोडतो."
+        },
+        "sourceTitle": "Pune Junction Railway Station — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Pune_Junction_railway_station",
+        "placeId": "ChIJPuneJunctionRail",
+        "verified": true
+      },
+      {
+        "id": "aqua-10-f2",
+        "eraTag": "both",
+        "text": {
+          "en": "Just south of the tracks sits Sassoon General Hospital (est. 1867), built with philanthropy from David Sassoon in Victorian Gothic style.",
+          "hi": "ट्रैक के ठीक दक्षिण में 1867 में डेविड ससून के सहयोग से विक्टोरियन गोथिक शैली में निर्मित ससून जनरल अस्पताल स्थित है।",
+          "mr": "रेल्वे मार्गाच्या दक्षिणेस १८६७ मध्ये डेव्हिड ससून यांच्या देणगीतून गॉथिक शैलीत बांधलेले ससून सर्वोपचार रुग्णालय आहे."
+        },
+        "thenText": {
+          "en": "The Deccan Queen superfast train began its legendary Pune–Mumbai run from this station on 1 June 1930.",
+          "hi": "प्रसिद्ध डेक्कन क्वीन सुपरफास्ट ट्रेन ने 1 जून 1930 को इसी स्टेशन से पुणे–मुंबई की ऐतिहासिक यात्रा शुरू की थी।",
+          "mr": "प्रसिद्ध डेक्कन क्वीन एक्स्प्रेसने १ जून १९३० रोजी याच स्थानकावरून पुणे–मुंबई ऐतिहासिक धाव सुरू केली."
+        },
+        "nowText": {
+          "en": "Rail passengers arriving on Deccan Queen or Vande Bharat can now board the metro without leaving the skywalk complex.",
+          "hi": "डेक्कन क्वीन या वंदे भारत से उतरने वाले यात्री अब बिना बाहर निकले स्काईवॉक से सीधे मेट्रो पकड़ सकते हैं।",
+          "mr": "डेक्कन क्वीन किंवा वंदे भारतमधून उतरणारे प्रवासी आता स्कायवॉकवरून थेट मेट्रो पकडू शकतात."
+        },
+        "sourceTitle": "Sassoon Hospital & Pune Rail Heritage",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sassoon_Hospital",
+        "placeId": "ChIJSassoonHospitalPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Pune Railway Station. Gate A skywalk connects straight to Pune Junction platforms; Gate B serves Sassoon Road.",
+      "hi": "अगला स्टेशन: पुणे रेलवे स्टेशन। गेट A स्काईवॉक सीधे रेलवे प्लेटफॉर्म से जुड़ता है; गेट B ससून रोड की ओर जाता है।",
+      "mr": "पुढील स्थानक: पुणे रेल्वे स्थानक. गेट A स्कायवॉक थेट रेल्वे फलाटाशी जोडतो; गेट B ससून रोडकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Mangalwar Peth. Exit Gate A for Kamala Nehru Hospital Road.",
+      "hi": "अगला स्टेशन: मंगलवार पेठ। कमला नेहरू अस्पताल रोड के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: मंगळवार पेठ. कमला नेहरू रुग्णालय मार्गासाठी गेट A वापरा."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-11",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-11-f1",
+        "eraTag": "now",
+        "text": {
+          "en": "Passing Pune Cantonment’s northern edge toward Ruby Hall Clinic—serving Koregaon Park, Boat Club Road, and major hospitals.",
+          "hi": "पुणे छावनी के उत्तरी किनारे से रूबी हॉल क्लिनिक की ओर—जो कोरेगांव पार्क, बोट क्लब रोड और प्रमुख अस्पतालों की सेवा करता है।",
+          "mr": "पुणे कॅम्पच्या उत्तर बाजूने रूबी हॉल क्लिनिककडे—कोरेगाव पार्क, बोट क्लब रोड आणि प्रमुख रुग्णालयांना जोडणारे स्थानक."
+        },
+        "thenText": {
+          "en": "Established in 1959 by Dr. K. B. Grant inside a heritage bungalow, Ruby Hall Clinic grew into one of western India’s foremost medical centres.",
+          "hi": "1959 में डॉ. के. बी. ग्रांट द्वारा एक बंगले में स्थापित रूबी हॉल क्लिनिक पश्चिमी भारत के प्रमुख चिकित्सा केंद्रों में से एक बन गया।",
+          "mr": "१९५९ मध्ये डॉ. के. बी. ग्रांट यांनी एका बंगल्यात सुरू केलेले रूबी हॉल क्लिनिक पश्चिम भारतातील अग्रगण्य रुग्णालय ठरले."
+        },
+        "nowText": {
+          "en": "Ruby Hall Clinic station gives patients, medical staff, and Koregaon Park visitors rapid car-free access.",
+          "hi": "रूबी हॉल क्लिनिक स्टेशन मरीजों, चिकित्सा कर्मियों और कोरेगांव पार्क के आगंतुकों को ट्रैफिक-मुक्त पहुंच देता है।",
+          "mr": "रूबी हॉल क्लिनिक स्थानकामुळे रुग्ण, वैद्यकीय कर्मचारी आणि कोरेगाव पार्कमधील प्रवाशांना जलद प्रवास मिळतो."
+        },
+        "sourceTitle": "Ruby Hall Clinic — Pune",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ruby_Hall_Clinic",
+        "placeId": "ChIJRubyHallClinicPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Ruby Hall Clinic. Gate A serves Sassoon Road Medical Hub; Gate B connects to Boat Club Road.",
+      "hi": "अगला स्टेशन: रूबी हॉल क्लिनिक। गेट A ससून रोड मेडिकल हब और गेट B बोट क्लब रोड से जुड़ता है।",
+      "mr": "पुढील स्थानक: रूबी हॉल क्लिनिक. गेट A वैद्यकीय संकुलाकडे तर गेट B बोट क्लब रोडकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Pune Railway Station. Exit Gate A for the railway concourse skywalk.",
+      "hi": "अगला स्टेशन: पुणे रेलवे स्टेशन। रेलवे कॉनकोर्स स्काईवॉक के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: पुणे रेल्वे स्थानक. रेल्वे स्कायवॉकसाठी गेट A मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-12",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-12-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Approaching Bund Garden—named after the 1869 masonry weir across the Mula–Mutha River funded by Sir Jamshedji Jeejeebhoy.",
+          "hi": "बंड गार्डन आ रहा है—1869 में सर जमशेदजी जीजीभॉय के सहयोग से मुला–मुठा नदी पर बने ऐतिहासिक बंधारे के नाम पर।",
+          "mr": "बंड गार्डन येत आहे—१८६९ मध्ये सर जमशेटजी जीजीभॉय यांच्या देणगीतून मुळा–मुठा नदीवर बांधलेल्या ऐतिहासिक बंधाऱ्यावरून हे नाव पडले."
+        },
+        "thenText": {
+          "en": "Designed to secure drinking water for Pune’s Cantonment and landscaped into Fitzgerald Garden, the stone bund has been a tranquil river landmark for over 150 years.",
+          "hi": "पुणे छावनी को पेयजल उपलब्ध कराने और फिट्ज़गेराल्ड गार्डन के रूप में सजे इस पत्थर के बांध ने 150 से अधिक वर्षों से नदी किनारे को सजाया है।",
+          "mr": "कॅम्पला पाणीपुरवठ्यासाठी बांधलेला हा दगडी बंधारा व शेजारील उद्यान १५० हून अधिक वर्षांपासून पुण्याची ओळख आहे."
+        },
+        "nowText": {
+          "en": "Today Bund Garden station overlooks the Mula–Mutha waters and links Koregaon Park North with Yerawada.",
+          "hi": "आज बंड गार्डन स्टेशन मुला–मुठा जलधारा के ऊपर कोरेगांव पार्क नॉर्थ को येरवडा से जोड़ता है।",
+          "mr": "आज बंड गार्डन स्थानक मुळा–मुठा नदीकाठच्या कोरेगाव पार्क उत्तर भागाला येरवड्याशी जोडते."
+        },
+        "sourceTitle": "Bund Garden, Pune — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bund_Garden",
+        "placeId": "ChIJBundGardenPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Bund Garden. Gate A opens toward Bund Garden Park; Gate B connects to Koregaon Park North.",
+      "hi": "अगला स्टेशन: बंड गार्डन। गेट A बंड गार्डन पार्क और गेट B कोरेगांव पार्क नॉर्थ की ओर खुलता है।",
+      "mr": "पुढील स्थानक: बंड गार्डन. गेट A बंड गार्डन उद्यानाकडे तर गेट B कोरेगाव पार्क उत्तरकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Ruby Hall Clinic. Exit Gate A for Sassoon Road Medical Hub.",
+      "hi": "अगला स्टेशन: रूबी हॉल क्लिनिक। ससून रोड मेडिकल हब के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: रूबी हॉल क्लिनिक. वैद्यकीय केंद्रासाठी गेट A मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-13",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-13-f1",
+        "eraTag": "then",
+        "text": {
+          "en": "Crossing the Mula–Mutha River toward Yerawada—home to the 1892 Aga Khan Palace, a national monument of India’s freedom movement.",
+          "hi": "मुला–मुठा नदी पार कर येरवडा की ओर—जहाँ 1892 में बना ऐतिहासिक आगा खां पैलेस स्थित है।",
+          "mr": "मुळा–मुठा नदी ओलांडून येरवड्याकडे—जिथे १८९२ मध्ये उभारलेला ऐतिहासिक आगाखान पॅलेस आहे."
+        },
+        "thenText": {
+          "en": "Built in 1892 by Sultan Muhammed Shah Aga Khan III to provide famine-relief employment, the palace later housed Mahatma Gandhi and Kasturba Gandhi during 1942–1944.",
+          "hi": "1892 में अकाल राहत कार्य के तहत बने इस महल में 1942–1944 के दौरान महात्मा गांधी और कस्तूरबा गांधी को नज़रबंद रखा गया था।",
+          "mr": "१८९२ मध्ये दुष्काळग्रस्तांना रोजगार देण्यासाठी बांधलेल्या या वास्तूत १९४२–१९४४ दरम्यान महात्मा गांधी व कस्तुरबा गांधींना स्थानबद्ध ठेवण्यात आले होते."
+        },
+        "nowText": {
+          "en": "Yerawada station stands near Gunjan Chowk and Aga Khan Bridge, linking Nagar Road commuters to central Pune.",
+          "hi": "येरवडा स्टेशन गुंजन चौक और आगा खां ब्रिज के पास नगर रोड के यात्रियों को मध्य पुणे से जोड़ता है।",
+          "mr": "येरवडा स्थानक गुंजन चौक व आगाखान पुलाजवळ नगर रोडवरील प्रवाशांना मध्य पुण्याशी जोडते."
+        },
+        "sourceTitle": "Aga Khan Palace — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Aga_Khan_Palace",
+        "placeId": "ChIJYerawadaAgaKhan",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Yerawada. Gate A opens toward Aga Khan Bridge and Gunjan Chowk; Gate B to Golf Course Road.",
+      "hi": "अगला स्टेशन: येरवडा। गेट A आगा खां ब्रिज व गुंजन चौक और गेट B गोल्फ कोर्स रोड की ओर खुलता है।",
+      "mr": "पुढील स्थानक: येरवडा. गेट A आगाखान पूल व गुंजन चौकाकडे तर गेट B गोल्फ कोर्स रस्त्याकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Bund Garden. Exit Gate B for Koregaon Park North.",
+      "hi": "अगला स्टेशन: बंड गार्डन। कोरेगांव पार्क नॉर्थ के लिए गेट B से निकलें।",
+      "mr": "पुढील स्थानक: बंड गार्डन. कोरेगाव पार्क उत्तरसाठी गेट B मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-14",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-14-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Gliding northeast along Nagar Road to Kalyani Nagar—linking a historic bungalow avenue with modern east-Pune IT towers.",
+          "hi": "नगर रोड के साथ उत्तर-पूर्व में कल्याणी नगर की ओर—ऐतिहासिक बंगलों को पूर्वी पुणे के आधुनिक आईटी टावरों से जोड़ते हुए।",
+          "mr": "नगर रोडवरून ईशान्येकडे कल्याणी नगरकडे—जुने बंगले व आधुनिक पूर्व पुण्याच्या आयटी संकुलांना जोडणारा मार्ग."
+        },
+        "thenText": {
+          "en": "Developed in the mid-20th century by industrialist Dr. Neelkanth Kalyani, this verdant enclave sat peacefully beside the Mula river.",
+          "hi": "20वीं सदी के मध्य में उद्योगपति डॉ. नीलकंठ कल्याणी द्वारा विकसित यह हरित क्षेत्र मुला नदी के पास बसा था।",
+          "mr": "२० व्या शतकाच्या मध्यात उद्योजक डॉ. नीळकंठ कल्याणी यांनी विकसित केलेला हा हरित परिसर मुळा नदीकाठी वसला होता."
+        },
+        "nowText": {
+          "en": "Kalyani Nagar station serves global banking centers, Cerebrum IT Park, and Nagar Road commuters.",
+          "hi": "कल्याणी नगर स्टेशन वैश्विक बैंकिंग केंद्रों, सेरेब्रम आईटी पार्क और नगर रोड के यात्रियों की सेवा करता है।",
+          "mr": "कल्याणी नगर स्थानक आंतरराष्ट्रीय बँकिंग केंद्रे, सेरेब्रम आयटी पार्क आणि नगर रोडवरील प्रवाशांना सेवा देते."
+        },
+        "sourceTitle": "Kalyani Nagar — Pune",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kalyani_Nagar",
+        "placeId": "ChIJKalyaniNagarPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Next stop: Kalyani Nagar. Gate A opens onto Nagar Road; Gate B connects to Kalyani Nagar Avenue.",
+      "hi": "अगला स्टेशन: कल्याणी नगर। गेट A नगर रोड और गेट B कल्याणी नगर एवेन्यू से जुड़ता है।",
+      "mr": "पुढील स्थानक: कल्याणी नगर. गेट A नगर रोडकडे तर गेट B कल्याणी नगर मार्गाकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Yerawada. Exit Gate A for Aga Khan Palace & Gunjan Chowk.",
+      "hi": "अगला स्टेशन: येरवडा। आगा खां पैलेस और गुंजन चौक के लिए गेट A से निकलें।",
+      "mr": "पुढील स्थानक: येरवडा. आगाखान पॅलेस व गुंजन चौकासाठी गेट A मधून बाहेर पडा."
+    }
+  },
+  {
+    "segmentId": "aqua-hop-15",
+    "tier": 2,
+    "verified": true,
+    "facts": [
+      {
+        "id": "aqua-15-f1",
+        "eraTag": "now",
+        "text": {
+          "en": "Final stretch to Ramwadi—Aqua Line’s eastern terminus serving Viman Nagar and Pune International Airport feeders.",
+          "hi": "रामवाडी तक अंतिम खंड—एक्वा लाइन का पूर्वी छोर, जो विमान नगर और पुणे अंतर्राष्ट्रीय हवाई अड्डे के फीडर से जुड़ता है।",
+          "mr": "रामवाडीकडे अंतिम टप्पा—अ‍ॅक्वा मार्गिकेचे पूर्व टोक, जे विमान नगर आणि पुणे विमानतळाच्या प्रवाशांसाठी मुख्य केंद्र आहे."
+        },
+        "thenText": {
+          "en": "Lohegaon Airfield—established in 1939 by the Royal Air Force—later grew into Pune Airport, sparking Viman Nagar’s growth in the 1990s.",
+          "hi": "1939 में रॉयल एयर फोर्स द्वारा स्थापित लोहगांव एयरफील्ड आगे चलकर पुणे हवाई अड्डा बना, जिससे 1990 के दशक में विमान नगर बसा।",
+          "mr": "१९३९ मध्ये स्थापन झालेले लोहगाव विमानतळ पुढे पुणे विमानतळ बनले आणि १९९० च्या दशकात विमान नगर विकसित झाले."
+        },
+        "nowText": {
+          "en": "Electric shuttle buses link Ramwadi Metro directly with Pune Airport’s new terminal and Kharadi IT corridors.",
+          "hi": "इलेक्ट्रिक शटल बसें रामवाडी मेट्रो को सीधे पुणे एयरपोर्ट के नए टर्मिनल और खराडी आईटी क्षेत्र से जोड़ती हैं।",
+          "mr": "इलेक्ट्रिक शटल बसेस रामवाडी मेट्रोला थेट पुणे विमानतळाचे नवे टर्मिनल आणि खराडी आयटी मार्गाशी जोडतात."
+        },
+        "sourceTitle": "Ramwadi Metro Station & Pune Airport",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ramwadi_metro_station",
+        "placeId": "ChIJRamwadiMetroPune",
+        "verified": true
+      }
+    ],
+    "closingLine": {
+      "en": "Terminal ahead: Ramwadi. Gate A connects to Pune Airport Feeder Shuttle & Viman Nagar.",
+      "hi": "अंतिम स्टेशन आ रहा है: रामवाडी। गेट A पुणे एयरपोर्ट फीडर शटल और विमान नगर से जुड़ता है।",
+      "mr": "अंतिम स्थानक येत आहे: रामवाडी. गेट A पुणे विमानतळ शटल बस आणि विमान नगरकडे जाते."
+    },
+    "outboundClosingLine": {
+      "en": "Next stop: Kalyani Nagar. Gate B opens toward Kalyani Nagar Avenue.",
+      "hi": "अगला स्टेशन: कल्याणी नगर। गेट B कल्याणी नगर एवेन्यू की ओर खुलता है।",
+      "mr": "पुढील स्थानक: कल्याणी नगर. गेट B कल्याणी नगर रस्त्याकडे जाते."
+    }
+  },
+  {
+    "segmentId": "orange-hop-01",
+    "tier": 3,
+    "verified": false,
+    "facts": [
+      {
+        "id": "orange-01-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Proposed Line 4 Preview: Starting near Khadakwasla Dam (built 1879) along Sinhgad Road toward Manik Baug and Pune’s southern lakefront.",
+          "hi": "प्रस्तावित लाइन 4 पूर्वावलोकन: खड़कवासला बांध (निर्मित 1879) के पास से सिंहगढ़ रोड होते हुए माणिक बाग की ओर।",
+          "mr": "प्रस्तावित मार्गिका ४ झलक: खडकवासला धरणापासून (१८७९) सिंहगड रोडवरून माणिक बागेकडे जाणारा नियोजित मार्ग."
+        },
+        "thenText": {
+          "en": "Completed in 1879 as the world’s first major masonry dam designed by Capt. Fife, Khadakwasla became Pune’s primary freshwater lifeline.",
+          "hi": "1879 में कैप्टन फ़िफ़ द्वारा डिज़ाइन किया गया खड़कवासला बांध तब से पुणे की मुख्य पेयजल जीवनरेखा रहा है।",
+          "mr": "१८७९ मध्ये बांधलेले खडकवासला धरण तेव्हापासून पुण्याची मुख्य जलवाहिनी राहिले आहे."
+        },
+        "nowText": {
+          "en": "Line 4 is planned in Pune Metro Phase 2 to relieve chronic Sinhgad Road traffic from Khadakwasla to Swargate.",
+          "hi": "पुणे मेट्रो फेज़ 2 के तहत प्रस्तावित लाइन 4 का उद्देश्य खड़कवासला से स्वारगेट तक सिंहगढ़ रोड के ट्रैफिक को कम करना है।",
+          "mr": "पुणे मेट्रो टप्पा २ अंतर्गत मार्गिका ४ मुळे खडकवासला ते स्वारगेट या सिंहगड रोडवरील वाहतूक कोंडी कमी होणार आहे."
+        },
+        "sourceTitle": "Pune Metro Phase 2 — Line 4 Proposal (PIB)",
+        "sourceUrl": "https://pib.gov.in/",
+        "placeId": "ChIJKhadakwaslaProposed",
+        "verified": false
+      }
+    ],
+    "closingLine": {
+      "en": "Preview stop: Manik Baug (Sinhgad Rd). Planned interchange spur toward Warje & Nal Stop.",
+      "hi": "पूर्वावलोकन स्टेशन: माणिक बाग (सिंहगढ़ रोड)। वारजे और नल स्टॉप की ओर प्रस्तावित इंटरचेंज।",
+      "mr": "प्रस्तावित स्थानक: माणिक बाग (सिंहगड रोड). वारजे व नल स्टॉपकडे नियोजित जोड मार्ग."
+    },
+    "outboundClosingLine": {
+      "en": "Preview terminal: Khadakwasla. Overlooking Khadakwasla Dam & NDA foothills.",
+      "hi": "पूर्वावलोकन अंतिम स्टेशन: खड़कवासला। खड़कवासला बांध और एनडीए तलहटी के पास।",
+      "mr": "प्रस्तावित अंतिम स्थानक: खडकवासला. खडकवासला धरण व एनडीए पायथ्याजवळ."
+    }
+  },
+  {
+    "segmentId": "orange-hop-02",
+    "tier": 3,
+    "verified": false,
+    "facts": [
+      {
+        "id": "orange-02-f1",
+        "eraTag": "now",
+        "text": {
+          "en": "Proposed Line 4 Preview: Linking Sinhgad Road neighborhoods like Hingne and PL Deshpande Udyan straight into Swargate.",
+          "hi": "प्रस्तावित लाइन 4 पूर्वावलोकन: सिंहगढ़ रोड के हिंगणे और पु. ल. देशपांडे उद्यान जैसे क्षेत्रों को सीधे स्वारगेट से जोड़ना।",
+          "mr": "प्रस्तावित मार्गिका ४ झलक: हिंगणे आणि पु. ल. देशपांडे उद्यानासारख्या सिंहगड रोडवरील भागांना थेट स्वारगेटशी जोडणे."
+        },
+        "thenText": {
+          "en": "Sinhgad Road evolved from an old fort pilgrimage trail toward Sinhagad Fort into a dense residential corridor.",
+          "hi": "सिंहगढ़ रोड सिंहगढ़ किले के पुराने मार्ग से विकसित होकर घने आवासीय क्षेत्र में बदल गया।",
+          "mr": "सिंहगड किल्ल्याकडे जाणारा हा जुना मार्ग पुढे दाट नागरी वसाहतीचा परिसर बनला."
+        },
+        "nowText": {
+          "en": "The proposed Swargate elevated station will cross above Purple Line’s underground concourse.",
+          "hi": "प्रस्तावित स्वारगेट एलिवेटेड स्टेशन पर्पल लाइन के भूमिगत कॉनकोर्स के ऊपर इंटरचेंज बनाएगा।",
+          "mr": "प्रस्तावित स्वारगेट उन्नत स्थानक पर्पल मार्गिकेच्या भुयारी स्थानकावर अदलाबदल केंद्र तयार करेल."
+        },
+        "sourceTitle": "Pune Metro Line 4 DPR Overview",
+        "sourceUrl": "https://www.punemetrorail.org/",
+        "placeId": "ChIJManikBaugSwargate",
+        "verified": false
+      }
+    ],
+    "closingLine": {
+      "en": "Preview stop: Swargate (Line 4 Interchange). Planned transfer to underground Purple Line.",
+      "hi": "पूर्वावलोकन स्टेशन: स्वारगेट (लाइन 4 इंटरचेंज)। भूमिगत पर्पल लाइन से प्रस्तावित जुड़ाव।",
+      "mr": "प्रस्तावित स्थानक: स्वारगेट (मार्गिका ४ इंटरचेंज). भुयारी पर्पल मार्गिकेशी नियोजित जोडणी."
+    },
+    "outboundClosingLine": {
+      "en": "Preview stop: Manik Baug (Sinhgad Rd). Connecting to Line 4A Warje spur.",
+      "hi": "पूर्वावलोकन स्टेशन: माणिक बाग (सिंहगढ़ रोड)। लाइन 4A वारजे शाखा से जुड़ाव।",
+      "mr": "प्रस्तावित स्थानक: माणिक बाग (सिंहगड रोड). वारजे शाखेशी नियोजित जोडणी."
+    }
+  },
+  {
+    "segmentId": "orange-hop-03",
+    "tier": 3,
+    "verified": false,
+    "facts": [
+      {
+        "id": "orange-03-f1",
+        "eraTag": "both",
+        "text": {
+          "en": "Proposed Line 4 Preview: Heading east along Solapur Road past Pune Race Course and Wanowrie toward Hadapsar & Magarpatta.",
+          "hi": "प्रस्तावित लाइन 4 पूर्वावलोकन: सोलापुर रोड पर पुणे रेस कोर्स और वानवडी से होते हुए हडपसर व मगरपट्टा की ओर।",
+          "mr": "प्रस्तावित मार्गिका ४ झलक: सोलापूर रोडवरून पुणे रेस कोर्स आणि वानवडीमार्गे हडपसर व मगरपट्ट्याकडे."
+        },
+        "thenText": {
+          "en": "Hadapsar transitioned from an agricultural market along the Pune–Solapur highway into an industrial and IT powerhouse with Magarpatta City (2000).",
+          "hi": "हडपसर पुणे–सोलापुर राजमार्ग के कृषि बाज़ार से बदलकर 2000 में मगरपट्टा सिटी के साथ औद्योगिक व आईटी केंद्र बना।",
+          "mr": "पुणे–सोलापूर महामार्गावरील शेतीप्रधान बाजारपेठेपासून हडपसर २००० मधील मगरपट्टा सिटीमुळे आयटी व औद्योगिक केंद्र बनले."
+        },
+        "nowText": {
+          "en": "Magarpatta City’s farmer-owned cooperative township model remains globally studied for urban planning.",
+          "hi": "मगरपट्टा सिटी का किसान-स्वामित्व वाला सहकारी टाउनशिप मॉडल शहरी नियोजन में विश्वभर में प्रसिद्ध है।",
+          "mr": "मगरपट्टा सिटीचे शेतकरी-मालकीचे सहकारी शहर मॉडेल शहरी नियोजनात जगभर अभ्यासले जाते."
+        },
+        "sourceTitle": "Magarpatta & Hadapsar — Wikipedia",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Magarpatta",
+        "placeId": "ChIJHadapsarMagarpatta",
+        "verified": false
+      }
+    ],
+    "closingLine": {
+      "en": "Preview stop: Hadapsar. Planned station near Hadapsar Gadital & Magarpatta Cybercity.",
+      "hi": "पूर्वावलोकन स्टेशन: हडपसर। हडपसर गडीतळ और मगरपट्टा साइबरसिटी के पास प्रस्तावित स्टेशन।",
+      "mr": "प्रस्तावित स्थानक: हडपसर. हडपसर गाडीतळ व मगरपट्टा सायबरसिटीजवळ नियोजित स्थानक."
+    },
+    "outboundClosingLine": {
+      "en": "Preview stop: Swargate (Line 4 Interchange). Planned link to Purple Line.",
+      "hi": "पूर्वावलोकन स्टेशन: स्वारगेट (लाइन 4 इंटरचेंज)। पर्पल लाइन से प्रस्तावित जुड़ाव।",
+      "mr": "प्रस्तावित स्थानक: स्वारगेट (मार्गिका ४ इंटरचेंज). पर्पल मार्गिकेशी जोडणी."
+    }
+  },
+  {
+    "segmentId": "orange-hop-04",
+    "tier": 3,
+    "verified": false,
+    "facts": [
+      {
+        "id": "orange-04-f1",
+        "eraTag": "now",
+        "text": {
+          "en": "Proposed Line 4 Preview: Crossing north from Hadapsar Terminal toward Kharadi Bypass—linking East Pune’s EON IT Park to Aqua Line’s Wagholi corridor.",
+          "hi": "प्रस्तावित लाइन 4 पूर्वावलोकन: हडपसर से उत्तर में खराडी बाईपास की ओर—पूर्वी पुणे के ईऑन आईटी पार्क को एक्वा लाइन विस्तार से जोड़ना।",
+          "mr": "प्रस्तावित मार्गिका ४ झलक: हडपसरहून उत्तरेकडे खराडी बायपासकडे—ईऑन आयटी पार्कला अ‍ॅक्वा मार्गिका विस्ताराशी जोडणारा दुवा."
+        },
+        "thenText": {
+          "en": "Two decades ago Kharadi was quiet riverside farmland east of Viman Nagar along the Mula–Mutha.",
+          "hi": "दो दशक पहले खराडी विमान नगर के पूर्व में मुला–मुठा नदी किनारे शांत कृषि भूमि थी।",
+          "mr": "दोन दशकांपूर्वी खराडी ही विमान नगरच्या पूर्वेला मुळा–मुठा नदीकाठची शांत शेतीची जमीन होती."
+        },
+        "nowText": {
+          "en": "Today Kharadi hosts massive global tech campuses, and Line 4 will stitch East Pune’s north–south ring directly together.",
+          "hi": "आज खराडी में विशाल वैश्विक टेक परिसर हैं, और लाइन 4 पूर्वी पुणे के उत्तर–दक्षिण कॉरिडोर को जोड़ेगी।",
+          "mr": "आज खराडीत मोठी जागतिक आयटी संकुले असून मार्गिका ४ पूर्व पुण्याचा उत्तर–दक्षिण दुवा साधेल."
+        },
+        "sourceTitle": "Kharadi — East Pune Corridor",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kharadi",
+        "placeId": "ChIJKharadiBypassProposed",
+        "verified": false
+      }
+    ],
+    "closingLine": {
+      "en": "Preview terminal: Kharadi Bypass. Planned interchange with Aqua Line extension toward Wagholi.",
+      "hi": "पूर्वावलोकन अंतिम स्टेशन: खराडी बाईपास। वाघोली की ओर एक्वा लाइन विस्तार के साथ प्रस्तावित इंटरचेंज।",
+      "mr": "प्रस्तावित अंतिम स्थानक: खराडी बायपास. वाघोलीकडे जाणाऱ्या अ‍ॅक्वा विस्ताराशी नियोजित इंटरचेंज."
+    },
+    "outboundClosingLine": {
+      "en": "Preview stop: Hadapsar. Planned stop near Magarpatta & Hadapsar Gadital.",
+      "hi": "पूर्वावलोकन स्टेशन: हडपसर। मगरपट्टा और हडपसर गडीतळ के पास प्रस्तावित पड़ाव।",
+      "mr": "प्रस्तावित स्थानक: हडपसर. मगरपट्टा व गाडीतळाजवळ नियोजित स्थानक."
+    }
+  }
+]

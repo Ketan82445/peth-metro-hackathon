@@ -1,0 +1,208 @@
+[
+  {
+    "id": "pink",
+    "code": "Line 3",
+    "name": {
+      "en": "Pink Line (Line 3)",
+      "hi": "पिंक लाइन (लाइन 3)",
+      "mr": "पिंक मार्गिका (मार्गिका ३)"
+    },
+    "shortName": {
+      "en": "Pink",
+      "hi": "पिंक",
+      "mr": "पिंक"
+    },
+    "corridorName": {
+      "en": "Hinjawadi (Maan) – District Court",
+      "hi": "हिंजवडी (माण) – डिस्ट्रिक्ट कोर्ट",
+      "mr": "हिंजवडी (माण) – जिल्हा न्यायालय"
+    },
+    "color": "#F91C91",
+    "accentSoft": "rgba(249, 28, 145, 0.16)",
+    "status": "operational",
+    "tier": 1,
+    "directionLabels": {
+      "inbound": {
+        "en": "To District Court",
+        "hi": "डिस्ट्रिक्ट कोर्ट की ओर",
+        "mr": "जिल्हा न्यायालयाकडे"
+      },
+      "outbound": {
+        "en": "To Maan (Hinjawadi)",
+        "hi": "माण (हिंजवडी) की ओर",
+        "mr": "माण (हिंजवडी) कडे"
+      }
+    },
+    "stationIds": [
+      "pink-maan",
+      "pink-maan-midc-circle-2",
+      "pink-maan-bus-depot",
+      "pink-hinjawadi-p2-c2",
+      "pink-hinjawadi-p2-c1",
+      "pink-padmabhushan-chowk",
+      "pink-shivaji-chowk",
+      "pink-hinjawadi-p1",
+      "pink-wakad-chowk",
+      "pink-balewadi-stadium",
+      "pink-mitcon-balewadi",
+      "pink-rk-laxman-museum",
+      "pink-balewadi-high-street",
+      "pink-balewadi-phata",
+      "pink-baner-gaon",
+      "pink-baner-pashan-link",
+      "pink-aundh",
+      "pink-sakal-nagar",
+      "pink-sppu",
+      "pink-bhosalenagar-rbi",
+      "pink-agriculture-college",
+      "pink-shivaji-nagar",
+      "district-court"
+    ]
+  },
+  {
+    "id": "purple",
+    "code": "Line 1",
+    "name": {
+      "en": "Purple Line (Line 1)",
+      "hi": "पर्पल लाइन (लाइन 1)",
+      "mr": "पर्पल मार्गिका (मार्गिका १)"
+    },
+    "shortName": {
+      "en": "Purple",
+      "hi": "पर्पल",
+      "mr": "पर्पल"
+    },
+    "corridorName": {
+      "en": "PCMC Bhavan – Swargate",
+      "hi": "पीसीएमसी भवन – स्वारगेट",
+      "mr": "पीसीएमसी भवन – स्वारगेट"
+    },
+    "color": "#903373",
+    "accentSoft": "rgba(144, 51, 115, 0.22)",
+    "status": "operational",
+    "tier": 2,
+    "directionLabels": {
+      "inbound": {
+        "en": "To Swargate",
+        "hi": "स्वारगेट की ओर",
+        "mr": "स्वारगेटकडे"
+      },
+      "outbound": {
+        "en": "To PCMC Bhavan",
+        "hi": "पीसीएमसी भवन की ओर",
+        "mr": "पीसीएमसी भवनकडे"
+      }
+    },
+    "stationIds": [
+      "purple-pcmc-bhavan",
+      "purple-sant-tukaram-nagar",
+      "purple-bhosari",
+      "purple-kasarwadi",
+      "purple-phugewadi",
+      "purple-dapodi",
+      "purple-bopodi",
+      "purple-khadki",
+      "purple-range-hill",
+      "purple-shivaji-nagar",
+      "district-court",
+      "purple-kasba-peth",
+      "purple-mandai",
+      "purple-swargate"
+    ]
+  },
+  {
+    "id": "aqua",
+    "code": "Line 2",
+    "name": {
+      "en": "Aqua Line (Line 2)",
+      "hi": "एक्वा लाइन (लाइन 2)",
+      "mr": "अ‍ॅक्वा मार्गिका (मार्गिका २)"
+    },
+    "shortName": {
+      "en": "Aqua",
+      "hi": "एक्वा",
+      "mr": "अ‍ॅक्वा"
+    },
+    "corridorName": {
+      "en": "Vanaz – Ramwadi",
+      "hi": "वनाज़ – रामवाडी",
+      "mr": "वनाझ – रामवाडी"
+    },
+    "color": "#007cb0",
+    "accentSoft": "rgba(0, 124, 176, 0.20)",
+    "status": "operational",
+    "tier": 2,
+    "directionLabels": {
+      "inbound": {
+        "en": "To Ramwadi",
+        "hi": "रामवाडी की ओर",
+        "mr": "रामवाडीकडे"
+      },
+      "outbound": {
+        "en": "To Vanaz",
+        "hi": "वनाज़ की ओर",
+        "mr": "वनाझकडे"
+      }
+    },
+    "stationIds": [
+      "aqua-vanaz",
+      "aqua-anand-nagar",
+      "aqua-ideal-colony",
+      "aqua-nal-stop",
+      "aqua-garware-college",
+      "aqua-deccan-gymkhana",
+      "aqua-sambhaji-udyan",
+      "aqua-pmc-bhavan",
+      "district-court",
+      "aqua-mangalwar-peth",
+      "aqua-pune-railway-station",
+      "aqua-ruby-hall-clinic",
+      "aqua-bund-garden",
+      "aqua-yerawada",
+      "aqua-kalyani-nagar",
+      "aqua-ramwadi"
+    ]
+  },
+  {
+    "id": "orange",
+    "code": "Line 4",
+    "name": {
+      "en": "Orange Line (Proposed)",
+      "hi": "ऑरेंज लाइन (प्रस्तावित)",
+      "mr": "ऑरेंज मार्गिका (प्रस्तावित)"
+    },
+    "shortName": {
+      "en": "Orange",
+      "hi": "ऑरेंज",
+      "mr": "ऑरेंज"
+    },
+    "corridorName": {
+      "en": "Khadakwasla – Kharadi Bypass",
+      "hi": "खड़कवासला – खराडी बाईपास",
+      "mr": "खडकवासला – खराडी बायपास"
+    },
+    "color": "#F97316",
+    "accentSoft": "rgba(249, 115, 22, 0.18)",
+    "status": "proposed",
+    "tier": 3,
+    "directionLabels": {
+      "inbound": {
+        "en": "To Kharadi Bypass",
+        "hi": "खराडी बाईपास की ओर",
+        "mr": "खराडी बायपासकडे"
+      },
+      "outbound": {
+        "en": "To Khadakwasla",
+        "hi": "खड़कवासला की ओर",
+        "mr": "खडकवासल्याकडे"
+      }
+    },
+    "stationIds": [
+      "orange-khadakwasla",
+      "orange-manik-baug",
+      "orange-swargate",
+      "orange-hadapsar",
+      "orange-kharadi-bypass"
+    ]
+  }
+]

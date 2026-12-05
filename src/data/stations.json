@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "pink-maan",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Maan (Megapolis Circle)",
+      "hi": "माण (मेगापोलिस सर्कल)",
+      "mr": "माण (मेगापोलिस सर्कल)"
+    },
+    "lat": 18.57905,
+    "lng": 73.68802,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Megapolis Township", "Gate B: Hinjawadi Phase III IT Corridor"],
+    "nearbyLandmark": {
+      "en": "Megapolis Township & Phase III Tech Park",
+      "hi": "मेगापोलिस टाउनशिप और फेज़ III टेक पार्क",
+      "mr": "मेगापोलिस टाउनशिप आणि फेज ३ टेक पार्क"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-maan-midc-circle-2",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Maan MIDC Circle Phase II",
+      "hi": "माण एमआईडीसी सर्कल फेज़ II",
+      "mr": "माण एमआयडीसी सर्कल फेज २"
+    },
+    "lat": 18.5835,
+    "lng": 73.6968,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Maan MIDC Road", "Gate B: Tech Mahindra / Phase III Spine"],
+    "nearbyLandmark": {
+      "en": "Hinjawadi Phase III MIDC Industrial Cluster",
+      "hi": "हिंजवडी फेज़ III एमआईडीसी क्लस्टर",
+      "mr": "हिंजवडी फेज ३ एमआयडीसी संकुल"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-maan-bus-depot",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Maan Bus Depot",
+      "hi": "माण बस डिपो",
+      "mr": "माण बस आगार"
+    },
+    "lat": 18.5872,
+    "lng": 73.7045,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Metro Depot & Feeder Bay", "Gate B: Maan Village Link Road"],
+    "nearbyLandmark": {
+      "en": "Line 3 Depot & PMPML Feeder Hub",
+      "hi": "लाइन 3 डिपो और पीएमपीएमएल फीडर हब",
+      "mr": "मार्गिका ३ कारशेड आणि पीएमपीएमएल बस केंद्र"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-hinjawadi-p2-c2",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Hinjawadi Phase II Circle II",
+      "hi": "हिंजवडी फेज़ II सर्कल II",
+      "mr": "हिंजवडी फेज २ सर्कल २"
+    },
+    "lat": 18.5908,
+    "lng": 73.7135,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Quadron Business Park", "Gate B: Phase II North Loop"],
+    "nearbyLandmark": {
+      "en": "Quadron & Phase II North Tech Campuses",
+      "hi": "क्वाड्रॉन और फेज़ II नॉर्थ टेक कैंपस",
+      "mr": "क्वाड्रॉन आणि फेज २ उत्तर आयटी संकुले"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-hinjawadi-p2-c1",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Hinjawadi Phase II Circle I",
+      "hi": "हिंजवडी फेज़ II सर्कल I",
+      "mr": "हिंजवडी फेज २ सर्कल १"
+    },
+    "lat": 18.5924,
+    "lng": 73.7222,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Infosys / Wipro Circle", "Gate B: Dohler & Phase II Central"],
+    "nearbyLandmark": {
+      "en": "Rajiv Gandhi Infotech Park Phase II Core",
+      "hi": "राजीव गांधी इन्फोटेक पार्क फेज़ II कोर",
+      "mr": "राजीव गांधी इन्फोटेक पार्क फेज २ केंद्र"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-padmabhushan-chowk",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Padmabhushan Chowk",
+      "hi": "पद्मभूषण चौक",
+      "mr": "पद्मभूषण चौक"
+    },
+    "lat": 18.5916,
+    "lng": 73.7308,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Blue Ridge Approach", "Gate B: Phase I–II Connector Road"],
+    "nearbyLandmark": {
+      "en": "Phase I–II Link & Blue Ridge Township",
+      "hi": "फेज़ I–II लिंक और ब्लू रिज टाउनशिप",
+      "mr": "फेज १–२ जोड रस्ता आणि ब्लू रिज टाउनशिप"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-shivaji-chowk",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk (Hinjawadi)",
+      "hi": "श्री शिव छत्रपति शिवाजी महाराज चौक (हिंजवडी)",
+      "mr": "श्री शिव छत्रपती शिवाजी महाराज चौक (हिंजवडी)"
+    },
+    "lat": 18.5912,
+    "lng": 73.7392,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Shivaji Chowk Market", "Gate B: Marunji Road Junction"],
+    "nearbyLandmark": {
+      "en": "Hinjawadi Village Core & Marunji Junction",
+      "hi": "हिंजवडी गांव केंद्र और मारुंजी जंक्शन",
+      "mr": "हिंजवडी गावठाण आणि मारुंजी चौक"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-hinjawadi-p1",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Hinjawadi Phase I",
+      "hi": "हिंजवडी फेज़ I",
+      "mr": "हिंजवडी फेज १"
+    },
+    "lat": 18.5905,
+    "lng": 73.7485,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Persistent / Phase I Gate", "Gate B: Xion Mall Approach"],
+    "nearbyLandmark": {
+      "en": "Rajiv Gandhi Infotech Park Phase I (est. 1998)",
+      "hi": "राजीव गांधी इन्फोटेक पार्क फेज़ I (स्था. 1998)",
+      "mr": "राजीव गांधी इन्फोटेक पार्क फेज १ (स्था. १९९८)"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-wakad-chowk",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Wakad Chowk",
+      "hi": "वाकड चौक",
+      "mr": "वाकड चौक"
+    },
+    "lat": 18.5892,
+    "lng": 73.7588,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: NH-48 Wakad Flyover", "Gate B: Bhumkar Chowk Road"],
+    "nearbyLandmark": {
+      "en": "Mumbai–Pune Bypass (NH-48) Gateway",
+      "hi": "मुंबई–पुणे बाईपास (NH-48) प्रवेशद्वार",
+      "mr": "मुंबई–पुणे महामार्ग (NH-48) वाकड चौक"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-balewadi-stadium",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Shree Shiv Chhatrapati Sports Complex (Balewadi Stadium)",
+      "hi": "श्री शिव छत्रपति स्पोर्ट्स कॉम्प्लेक्स (बालेवाडी स्टेडियम)",
+      "mr": "श्री शिव छत्रपती क्रीडा संकुल (बालेवाडी स्टेडियम)"
+    },
+    "lat": 18.5752,
+    "lng": 73.7634,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Main Stadium Plaza", "Gate B: Mahalunge–Balewadi Road"],
+    "nearbyLandmark": {
+      "en": "Balewadi Sports Complex (1994 & 2008 Games)",
+      "hi": "बालेवाडी स्पोर्ट्स कॉम्प्लेक्स (1994 व 2008 खेल)",
+      "mr": "बालेवाडी क्रीडा संकुल (१९९४ व २००८ स्पर्धा)"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-mitcon-balewadi",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Mitcon Balewadi",
+      "hi": "मिटकॉन बालेवाडी",
+      "mr": "मिटकॉन बालेवाडी"
+    },
+    "lat": 18.572,
+    "lng": 73.7708,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: MITCON Institute", "Gate B: Balewadi Gaon Road"],
+    "nearbyLandmark": {
+      "en": "MITCON Campus & Mula River Floodplain",
+      "hi": "मिटकॉन परिसर और मुला नदी क्षेत्र",
+      "mr": "मिटकॉन संकुल आणि मुळा नदी किनारा"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-rk-laxman-museum",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "R K Laxman Museum Balewadi",
+      "hi": "आर. के. लक्ष्मण संग्रहालय बालेवाडी",
+      "mr": "आर. के. लक्ष्मण संग्रहालय बालेवाडी"
+    },
+    "lat": 18.5698,
+    "lng": 73.7756,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: R.K. Laxman Memorial", "Gate B: Balewadi Central Avenue"],
+    "nearbyLandmark": {
+      "en": "R.K. Laxman Museum & Common Man Gallery",
+      "hi": "आर. के. लक्ष्मण संग्रहालय और कॉमन मैन गैलरी",
+      "mr": "आर. के. लक्ष्मण संग्रहालय व कॉमन मॅन दालन"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-balewadi-high-street",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Balewadi High Street",
+      "hi": "बालेवाडी हाई स्ट्रीट",
+      "mr": "बालेवाडी हाय स्ट्रीट"
+    },
+    "lat": 18.5668,
+    "lng": 73.7798,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: High Street Promenade", "Gate B: Cumins Campus / Baner Link"],
+    "nearbyLandmark": {
+      "en": "Balewadi High Street Commercial Promenade",
+      "hi": "बालेवाडी हाई स्ट्रीट व्यावसायिक क्षेत्र",
+      "mr": "बालेवाडी हाय स्ट्रीट व्यापारी संकुल"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-balewadi-phata",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Balewadi Phata",
+      "hi": "बालेवाडी फाटा",
+      "mr": "बालेवाडी फाटा"
+    },
+    "lat": 18.5632,
+    "lng": 73.7845,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Baner Highway Junction", "Gate B: Balewadi Phata East"],
+    "nearbyLandmark": {
+      "en": "Baner–Balewadi Highway Interchange",
+      "hi": "बाणेर–बालेवाडी राजमार्ग जंक्शन",
+      "mr": "बाणेर–बालेवाडी महामार्ग फाटा"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-baner-gaon",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Baner Gaon",
+      "hi": "बाणेर गांव",
+      "mr": "बाणेर गाव"
+    },
+    "lat": 18.5596,
+    "lng": 73.7918,
+    "status": "closed_passthrough",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Pass-through structure (no boarding yet)"],
+    "nearbyLandmark": {
+      "en": "Baner Hill Temple & Old Gaothan",
+      "hi": "बाणेर हिल मंदिर और पुराना गांवठान",
+      "mr": "बाणेर टेकडी मंदिर आणि जुने गावठाण"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-baner-pashan-link",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Baner Pashan Link Road",
+      "hi": "बाणेर पाषाण लिंक रोड",
+      "mr": "बाणेर पाषाण लिंक रोड"
+    },
+    "lat": 18.5568,
+    "lng": 73.7978,
+    "status": "closed_passthrough",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Pass-through structure (no boarding yet)"],
+    "nearbyLandmark": {
+      "en": "Baner–Pashan Biodiversity Ridge",
+      "hi": "बाणेर–पाषाण जैवविविधता पहाड़ी",
+      "mr": "बाणेर–पाषाण जैवविविधता टेकडी"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-aundh",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Aundh",
+      "hi": "औंध",
+      "mr": "औंध"
+    },
+    "lat": 18.5535,
+    "lng": 73.8035,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Parihar Chowk / ITI Road", "Gate B: Aundh–Baner Road"],
+    "nearbyLandmark": {
+      "en": "Parihar Chowk, ITI Aundh & Bremen Chowk",
+      "hi": "परिहार चौक, आईटीआई औंध और ब्रेमेन चौक",
+      "mr": "परिहार चौक, आयटीआय औंध व ब्रेमेन चौक"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-sakal-nagar",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Sakal Nagar",
+      "hi": "सकल नगर",
+      "mr": "सकाळ नगर"
+    },
+    "lat": 18.5485,
+    "lng": 73.816,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Sakal Nagar Avenue", "Gate B: Baner–Ganeshkhind Merge"],
+    "nearbyLandmark": {
+      "en": "Sakal Nagar & NCL / Pashan Research Belt",
+      "hi": "सकल नगर और एनसीएल अनुसंधान क्षेत्र",
+      "mr": "सकाळ नगर आणि एनसीएल संशोधन परिसर"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-sppu",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Savitribai Phule Pune University (SPPU)",
+      "hi": "सावित्रीबाई फुले पुणे विश्वविद्यालय (SPPU)",
+      "mr": "सावित्रीबाई फुले पुणे विद्यापीठ (SPPU)"
+    },
+    "lat": 18.5423,
+    "lng": 73.8271,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: SPPU Main Gate", "Gate B: Ganeshkhind / Chaturshringi"],
+    "nearbyLandmark": {
+      "en": "SPPU Heritage Main Building (1864/1949) & Chaturshringi",
+      "hi": "SPPU ऐतिहासिक मुख्य भवन (1864/1949) व चतुःशृंगी",
+      "mr": "विद्यापीठ ऐतिहासिक मुख्य इमारत (१८६४/१९४९) व चतुःशृंगी"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-bhosalenagar-rbi",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Bhosalenagar - RBI",
+      "hi": "भोसलेनगर - आरबीआई",
+      "mr": "भोसलेनगर - आरबीआय"
+    },
+    "lat": 18.5372,
+    "lng": 73.8382,
+    "status": "closed_passthrough",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Pass-through structure (no boarding yet)"],
+    "nearbyLandmark": {
+      "en": "Reserve Bank of India Campus & Bhosalenagar",
+      "hi": "भारतीय रिज़र्व बैंक परिसर और भोसलेनगर",
+      "mr": "भारतीय रिझर्व्ह बँक संकुल आणि भोसलेनगर"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-agriculture-college",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Agriculture College",
+      "hi": "कृषि महाविद्यालय",
+      "mr": "कृषी महाविद्यालय"
+    },
+    "lat": 18.5326,
+    "lng": 73.8448,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: College of Agriculture Campus", "Gate B: Sinchan Nagar / Range Hills Rd"],
+    "nearbyLandmark": {
+      "en": "College of Agriculture Heritage Dome (1907)",
+      "hi": "कृषि महाविद्यालय ऐतिहासिक गुंबद (1907)",
+      "mr": "कृषी महाविद्यालय ऐतिहासिक घुमट (१९०७)"
+    },
+    "tier": 1
+  },
+  {
+    "id": "pink-shivaji-nagar",
+    "lineIds": ["pink"],
+    "name": {
+      "en": "Shivaji Nagar (Pink Viaduct)",
+      "hi": "शिवाजी नगर (पिंक वायाडक्ट)",
+      "mr": "शिवाजीनगर (पिंक मार्गिका)"
+    },
+    "lat": 18.5315,
+    "lng": 73.8515,
+    "status": "closed_passthrough",
+    "elevated": true,
+    "interchangeLines": ["purple"],
+    "exits": ["Pass-through on Pink Line; board Purple Line via District Court"],
+    "nearbyLandmark": {
+      "en": "Shivajinagar Railway Station & MSRTC Bus Stand",
+      "hi": "शिवाजीनगर रेलवे स्टेशन और बस स्टैंड",
+      "mr": "शिवाजीनगर रेल्वे स्थानक व एस.टी. स्थानक"
+    },
+    "tier": 1
+  },
+  {
+    "id": "district-court",
+    "lineIds": ["pink", "purple", "aqua"],
+    "name": {
+      "en": "District Court",
+      "hi": "डिस्ट्रिक्ट कोर्ट",
+      "mr": "जिल्हा न्यायालय"
+    },
+    "lat": 18.52689,
+    "lng": 73.85802,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": ["pink", "purple", "aqua"],
+    "exits": ["Gate A: District & Sessions Court", "Gate B: Mutha Riverfront / Kasba Bridge", "Concourse: 3-Line Interchange"],
+    "nearbyLandmark": {
+      "en": "1925 District Court Heritage Edifice & 3-Line Hub",
+      "hi": "1925 जिला न्यायालय धरोहर भवन और 3-लाइन हब",
+      "mr": "१९२५ जिल्हा न्यायालय वास्तू व तीन मार्गिका संगम"
+    },
+    "tier": 1
+  },
+  {
+    "id": "purple-pcmc-bhavan",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "PCMC Bhavan",
+      "hi": "पीसीएमसी भवन",
+      "mr": "पीसीएमसी भवन"
+    },
+    "lat": 18.6294,
+    "lng": 73.8033,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: PCMC Municipal HQ", "Gate B: Old Mumbai–Pune Highway"],
+    "nearbyLandmark": {
+      "en": "Pimpri Chinchwad Municipal Corporation HQ",
+      "hi": "पिंपरी चिंचवड महानगरपालिका मुख्यालय",
+      "mr": "पिंपरी चिंचवड महानगरपालिका मुख्यालय"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-sant-tukaram-nagar",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Sant Tukaram Nagar",
+      "hi": "संत तुकाराम नगर",
+      "mr": "संत तुकाराम नगर"
+    },
+    "lat": 18.6146,
+    "lng": 73.8158,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: YCM Hospital Road", "Gate B: Vallabhnagar ST Stand"],
+    "nearbyLandmark": {
+      "en": "Vallabhnagar Bus Terminal & Dr. D.Y. Patil Campus",
+      "hi": "वल्लभनगर बस टर्मिनल और डी.वाई. पाटिल परिसर",
+      "mr": "वल्लभनगर बस स्थानक आणि डी.वाय. पाटील संकुल"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-bhosari",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Bhosari (Nashik Phata)",
+      "hi": "भोसरी (नाशिक फाटा)",
+      "mr": "भोसरी (नाशिक फाटा)"
+    },
+    "lat": 18.6092,
+    "lng": 73.8211,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Nashik Phata Flyover", "Gate B: Bhosari MIDC Road"],
+    "nearbyLandmark": {
+      "en": "Nashik Phata Double-Decker Flyover",
+      "hi": "नाशिक फाटा डबल-डेकर फ्लाईओवर",
+      "mr": "नाशिक फाटा द्विस्तरीय उड्डाणपूल"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-kasarwadi",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Kasarwadi",
+      "hi": "कासरवाडी",
+      "mr": "कासरवाडी"
+    },
+    "lat": 18.5997,
+    "lng": 73.8273,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Kasarwadi Railway Halt", "Gate B: Nashik Highway Service Rd"],
+    "nearbyLandmark": {
+      "en": "Kasarwadi Suburban Rail & Auto Belt",
+      "hi": "कासरवाडी उपनगरीय रेल और ऑटो बेल्ट",
+      "mr": "कासरवाडी लोकल स्थानक आणि वाहन उद्योग पट्टा"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-phugewadi",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Phugewadi",
+      "hi": "फुगेवाडी",
+      "mr": "फुगेवाडी"
+    },
+    "lat": 18.591,
+    "lng": 73.83,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Sandvik Asia Chowk", "Gate B: Phugewadi Gaothan"],
+    "nearbyLandmark": {
+      "en": "CME Perimeter & Sandvik Industrial Corridor",
+      "hi": "सीएमई परिसर और सैंडविक औद्योगिक क्षेत्र",
+      "mr": "सीएमई परिसर आणि फुगेवाडी औद्योगिक पट्टा"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-dapodi",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Dapodi",
+      "hi": "दापोडी",
+      "mr": "दापोडी"
+    },
+    "lat": 18.5838,
+    "lng": 73.8338,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Harris Bridge North", "Gate B: Dapodi Railway Station"],
+    "nearbyLandmark": {
+      "en": "College of Military Engineering & Pavana Confluence",
+      "hi": "कॉलेज ऑफ मिलिट्री इंजीनियरिंग और पवना संगम",
+      "mr": "सैन्य अभियांत्रिकी महाविद्यालय आणि पवना संगम"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-bopodi",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Bopodi",
+      "hi": "बोपोडी",
+      "mr": "बोपोडी"
+    },
+    "lat": 18.575,
+    "lng": 73.8365,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Harris Bridge South", "Gate B: Aundh–Bopodi Link"],
+    "nearbyLandmark": {
+      "en": "Mula River Crossing & Ammunition Factory",
+      "hi": "मुला नदी क्रॉसिंग और आयुध निर्माणी",
+      "mr": "मुळा नदी पूल आणि दारूगोळा कारखाना परिसर"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-khadki",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Khadki",
+      "hi": "खड़की",
+      "mr": "खडकी"
+    },
+    "lat": 18.5697,
+    "lng": 73.8381,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Khadki Cantonment", "Gate B: Old Kirkee Market"],
+    "nearbyLandmark": {
+      "en": "Historic Khadki Cantonment (1817)",
+      "hi": "ऐतिहासिक खड़की छावनी (1817)",
+      "mr": "ऐतिहासिक खडकी छावणी (१८१७)"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-range-hill",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Range Hill",
+      "hi": "रेंज हिल",
+      "mr": "रेंज हिल"
+    },
+    "lat": 18.543,
+    "lng": 73.848,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Range Hills Portal", "Gate B: Ganeshkhind Botanical Edge"],
+    "nearbyLandmark": {
+      "en": "Range Hills Tunnel Portal & Empress Botanical Link",
+      "hi": "रेंज हिल्स सुरंग प्रवेशद्वार",
+      "mr": "रेंज हिल भुयारी मार्ग प्रवेशद्वार"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-shivaji-nagar",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Shivaji Nagar",
+      "hi": "शिवाजी नगर",
+      "mr": "शिवाजीनगर"
+    },
+    "lat": 18.5315,
+    "lng": 73.8525,
+    "status": "open",
+    "elevated": false,
+    "interchangeLines": ["pink"],
+    "exits": ["Gate A: Shivajinagar Railway Terminal", "Gate B: MSRTC Bus Stand"],
+    "nearbyLandmark": {
+      "en": "Shivajinagar Multi-Modal Rail & Bus Hub (Underground)",
+      "hi": "शिवाजीनगर मल्टी-मॉडल रेल और बस हब (भूमिगत)",
+      "mr": "शिवाजीनगर रेल्वे व बस वाहतूक केंद्र (भुयारी)"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-kasba-peth",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Kasba Peth - Budhwar Peth",
+      "hi": "कसबा पेठ - बुधवार पेठ",
+      "mr": "कसबा पेठ - बुधवार पेठ"
+    },
+    "lat": 18.515,
+    "lng": 73.857,
+    "status": "open",
+    "elevated": false,
+    "interchangeLines": [],
+    "exits": ["Gate A: Kasba Ganpati Temple", "Gate B: Shaniwar Wada / Lal Mahal"],
+    "nearbyLandmark": {
+      "en": "Shaniwar Wada (1732), Lal Mahal & Kasba Ganpati",
+      "hi": "शनिवार वाड़ा (1732), लाल महल व कसबा गणपति",
+      "mr": "शनिवारवाडा (१७३२), लाल महाल व कसबा गणपती"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-mandai",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Mahatma Phule Mandai",
+      "hi": "महात्मा फुले मंडई",
+      "mr": "महात्मा फुले मंडई"
+    },
+    "lat": 18.508,
+    "lng": 73.8565,
+    "status": "open",
+    "elevated": false,
+    "interchangeLines": [],
+    "exits": ["Gate A: Mandai Heritage Market", "Gate B: Dagdusheth / Tulshibaug"],
+    "nearbyLandmark": {
+      "en": "1886 Victorian Gothic Mandai Market & Dagdusheth",
+      "hi": "1886 विक्टोरियन मंडई बाज़ार और दगडूशेठ मंदिर",
+      "mr": "१८८६ मधील महात्मा फुले मंडई व दगडूशेठ मंदिर"
+    },
+    "tier": 2
+  },
+  {
+    "id": "purple-swargate",
+    "lineIds": ["purple"],
+    "name": {
+      "en": "Swargate",
+      "hi": "स्वारगेट",
+      "mr": "स्वारगेट"
+    },
+    "lat": 18.4996,
+    "lng": 73.8578,
+    "status": "open",
+    "elevated": false,
+    "interchangeLines": ["orange"],
+    "exits": ["Gate A: Swargate MSRTC Hub", "Gate B: Jedhe Chowk / Sarasbaug"],
+    "nearbyLandmark": {
+      "en": "Swargate Multi-Modal Hub, Sarasbaug & Parvati Hill",
+      "hi": "स्वारगेट मल्टी-मॉडल हब, सारसबाग और पर्वती हिल",
+      "mr": "स्वारगेट वाहतूक संकुल, सारसबाग व पर्वती टेकडी"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-vanaz",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Vanaz",
+      "hi": "वनाज़",
+      "mr": "वनाझ"
+    },
+    "lat": 18.5071,
+    "lng": 73.80527,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Paud Road / Kothrud Depot", "Gate B: Chandni Chowk Feeder"],
+    "nearbyLandmark": {
+      "en": "Kothrud Western Gateway & ARAI Hill Trail",
+      "hi": "कोथरूड पश्चिमी प्रवेशद्वार और एआरएआई पहाड़ी",
+      "mr": "कोथरूड पश्चिम प्रवेशद्वार व एआरएआय टेकडी"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-anand-nagar",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Anand Nagar",
+      "hi": "आनंद नगर",
+      "mr": "आनंद नगर"
+    },
+    "lat": 18.50762,
+    "lng": 73.8152,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Paud Road North", "Gate B: Kinara Hotel / MIT Rd"],
+    "nearbyLandmark": {
+      "en": "Kothrud Cultural Precinct & MIT Campus",
+      "hi": "कोथरूड सांस्कृतिक क्षेत्र और एमआईटी परिसर",
+      "mr": "कोथरूड सांस्कृतिक परिसर आणि एमआयटी रोड"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-ideal-colony",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Ideal Colony",
+      "hi": "आइडियल कॉलोनी",
+      "mr": "आयडियल कॉलनी"
+    },
+    "lat": 18.5075,
+    "lng": 73.822,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Ideal Colony Ground", "Gate B: Paud Road South"],
+    "nearbyLandmark": {
+      "en": "Ideal Colony & Kothrud Post-1970s Suburb",
+      "hi": "आइडियल कॉलोनी और कोथरूड आवासीय क्षेत्र",
+      "mr": "आयडियल कॉलनी आणि कोथरूड नागरी वस्ती"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-nal-stop",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Nal Stop",
+      "hi": "नल स्टॉप",
+      "mr": "नल स्टॉप"
+    },
+    "lat": 18.50734,
+    "lng": 73.82875,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Karve Road / Erandwane", "Gate B: Law College Road"],
+    "nearbyLandmark": {
+      "en": "Historic Khadakwasla Water Conduit & Law College Rd",
+      "hi": "ऐतिहासिक खड़कवासला जल नलिका व लॉ कॉलेज रोड",
+      "mr": "ऐतिहासिक नळ जोडणी स्थान आणि विधी महाविद्यालय मार्ग"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-garware-college",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Garware College",
+      "hi": "गरवारे कॉलेज",
+      "mr": "गरवारे कॉलेज"
+    },
+    "lat": 18.5134,
+    "lng": 73.8415,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Abasaheb Garware College", "Gate B: Karve Road / FTII Link"],
+    "nearbyLandmark": {
+      "en": "Garware College (1945) & Prabhat / FTII Heritage",
+      "hi": "गरवारे कॉलेज (1945) और प्रभात / एफटीआईआई",
+      "mr": "गरवारे महाविद्यालय (१९४५) व प्रभात/एफटीआयआय"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-deccan-gymkhana",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Deccan Gymkhana",
+      "hi": "डेक्कन जिमखाना",
+      "mr": "डेक्कन जिमखाना"
+    },
+    "lat": 18.51631,
+    "lng": 73.84447,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Fergusson College Rd", "Gate B: JM Road / Goodluck Chowk"],
+    "nearbyLandmark": {
+      "en": "Deccan Gymkhana (1906) & Fergusson College Precinct",
+      "hi": "डेक्कन जिमखाना (1906) और फर्ग्यूसन कॉलेज क्षेत्र",
+      "mr": "डेक्कन जिमखाना (१९०६) आणि फर्ग्युसन कॉलेज परिसर"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-sambhaji-udyan",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Chhatrapati Sambhaji Udyan",
+      "hi": "छत्रपति संभाजी उद्यान",
+      "mr": "छत्रपती संभाजी उद्यान"
+    },
+    "lat": 18.5204,
+    "lng": 73.8501,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Sambhaji Park / JM Road", "Gate B: Balgandharva Rangmandir"],
+    "nearbyLandmark": {
+      "en": "Balgandharva Rangmandir & Mutha Riverfront",
+      "hi": "बालगंधर्व रंगमंदिर और मुठा रिवरफ्रंट",
+      "mr": "बालगंधर्व रंगमंदिर आणि मुठा नदीकाठ"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-pmc-bhavan",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "PMC Bhavan",
+      "hi": "पीएमसी भवन",
+      "mr": "मनपा भवन (PMC)"
+    },
+    "lat": 18.5235,
+    "lng": 73.8542,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Pune Municipal Corp HQ", "Gate B: Dengle Bridge / Shaniwar Wada"],
+    "nearbyLandmark": {
+      "en": "Pune Municipal Corporation HQ & Shaniwar Wada Bridge",
+      "hi": "पुणे महानगरपालिका मुख्यालय और शनिवार वाड़ा पुल",
+      "mr": "पुणे महानगरपालिका मुख्यालय व डेंगळे पूल"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-mangalwar-peth",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Mangalwar Peth",
+      "hi": "मंगलवार पेठ",
+      "mr": "मंगळवार पेठ"
+    },
+    "lat": 18.53,
+    "lng": 73.8651,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Kamala Nehru Hospital Rd", "Gate B: RTO / Sangamwadi"],
+    "nearbyLandmark": {
+      "en": "Historic Peth Precinct & Mula–Mutha Confluence Edge",
+      "hi": "ऐतिहासिक पेठ क्षेत्र और मुला–मुठा संगम किनारा",
+      "mr": "ऐतिहासिक मंगळवार पेठ व संगम परिसर"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-pune-railway-station",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Pune Railway Station",
+      "hi": "पुणे रेलवे स्टेशन",
+      "mr": "पुणे रेल्वे स्थानक"
+    },
+    "lat": 18.5288,
+    "lng": 73.8745,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Main Railway Concourse Skywalk", "Gate B: Sassoon Road"],
+    "nearbyLandmark": {
+      "en": "Pune Junction (1858 Rail Line / 1925 Building)",
+      "hi": "पुणे जंक्शन (1858 रेल लाइन / 1925 भवन)",
+      "mr": "पुणे जंक्शन (१८५८ रेल्वे मार्ग / १९२५ इमारत)"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-ruby-hall-clinic",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Ruby Hall Clinic",
+      "hi": "रूबी हॉल क्लिनिक",
+      "mr": "रूबी हॉल क्लिनिक"
+    },
+    "lat": 18.5321,
+    "lng": 73.8821,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Sassoon Road Medical Hub", "Gate B: Jehangir / Sangam Bridge"],
+    "nearbyLandmark": {
+      "en": "Ruby Hall Medical Precinct & Tadiwala Road",
+      "hi": "रूबी हॉल चिकित्सा केंद्र और ताडीवाला रोड",
+      "mr": "रूबी हॉल वैद्यकीय संकुल व बोट क्लब रोड"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-bund-garden",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Bund Garden",
+      "hi": "बंड गार्डन",
+      "mr": "बंड गार्डन"
+    },
+    "lat": 18.5395,
+    "lng": 73.889,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Bund Garden Park", "Gate B: Koregaon Park North"],
+    "nearbyLandmark": {
+      "en": "1869 Sir Jamshedji Jeejeebhoy Bund Dam & Park",
+      "hi": "1869 सर जमशेदजी जीजीभॉय बंड बांध और पार्क",
+      "mr": "१८६९ सर जमशेदजी जीजीभॉय बंड बंधारा व उद्यान"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-yerawada",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Yerawada",
+      "hi": "येरवडा",
+      "mr": "येरवडा"
+    },
+    "lat": 18.5472,
+    "lng": 73.8995,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Aga Khan Bridge / Gunjan Chowk", "Gate B: Golf Course Road"],
+    "nearbyLandmark": {
+      "en": "Aga Khan Palace (1892) & Mula River Crossing",
+      "hi": "आगा खां पैलेस (1892) और मुला नदी पुल",
+      "mr": "आगाखान पॅलेस (१८९२) आणि मुळा नदी पूल"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-kalyani-nagar",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Kalyani Nagar",
+      "hi": "कल्याणी नगर",
+      "mr": "कल्याणी नगर"
+    },
+    "lat": 18.551,
+    "lng": 73.9042,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Nagar Road / Bishop's School", "Gate B: Kalyani Nagar Avenue"],
+    "nearbyLandmark": {
+      "en": "Kalyani Nagar Heritage Bungalows & IT Corridor",
+      "hi": "कल्याणी नगर बंगले और आईटी कॉरिडोर",
+      "mr": "कल्याणी नगर बंगले आणि आयटी संकुल"
+    },
+    "tier": 2
+  },
+  {
+    "id": "aqua-ramwadi",
+    "lineIds": ["aqua"],
+    "name": {
+      "en": "Ramwadi",
+      "hi": "रामवाडी",
+      "mr": "रामवाडी"
+    },
+    "lat": 18.55714,
+    "lng": 73.90968,
+    "status": "open",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Gate A: Pune Airport Feeder / Viman Nagar", "Gate B: Nagar Road East"],
+    "nearbyLandmark": {
+      "en": "Viman Nagar & Pune International Airport Gateway",
+      "hi": "विमान नगर और पुणे हवाई अड्डा प्रवेशद्वार",
+      "mr": "विमान नगर आणि पुणे विमानतळ जोड रस्ता"
+    },
+    "tier": 2
+  },
+  {
+    "id": "orange-khadakwasla",
+    "lineIds": ["orange"],
+    "name": {
+      "en": "Khadakwasla",
+      "hi": "खड़कवासला",
+      "mr": "खडकवासला"
+    },
+    "lat": 18.4418,
+    "lng": 73.7689,
+    "status": "proposed",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Proposed: Khadakwasla Dam Promenade"],
+    "nearbyLandmark": {
+      "en": "Khadakwasla Dam (1879) & NDA Foothills",
+      "hi": "खड़कवासला बांध (1879) और एनडीए तलहटी",
+      "mr": "खडकवासला धरण (१८७९) व एनडीए परिसर"
+    },
+    "tier": 3
+  },
+  {
+    "id": "orange-manik-baug",
+    "lineIds": ["orange"],
+    "name": {
+      "en": "Manik Baug (Sinhgad Rd)",
+      "hi": "माणिक बाग (सिंहगढ़ रोड)",
+      "mr": "माणिक बाग (सिंहगड रोड)"
+    },
+    "lat": 18.4745,
+    "lng": 73.8224,
+    "status": "proposed",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Proposed: Sinhgad Road / Line 4A Spur"],
+    "nearbyLandmark": {
+      "en": "Sinhgad Road Corridor & Line 4A Junction",
+      "hi": "सिंहगढ़ रोड कॉरिडोर और लाइन 4A जंक्शन",
+      "mr": "सिंहगड रोड कॉरिडोर आणि ४अ जोड मार्ग"
+    },
+    "tier": 3
+  },
+  {
+    "id": "orange-swargate",
+    "lineIds": ["orange"],
+    "name": {
+      "en": "Swargate (Line 4 Interchange)",
+      "hi": "स्वारगेट (लाइन 4 इंटरचेंज)",
+      "mr": "स्वारगेट (मार्गिका ४ इंटरचेंज)"
+    },
+    "lat": 18.5005,
+    "lng": 73.8584,
+    "status": "proposed",
+    "elevated": true,
+    "interchangeLines": ["purple"],
+    "exits": ["Proposed: Elevated Interchange over Purple Line"],
+    "nearbyLandmark": {
+      "en": "Swargate Interchange & Sarasbaug",
+      "hi": "स्वारगेट इंटरचेंज और सारसबाग",
+      "mr": "स्वारगेट इंटरचेंज आणि सारसबाग"
+    },
+    "tier": 3
+  },
+  {
+    "id": "orange-hadapsar",
+    "lineIds": ["orange"],
+    "name": {
+      "en": "Hadapsar",
+      "hi": "हडपसर",
+      "mr": "हडपसर"
+    },
+    "lat": 18.5089,
+    "lng": 73.9259,
+    "status": "proposed",
+    "elevated": true,
+    "interchangeLines": [],
+    "exits": ["Proposed: Hadapsar Gadital / Magarpatta Link"],
+    "nearbyLandmark": {
+      "en": "Hadapsar Gadital & Magarpatta Cybercity",
+      "hi": "हडपसर गडीतळ और मगरपट्टा साइबरसिटी",
+      "mr": "हडपसर गाडीतळ आणि मगरपट्टा सायबरसिटी"
+    },
+    "tier": 3
+  },
+  {
+    "id": "orange-kharadi-bypass",
+    "lineIds": ["orange"],
+    "name": {
+      "en": "Kharadi Bypass",
+      "hi": "खराडी बाईपास",
+      "mr": "खराडी बायपास"
+    },
+    "lat": 18.5535,
+    "lng": 73.9378,
+    "status": "proposed",
+    "elevated": true,
+    "interchangeLines": ["aqua"],
+    "exits": ["Proposed: Nagar Road / EON IT Park Hub"],
+    "nearbyLandmark": {
+      "en": "Kharadi IT Hub & Aqua Line Extension Interchange",
+      "hi": "खराडी आईटी हब और एक्वा लाइन विस्तार इंटरचेंज",
+      "mr": "खराडी आयटी संकुल व अ‍ॅक्वा विस्तार संगम"
+    },
+    "tier": 3
+  }
+]
